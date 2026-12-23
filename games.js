@@ -1,0 +1,64 @@
+/* The games in the library. To add one: an entry here, a cover in img/covers/<id>.webp and screenshots in img/shots/<id>--<name>.webp */
+const GAMES = [
+  {
+    id: 'col-strat', name: 'Col Strat', font: "'Chakra Petch', sans-serif", accent: '#55d6ff',
+    genre: 'Lane strategy', tagline: 'Seven lanes. Two bases. Pick your column.',
+    about: ['A compact war of columns: units only walk straight ahead in their lane and fire at what comes into range, also in the lanes next to them.',
+      'Spend credits on infantry, tanks, helicopters, rocket troopers, artillery and bombers. Use the left lanes to defend and the right lanes to attack.'],
+    how: ['Tap a unit type, then a lane in your bottom row.', 'Grab the crate at the far end of the open lane for extra credits.', 'Puddles, barbed wire and dragon teeth shape every course.'],
+    facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
+    shots: [['early', 'A new course'], ['painted', 'Both armies on the move']],
+    styles: [['painted', 'Painted'], ['sprites', 'Sprites'], ['classic', 'Classic']]
+  },
+  {
+    id: 'castle-storm', name: 'Castle Storm', font: "'Cinzel', serif", accent: '#ff8a5a',
+    genre: 'Castle defence', tagline: 'Keep the gate shut and the king alive.',
+    about: ['Your castle stands in the middle of the map with the king in its courtyard. Red swarms come without a break, mostly at the gate, the rest from the flanks and the back.',
+      'Place buildings inside the walls and towers on them. When the storm breaks, a siege tower or a battering ram is on its way. There is no victory, only how long you last.'],
+    how: ['Tap an empty slot to build, tap a building or tower to upgrade or sell it.', 'Barracks and archery train free defenders; the farm brings gold.', 'Tap the gate to repair or rebuild it.'],
+    facts: { Players: 'One', Pace: 'Real time', Extras: 'Leaderboard and replays' },
+    shots: [['early', 'A fresh castle'], ['painted', 'The swarm at the gate']],
+    styles: [['painted', 'Painted'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Classic medieval'], ['classic-samurai', 'Classic samurai']]
+  },
+  {
+    id: 'conquering-settlers', name: 'Conquering Settlers', font: "'Alegreya SC', serif", accent: '#9fd36a',
+    genre: 'Real-time strategy', tagline: 'Build a village, then take theirs.',
+    about: ['Every map is random. Your town center sits in one corner, the enemy village in the other, with woods, ore and water between.',
+      'Set up timber camps, hunters and miners, keep your carriers busy, train squads, hold off the attack waves and then destroy the enemy town center.'],
+    how: ['Drag to scroll, pinch or use + and - to zoom; tap the minimap to jump.', 'Pick a building, place the ghost and press Build.', 'Tap a squad, then the map, to send it.'],
+    facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
+    shots: [['early', 'The first town center'], ['painted', 'Village and front line']],
+    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+  },
+  {
+    id: 'card-skirmish', name: 'Card Skirmish', font: "'Shippori Mincho B1', serif", accent: '#ff6a6a',
+    genre: 'Card duel', tagline: 'Samurai Empire against the Celestial Dragon.',
+    about: ['A card duel in a futuristic samurai world with two ready-made 40-card decks. Lands give supply, units attack and block, and damage stays on them.',
+      'Three strengths of computer opponent. Bring it from 20 life to 0, or let it run out of cards.'],
+    how: ['Play at most one land each turn, then deploy units and play actions.', 'Drag a unit upwards to attack, drag your own onto an attacker to block.', 'Press and hold a card to read it.'],
+    facts: { Players: 'One, against the computer', Pace: 'Turn based', Extras: 'Leaderboard and replays' },
+    shots: [['early', 'Opening hand'], ['painted', 'A crowded table']],
+    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+  },
+  {
+    id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
+    genre: 'Cozy garden', tagline: 'An old villa, a wild garden and a secret notebook.',
+    about: ['You inherit a villa from an unknown uncle. Clear the overgrown garden and place flowers, bushes and trees. His wife was a legend of garden-design contests, and you are still invited.',
+      'The garden grows in real time, so you drop in a few times a day. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.'],
+    how: ['One tap does the obvious thing: weed, water, harvest or clear.', 'Pick a plant below the garden, then tap free soil. Drag a plant to move it.', 'Each week brings a theme and a contest with three judges.'],
+    facts: { Players: 'One', Pace: 'Relaxed, a month of real time', Extras: 'Leaderboard and replays' },
+    shots: [['early', 'The first morning'], ['painted', 'A garden in bloom']],
+    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+  },
+  {
+    id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', font: "'Grenze Gotisch', serif", accent: '#f0b94d',
+    genre: 'Card battle', tagline: 'Hold your keep against an army of the dead.',
+    about: ['The dead of the Gravewood march on your keep. You answer with farms, smithies, chapels and watchtowers, then send knights and longbowmen across the moat.',
+      'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall.'],
+    how: ['Tap a card, then a glowing place: buildings beside your keep, soldiers in front.', 'Soldiers wait one turn. Then tap one and tap its target.', 'Foes with a shield must be struck first.', 'Arrow Storm, Blessing and the Trebuchet turn a fight around.'],
+    facts: { Players: 'One, against the computer', Pace: 'Turn based' },
+    shots: [['title', 'Title screen'], ['early', 'The first turn'], ['painted', 'A full battlefield'], ['action', 'The trebuchet strikes']],
+    styles: [['painted', 'Painted']]
+  }
+];
+for (const g of GAMES) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
