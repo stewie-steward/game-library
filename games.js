@@ -5,10 +5,10 @@ const GAMES = [
     genre: 'Lane strategy', tagline: 'Seven lanes. Two bases. Pick your column.',
     about: ['A compact war of columns: units only walk straight ahead in their lane and fire at what comes into range, also in the lanes next to them.',
       'Spend credits on infantry, tanks, helicopters, rocket troopers, artillery and bombers. Use the left lanes to defend and the right lanes to attack.'],
-    how: ['Tap a unit type, then a lane in your bottom row.', 'Grab the crate at the far end of the open lane for extra credits.', 'Puddles, barbed wire and dragon teeth shape every course.'],
+    how: ['Tap a unit type, then a lane in your bottom row.', 'Grab the crate at the far end of the open lane for extra credits.', 'Puddles, barbed wire and dragon teeth shape every course.', 'Fight as plasma-katana samurai at night or as a Sengoku army in the evening sun (Settings, Video).'],
     facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'A new course'], ['painted', 'Both armies on the move']],
-    styles: [['painted', 'Painted'], ['sprites', 'Sprites'], ['classic', 'Classic']]
+    shots: [['early', 'A new course'], ['future', 'Both armies on the move'], ['samurai', 'The same battle in Sengoku Japan']],
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['sprites', 'Sprites'], ['classic', 'Classic']]
   },
   {
     id: 'castle-storm', name: 'Castle Storm', font: "'Cinzel', serif", accent: '#ff8a5a',
