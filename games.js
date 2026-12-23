@@ -27,8 +27,8 @@ const GAMES = [
       'Set up timber camps, hunters and miners, keep your carriers busy, train squads, hold off the attack waves and then destroy the enemy town center.'],
     how: ['Drag to scroll, pinch or use + and - to zoom; tap the minimap to jump.', 'Pick a building, place the ghost and press Build.', 'Tap a squad, then the map, to send it.'],
     facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'The first town center'], ['painted', 'Village and front line']],
-    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+    shots: [['early', 'The first town center'], ['painted', 'Village and front line'], ['samurai', 'The same village, Samurai'], ['future', 'The same village, Future samurai']],
+    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
   },
   {
     id: 'card-skirmish', name: 'Card Skirmish', font: "'Shippori Mincho B1', serif", accent: '#ff6a6a',
