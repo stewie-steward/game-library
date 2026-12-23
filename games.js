@@ -54,11 +54,12 @@ const GAMES = [
     id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', font: "'Grenze Gotisch', serif", accent: '#f0b94d',
     genre: 'Card battle', tagline: 'Hold your keep against an army of the dead.',
     about: ['The dead of the Gravewood march on your keep. You answer with farms, smithies, chapels and watchtowers, then send knights and longbowmen across the moat.',
-      'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall.'],
+      'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall.',
+      'Play it medieval, or switch to Samurai on the title screen: a moonlit Japanese castle against oni and vengeful spirits, with the same rules.'],
     how: ['Tap a card, then a glowing place: buildings beside your keep, soldiers in front.', 'Soldiers wait one turn. Then tap one and tap its target.', 'Foes with a shield must be struck first.', 'Arrow Storm, Blessing and the Trebuchet turn a fight around.'],
     facts: { Players: 'One, against the computer', Pace: 'Turn based' },
-    shots: [['title', 'Title screen'], ['early', 'The first turn'], ['painted', 'A full battlefield'], ['action', 'The trebuchet strikes']],
-    styles: [['painted', 'Painted']]
+    shots: [['title', 'Title screen'], ['title-samurai', 'Title screen, Samurai'], ['early', 'The first turn'], ['medieval', 'A full battlefield'], ['samurai', 'The same battle, Samurai'], ['action', 'The trebuchet strikes']],
+    styles: [['samurai', 'Samurai'], ['medieval', 'Medieval']]
   }
 ];
 for (const g of GAMES) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
