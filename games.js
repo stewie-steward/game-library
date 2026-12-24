@@ -17,8 +17,8 @@ const GAMES = [
       'Place buildings inside the walls and towers on them. When the storm breaks, a siege tower or a battering ram is on its way. There is no victory, only how long you last.'],
     how: ['Tap an empty slot to build, tap a building or tower to upgrade or sell it.', 'Barracks and archery train free defenders; the farm brings gold.', 'Tap the gate to repair or rebuild it.'],
     facts: { Players: 'One', Pace: 'Real time', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'A fresh castle'], ['painted', 'The swarm at the gate']],
-    styles: [['painted', 'Painted'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Classic medieval'], ['classic-samurai', 'Classic samurai']]
+    shots: [['early', 'A fresh castle'], ['painted', 'The swarm at the gate'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai']],
+    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Classic medieval'], ['classic-samurai', 'Classic samurai']]
   },
   {
     id: 'conquering-settlers', name: 'Conquering Settlers', font: "'Alegreya SC', serif", accent: '#9fd36a',
