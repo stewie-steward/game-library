@@ -34,11 +34,12 @@ const GAMES = [
     id: 'card-skirmish', name: 'Card Skirmish', font: "'Shippori Mincho B1', serif", accent: '#ff6a6a',
     genre: 'Card duel', tagline: 'Samurai Empire against the Celestial Dragon.',
     about: ['A card duel in a futuristic samurai world with two ready-made 40-card decks. Lands give supply, units attack and block, and damage stays on them.',
-      'Three strengths of computer opponent. Bring it from 20 life to 0, or let it run out of cards.'],
+      'Three strengths of computer opponent. Bring it from 20 life to 0, or let it run out of cards.',
+      'Four art styles with the same rules and cards: Painted, Samurai (a Sengoku battlefield in the late afternoon sun, samurai against a Ming-style dynasty with war wagons, rocket carts and a war elephant), Future samurai (plasma katana and neon on a rainy night) and Classic. In the two samurai styles the units stand on the battlefield as figures.'],
     how: ['Play at most one land each turn, then deploy units and play actions.', 'Drag a unit upwards to attack, drag your own onto an attacker to block.', 'Press and hold a card to read it.'],
     facts: { Players: 'One, against the computer', Pace: 'Turn based', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'Opening hand'], ['painted', 'A crowded table']],
-    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+    shots: [['early', 'Opening hand'], ['samurai', 'Samurai: the battle lines']],
+    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
   },
   {
     id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
