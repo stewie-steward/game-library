@@ -1,0 +1,42 @@
+{
+ "schema": "review-followup-1",
+ "game": "siege-of-hollowmere",
+ "review": "2026-12-24",
+ "date": "2026-12-24",
+ "rules": "rules 2",
+ "text": "All eight points were worked on. You draw more cards and can buy one with spare gold, both ways to play now win about equally often, there are three levels with records, the first hand changes, the running siege and the sound setting are kept, card text is larger, orders given during a blow are carried out, and a phone can be held sideways.",
+ "points": [
+  {
+   "id": "siege-of-hollowmere-hand-runs-dry",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-rush-beats-care",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-same-start-no-goal",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-card-text-tiny",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-taps-swallowed",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-nothing-is-kept",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-shield-unexplained",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-sideways-tiny",
+   "status": "fixed"
+  }
+ ]
+}
