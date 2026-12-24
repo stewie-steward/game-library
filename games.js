@@ -47,10 +47,10 @@ const GAMES = [
     id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
     genre: 'Cozy garden', tagline: 'An old villa, a wild garden and a secret notebook.',
     about: ['You inherit a villa from an unknown uncle. Clear the overgrown garden and place flowers, bushes and trees. His wife was a legend of garden-design contests, and you are still invited.',
-      'The garden grows in real time, so you drop in a few times a day. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.',
+      'You choose how time runs: a garden for weeks in real time, where you drop in a few times a day, or a whole month in ten minutes. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.',
       'Four themes with the same rules: Cottage garden (the afternoon sun), Samurai (moss, raked gravel, a koi pond and a samurai manor in feudal Japan), Future samurai (the same garden at twilight in the plasma-katana age) and Retro.'],
-    how: ['One tap does the obvious thing: weed, water, harvest or clear.', 'Pick a plant below the garden, then tap free soil. Drag a plant to move it.', 'Each week brings a theme and a contest with three judges.'],
-    facts: { Players: 'One', Pace: 'Relaxed, a month of real time', Extras: 'Leaderboard and replays' },
+    how: ['One tap does the obvious thing: weed, water, harvest or clear.', 'Pick a plant below the garden, then tap free soil. Drag a plant to move it.', 'Each week brings a theme and a contest with three judges. Follow the theme: without it there is no first place.', 'On market days a prize feed turns your best plants into prize plants.'],
+    facts: { Players: 'One', Pace: 'Relaxed: a month of real time, or ten minutes', Extras: 'Sound, leaderboard and replays' },
     shots: [['early', 'The first morning'], ['painted', 'A garden in bloom'], ['samurai', 'The same garden, Samurai'], ['future', 'The same garden, Future samurai']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Cottage garden'], ['classic', 'Retro']]
   },
