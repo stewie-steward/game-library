@@ -8,7 +8,7 @@ const GAMES = [
     how: ['Tap a unit type, then a lane in your bottom row.', 'Grab the crate at the far end of the open lane for extra credits.', 'Puddles, barbed wire and dragon teeth shape every course.', 'Fight as plasma-katana samurai at night or as a Sengoku army in the evening sun (Settings, Video).'],
     facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
     shots: [['early', 'A new course'], ['future', 'Both armies on the move'], ['samurai', 'The same battle in Sengoku Japan']],
-    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['sprites', 'Sprites'], ['classic', 'Classic']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['sprites', 'Sprites'], ['classic', 'Retro']]
   },
   {
     id: 'castle-storm', name: 'Castle Storm', font: "'Cinzel', serif", accent: '#ff8a5a',
@@ -18,7 +18,7 @@ const GAMES = [
     how: ['Tap an empty slot to build, tap a building or tower to upgrade or sell it.', 'Barracks and archery train free defenders; the farm brings gold.', 'Tap the gate to repair or rebuild it.'],
     facts: { Players: 'One', Pace: 'Real time', Extras: 'Leaderboard and replays' },
     shots: [['early', 'A fresh castle'], ['painted', 'The swarm at the gate'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai']],
-    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Classic medieval'], ['classic-samurai', 'Classic samurai']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'English castle'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Retro'], ['classic-samurai', 'Retro samurai']]
   },
   {
     id: 'conquering-settlers', name: 'Conquering Settlers', font: "'Alegreya SC', serif", accent: '#9fd36a',
@@ -28,40 +28,40 @@ const GAMES = [
     how: ['Drag to scroll, pinch or use + and - to zoom; tap the minimap to jump.', 'Pick a building, place the ghost and press Build.', 'Tap a squad, then the map, to send it.'],
     facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
     shots: [['early', 'The first town center'], ['painted', 'Village and front line'], ['samurai', 'The same village, Samurai'], ['future', 'The same village, Future samurai']],
-    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Medieval landscape'], ['classic', 'Retro']]
   },
   {
     id: 'card-skirmish', name: 'Card Skirmish', font: "'Shippori Mincho B1', serif", accent: '#ff6a6a',
     genre: 'Card duel', tagline: 'Samurai Empire against the Celestial Dragon.',
     about: ['A card duel in a futuristic samurai world with two ready-made 40-card decks. Lands give supply, units attack and block, and damage stays on them.',
       'Three strengths of computer opponent. Bring it from 20 life to 0, or let it run out of cards.',
-      'Four art styles with the same rules and cards: Painted, Samurai (a Sengoku battlefield in the late afternoon sun, samurai against a Ming-style dynasty with war wagons, rocket carts and a war elephant), Future samurai (plasma katana and neon on a rainy night) and Classic. In the two samurai styles the units stand on the battlefield as figures.'],
+      'Four themes with the same rules and cards: Future samurai (plasma katana and neon on a rainy night), Samurai (a Sengoku battlefield in the late afternoon sun, samurai against a Ming-style dynasty with war wagons, rocket carts and a war elephant), Oil painting and Retro. In the two samurai themes the units stand on the battlefield as figures.'],
     how: ['Play at most one land each turn, then deploy units and play actions.', 'Drag a unit upwards to attack, drag your own onto an attacker to block.', 'Press and hold a card to read it.'],
     facts: { Players: 'One, against the computer', Pace: 'Turn based', Extras: 'Leaderboard and replays' },
     shots: [['early', 'Opening hand'], ['samurai', 'Samurai: the battle lines']],
-    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Oil painting'], ['classic', 'Retro']]
   },
   {
     id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
     genre: 'Cozy garden', tagline: 'An old villa, a wild garden and a secret notebook.',
     about: ['You inherit a villa from an unknown uncle. Clear the overgrown garden and place flowers, bushes and trees. His wife was a legend of garden-design contests, and you are still invited.',
       'The garden grows in real time, so you drop in a few times a day. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.',
-      'Four art styles with the same rules: Painted (a cottage garden in the afternoon sun), Samurai (moss, raked gravel, a koi pond and a samurai manor in feudal Japan), Future samurai (the same garden at twilight in the plasma-katana age) and Classic.'],
+      'Four themes with the same rules: Cottage garden (the afternoon sun), Samurai (moss, raked gravel, a koi pond and a samurai manor in feudal Japan), Future samurai (the same garden at twilight in the plasma-katana age) and Retro.'],
     how: ['One tap does the obvious thing: weed, water, harvest or clear.', 'Pick a plant below the garden, then tap free soil. Drag a plant to move it.', 'Each week brings a theme and a contest with three judges.'],
     facts: { Players: 'One', Pace: 'Relaxed, a month of real time', Extras: 'Leaderboard and replays' },
     shots: [['early', 'The first morning'], ['painted', 'A garden in bloom'], ['samurai', 'The same garden, Samurai'], ['future', 'The same garden, Future samurai']],
-    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Cottage garden'], ['classic', 'Retro']]
   },
   {
     id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', font: "'Grenze Gotisch', serif", accent: '#f0b94d',
     genre: 'Card battle', tagline: 'Hold your keep against an army of the dead.',
     about: ['The dead of the Gravewood march on your keep. You answer with farms, smithies, chapels and watchtowers, then send knights and longbowmen across the moat.',
       'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall.',
-      'Three art styles with the same rules, picked on the title screen: Medieval, Samurai (a moonlit Japanese castle against oni and vengeful spirits) and Future samurai (a neon citadel in the rain against the war machines of a dead city, with plasma blades and a railgun).'],
+      'Three themes with the same rules, picked on the title screen: Medieval, Samurai (a moonlit Japanese castle against oni and vengeful spirits) and Future samurai (a neon citadel in the rain against the war machines of a dead city, with plasma blades and a railgun).'],
     how: ['Tap a card, then a glowing place: buildings beside your keep, soldiers in front.', 'Soldiers wait one turn. Then tap one and tap its target.', 'Foes with a shield must be struck first.', 'Arrow Storm, Blessing and the Trebuchet (Laser Rain, Overcharge and the Railgun in Future samurai) turn a fight around.'],
     facts: { Players: 'One, against the computer', Pace: 'Turn based' },
     shots: [['title', 'Title screen'], ['title-samurai', 'Title screen, Samurai'], ['title-future', 'Title screen, Future samurai'], ['early', 'The first turn'], ['medieval', 'A full battlefield'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai'], ['action', 'The railgun strikes']],
-    styles: [['medieval', 'Medieval'], ['samurai', 'Samurai'], ['future', 'Future samurai']]
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
   }
 ];
 for (const g of GAMES) g.url = 'https://stewie-steward.github.io/' + g.id + '/';

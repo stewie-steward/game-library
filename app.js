@@ -14,22 +14,22 @@
   addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
 
   function shelf() {
-    return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots and art styles.'),
+    return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots and themes.'),
       el('div', { class: 'shelf' }, ...GAMES.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
         el('img', { src: cover(g), alt: 'Cover art of ' + g.name }),
         el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))))];
   }
 
-  // the same scene in every art style: a wipe between two of them, then all of them in a row
+  // the same scene in every theme: a wipe between two of them, then all of them in a row
   function compare(g) {
     const styles = g.styles;
-    if (styles.length < 2) return el('div', null, el('p', { class: 'note' }, 'This game has one art style, ' + styles[0][1] + '.'),
+    if (styles.length < 2) return el('div', null, el('p', { class: 'note' }, 'This game has one theme, ' + styles[0][1] + '.'),
       el('div', { class: 'strip' }, el('figure', null, zoom(shot(g, styles[0][0]), g.name + ', ' + styles[0][1]), el('figcaption', null, styles[0][1]))));
     let left = styles[styles.length - 1][0], right = styles[0][0];
     const label = id => styles.find(s => s[0] === id)[1];
     const a = el('img', { alt: '' }), b = el('img', { alt: '', class: 'right' }), la = el('span', { class: 'lab l' }), lb = el('span', { class: 'lab r' });
     const wipe = el('div', { class: 'wipe' });
-    const range = el('input', { type: 'range', min: '0', max: '100', value: '50', 'aria-label': 'Move the divider between the two styles', oninput: () => wipe.style.setProperty('--x', range.value + '%') });
+    const range = el('input', { type: 'range', min: '0', max: '100', value: '50', 'aria-label': 'Move the divider between the two themes', oninput: () => wipe.style.setProperty('--x', range.value + '%') });
     wipe.append(a, b, el('div', { class: 'bar' }), la, lb, range);
     const rows = [['Left side', () => left, v => { left = v; }], ['Right side', () => right, v => { right = v; }]].map(([title, get, set]) => {
       const row = el('div', { class: 'pick', role: 'group', 'aria-label': title }, el('b', null, title));
@@ -61,11 +61,11 @@
             el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
       el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'Tap a picture to enlarge it.'),
         el('div', { class: 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
-      el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each art style.'), compare(g))];
+      el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))];
   }
 
   function visuals() {
-    return [el('p', { class: 'lead' }, 'Compare the art styles of every game, each on the same demo scene.'),
+    return [el('p', { class: 'lead' }, 'Compare the themes of every game, each on the same demo scene.'),
       ...GAMES.map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
   }
 
