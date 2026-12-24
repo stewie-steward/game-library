@@ -1,0 +1,46 @@
+{
+ "schema": "review-followup-1",
+ "game": "conquering-settlers",
+ "review": "2026-12-24",
+ "date": "2026-12-24",
+ "rules": "rules 9",
+ "text": null,
+ "points": [
+  {
+   "id": "conquering-settlers-goods-pile-up",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-attack-without-place",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-refused-stays-refused",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-wave-jump",
+   "status": "open"
+  },
+  {
+   "id": "conquering-settlers-long-match",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-hidden-in-trees",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-no-sound",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-small-group-buttons",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-end-screen-style",
+   "status": "fixed"
+  }
+ ]
+}

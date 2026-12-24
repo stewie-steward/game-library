@@ -27,9 +27,9 @@ const GAMES = [
     id: 'conquering-settlers', name: 'Conquering Settlers', font: "'Alegreya SC', serif", accent: '#9fd36a',
     genre: 'Real-time strategy', tagline: 'Build a village, then take theirs.',
     about: ['Every map is random. Your town center sits in one corner, the enemy village in the other, with woods, ore and water between.',
-      'Set up timber camps, hunters and miners, keep your carriers busy, train squads, hold off the attack waves and then destroy the enemy town center.'],
-    how: ['Drag to scroll, pinch or use + and - to zoom; tap the minimap to jump.', 'Pick a building, place the ghost and press Build.', 'Tap a squad, then the map, to send it.'],
-    facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Leaderboard and replays' },
+      'Set up timber camps, hunters and miners, keep your carriers busy, train squads, hold off the attack waves and then destroy the enemy town center. What piles up can be traded for what is missing, at the same price for both sides.'],
+    how: ['Drag to scroll, pinch or use + and - to zoom; tap the minimap to jump.', 'Pick a building, place the ghost and press Build.', 'Tap a squad, then the map, to send it. Squads that stand still help a building under attack near them.', 'The clock shows how big the next wave is. A red arrow leads to a building under attack.', 'Play the quiet parts at 2x or 4x.'],
+    facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Sound, leaderboard and replays' },
     shots: [['early', 'The first town center'], ['painted', 'Village and front line'], ['samurai', 'The same village, Samurai'], ['future', 'The same village, Future samurai']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Medieval landscape'], ['classic', 'Retro']]
   },
