@@ -67,37 +67,37 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
   },
   {
-    id: 'kemari-clash', name: 'Kemari Clash', soon: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
+    id: 'cool-smash', name: 'Cool Smash', soon: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
     genre: 'Samurai volley', tagline: 'One net, one ball, three arts of war.',
-    about: ['Coming to Windows. Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
+    about: ['Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
       'Three arts, one duel. In Classic only your body plays the ball. In Katana one well-timed cut turns a save into a strike. In Archer nobody touches the ball: three arrows must carry it back over the net, and every arrow that sticks makes it heavier.',
       'The ball heats up with every pass and flies faster and faster, so a rally is over in seconds and the next one is always worth it. Win a round in two of the three arts to take the match.',
       'Four fighters: Renji the duelist, Iwao the wall, Shiori the wind and Kaede the hawk. Each exists twice, in the age of plasma katanas and in the time of the warring provinces.'],
     how: ['Run, jump and one action button: that is all.', 'Stand under the ball to send it up, behind it to send it across. Three touches, then it has to be over.', 'Katana: hold towards the net for a drive, hold down in the air for the finishing cut. The sweet spot lies a hand\'s width behind the tip. And do not miss.', 'Archer: hold to draw, let go to shoot. Your place decides where the ball goes. Save the third arrow.', 'Play a friend at the same screen, with gamepads or on one keyboard, or the computer in three strengths.'],
-    facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Extras: 'Planned for Windows, with sound, gamepads, leaderboard and replays' },
+    facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Extras: 'Planned for Windows and the browser, with sound, gamepads and replays' },
     shots: [['future', 'Artwork: a falling cut above the citadel'], ['samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
   },
   {
-    id: 'steel-for-crane-pass', name: 'Steel for Crane Pass', soon: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
+    id: 'continuous-steel', name: 'Continuous Steel', soon: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
     genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
     about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
       'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
       'The front is always in sight. It uses up what you send and asks for something else tomorrow. After a hard night a letter comes down from the pass and tells you exactly what your last convoy changed.'],
     how: ['Follow the front at the top of the screen: each pass shows how many minutes its stores will last.', 'Drag to lay a belt; it finds its corners by itself.', 'Listen to the scouts: they tell you five minutes ahead what is coming.', 'Bring home salvage from the battlefield. The heart of every tank is made from it.', 'Win back the castles one by one, until two of the three enemy fortresses have fallen.'],
-    facts: { Players: 'One', Pace: 'Real time, with pause', Platform: 'Windows and Linux desktop' },
+    facts: { Players: 'One', Pace: 'Real time, with pause', Platform: 'Planned for Windows, Linux and the browser' },
     shots: [['valley', 'Concept painting: the valley at dusk'], ['forges', 'Concept painting: forges, belts and a wet stone floor'], ['hall', 'Concept painting: a tank leaves the great hall'], ['pass', 'Concept painting: the convoys of Crane Pass']],
     styles: [['future', 'Future samurai']]
   },
   {
-    id: 'iron-daimyo', name: 'Iron Daimyo', soon: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
-    genre: 'Real-time strategy', tagline: 'One valley. Two banners. Five villages between them.',
-    about: ['A big real-time strategy game for the desktop: raise a castle town, feed it with rice and lead your squads across a wide valley against a rival daimyo.',
+    id: 'clashing-shadows', name: 'Clashing Shadows', soon: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
+    genre: 'Real-time strategy', tagline: 'One valley. Two armies. Five villages between them.',
+    about: ['A big real-time strategy game for the desktop: raise a castle town, feed it with rice and lead your squads across a wide valley against a rival commander. Lead the Samurai or the Celestial Dragon Dynasty; the ninjas of the Shadow Shogunate come later.',
       'Your storehouses run dry, so sooner or later you must leave your walls. Five villages lie between the two castles. Whoever holds them has the income, and whoever holds most of them long enough wins without storming the keep.',
       'Every squad has its prey and its hunter: long spears stop riders, riders ride down gunners, guns break armour. The rival general scouts, expands, attacks and retreats by the same rules as you.',
       'Two complete looks with the same rules: Future samurai, with plasma blades, steel horses and armoured fortress wagons in blue twilight, and Samurai, with matchlocks, war wagons and castle walls in autumn light.'],
     how: ['Send builders to raise granaries, dojos and war yards wherever you dare.', 'Train squads that answer what your scouts have seen.', 'Take villages early and guard the way your porters walk.', 'Win by bringing down the enemy\'s keep, by holding most of the villages, or by making the rival general give up.'],
-    facts: { Players: 'One, against the computer', Pace: 'Real time, about a quarter of an hour', Extras: 'Planned for Windows and Linux, with replays' },
+    facts: { Players: 'One, against the computer', Pace: 'Real time, about a quarter of an hour', Extras: 'Planned for Windows, Linux and the browser, with replays' },
     shots: [['future', 'Battle for the village (concept picture)'], ['samurai', 'The same battle, Samurai (concept picture)']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
   }
