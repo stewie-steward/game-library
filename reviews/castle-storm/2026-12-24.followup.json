@@ -1,0 +1,58 @@
+{
+ "schema": "review-followup-1",
+ "game": "castle-storm",
+ "review": "2026-12-24",
+ "date": "2026-12-24",
+ "rules": "rules 7",
+ "text": "Raids fill the quiet middle, a sign at the gate shows when you can repair it, a run survives a reload, and the game has sound.",
+ "points": [
+  {
+   "id": "castle-storm-quiet-middle",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-reload-loses-run",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-theme-names-cut",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-gate-repair-hidden",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-dark-enemies",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-white-flashes",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-no-sound",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-one-map",
+   "status": "open"
+  },
+  {
+   "id": "castle-storm-boss-words",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-sideways-tiny",
+   "status": "open"
+  },
+  {
+   "id": "castle-storm-small-labels",
+   "status": "open"
+  },
+  {
+   "id": "castle-storm-hard-pays-nothing",
+   "status": "open"
+  }
+ ]
+}
