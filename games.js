@@ -77,6 +77,17 @@ const GAMES = [
     facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Extras: 'Planned for Windows, with sound, gamepads, leaderboard and replays' },
     shots: [['future', 'Artwork: a falling cut above the citadel'], ['samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
+  },
+  {
+    id: 'steel-for-crane-pass', name: 'Steel for Crane Pass', soon: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
+    genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
+    about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
+      'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
+      'The front is always in sight. It uses up what you send and asks for something else tomorrow. After a hard night a letter comes down from the pass and tells you exactly what your last convoy changed.'],
+    how: ['Follow the front at the top of the screen: each pass shows how many minutes its stores will last.', 'Drag to lay a belt; it finds its corners by itself.', 'Listen to the scouts: they tell you five minutes ahead what is coming.', 'Bring home salvage from the battlefield. The heart of every tank is made from it.', 'Win back the castles one by one, until two of the three enemy fortresses have fallen.'],
+    facts: { Players: 'One', Pace: 'Real time, with pause', Platform: 'Windows and Linux desktop' },
+    shots: [['valley', 'Concept painting: the valley at dusk'], ['forges', 'Concept painting: forges, belts and a wet stone floor'], ['hall', 'Concept painting: a tank leaves the great hall'], ['pass', 'Concept painting: the convoys of Crane Pass']],
+    styles: [['future', 'Future samurai']]
   }
 ];
 for (const g of GAMES) if (!g.soon) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
