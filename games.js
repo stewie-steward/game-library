@@ -88,6 +88,18 @@ const GAMES = [
     facts: { Players: 'One', Pace: 'Real time, with pause', Platform: 'Windows and Linux desktop' },
     shots: [['valley', 'Concept painting: the valley at dusk'], ['forges', 'Concept painting: forges, belts and a wet stone floor'], ['hall', 'Concept painting: a tank leaves the great hall'], ['pass', 'Concept painting: the convoys of Crane Pass']],
     styles: [['future', 'Future samurai']]
+  },
+  {
+    id: 'iron-daimyo', name: 'Iron Daimyo', soon: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
+    genre: 'Real-time strategy', tagline: 'One valley. Two banners. Five villages between them.',
+    about: ['A big real-time strategy game for the desktop: raise a castle town, feed it with rice and lead your squads across a wide valley against a rival daimyo.',
+      'Your storehouses run dry, so sooner or later you must leave your walls. Five villages lie between the two castles. Whoever holds them has the income, and whoever holds most of them long enough wins without storming the keep.',
+      'Every squad has its prey and its hunter: long spears stop riders, riders ride down gunners, guns break armour. The rival general scouts, expands, attacks and retreats by the same rules as you.',
+      'Two complete looks with the same rules: Future samurai, with plasma blades, steel horses and armoured fortress wagons in blue twilight, and Samurai, with matchlocks, war wagons and castle walls in autumn light.'],
+    how: ['Send builders to raise granaries, dojos and war yards wherever you dare.', 'Train squads that answer what your scouts have seen.', 'Take villages early and guard the way your porters walk.', 'Win by bringing down the enemy\'s keep, by holding most of the villages, or by making the rival general give up.'],
+    facts: { Players: 'One, against the computer', Pace: 'Real time, about a quarter of an hour', Extras: 'Planned for Windows and Linux, with replays' },
+    shots: [['future', 'Battle for the village (concept picture)'], ['samurai', 'The same battle, Samurai (concept picture)']],
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
   }
 ];
 for (const g of GAMES) if (!g.soon) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
