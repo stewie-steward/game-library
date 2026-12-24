@@ -4,7 +4,7 @@
  "review": "2026-12-24",
  "date": "2026-12-24",
  "rules": "rules 3",
- "text": "Artillery alone no longer wins, every unit now shows what it beats, defending pays credits, and the game has sound.",
+ "text": "Artillery alone no longer wins, every unit now shows what it beats, defending pays credits, the game has sound, and it plays on a phone held sideways.",
  "points": [
   {
    "id": "col-strat-one-plan-wins",
@@ -52,7 +52,7 @@
   },
   {
    "id": "col-strat-sideways-tiny",
-   "status": "open"
+   "status": "fixed"
   }
  ]
 }
