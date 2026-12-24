@@ -55,11 +55,11 @@ const GAMES = [
     genre: 'Card battle', tagline: 'Hold your keep against an army of the dead.',
     about: ['The dead of the Gravewood march on your keep. You answer with farms, smithies, chapels and watchtowers, then send knights and longbowmen across the moat.',
       'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall.',
-      'Play it medieval, or switch to Samurai on the title screen: a moonlit Japanese castle against oni and vengeful spirits, with the same rules.'],
-    how: ['Tap a card, then a glowing place: buildings beside your keep, soldiers in front.', 'Soldiers wait one turn. Then tap one and tap its target.', 'Foes with a shield must be struck first.', 'Arrow Storm, Blessing and the Trebuchet turn a fight around.'],
+      'Three art styles with the same rules, picked on the title screen: Medieval, Samurai (a moonlit Japanese castle against oni and vengeful spirits) and Future samurai (a neon citadel in the rain against the war machines of a dead city, with plasma blades and a railgun).'],
+    how: ['Tap a card, then a glowing place: buildings beside your keep, soldiers in front.', 'Soldiers wait one turn. Then tap one and tap its target.', 'Foes with a shield must be struck first.', 'Arrow Storm, Blessing and the Trebuchet (Laser Rain, Overcharge and the Railgun in Future samurai) turn a fight around.'],
     facts: { Players: 'One, against the computer', Pace: 'Turn based' },
-    shots: [['title', 'Title screen'], ['title-samurai', 'Title screen, Samurai'], ['early', 'The first turn'], ['medieval', 'A full battlefield'], ['samurai', 'The same battle, Samurai'], ['action', 'The trebuchet strikes']],
-    styles: [['samurai', 'Samurai'], ['medieval', 'Medieval']]
+    shots: [['title', 'Title screen'], ['title-samurai', 'Title screen, Samurai'], ['title-future', 'Title screen, Future samurai'], ['early', 'The first turn'], ['medieval', 'A full battlefield'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai'], ['action', 'The railgun strikes']],
+    styles: [['medieval', 'Medieval'], ['samurai', 'Samurai'], ['future', 'Future samurai']]
   }
 ];
 for (const g of GAMES) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
