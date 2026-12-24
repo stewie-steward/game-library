@@ -15,9 +15,10 @@ const GAMES = [
     id: 'castle-storm', name: 'Castle Storm', font: "'Cinzel', serif", accent: '#ff8a5a',
     genre: 'Castle defence', tagline: 'Keep the gate shut and the king alive.',
     about: ['Your castle stands in the middle of the map with the king in its courtyard. Red swarms come without a break, mostly at the gate, the rest from the flanks and the back.',
-      'Place buildings inside the walls and towers on them. When the storm breaks, a siege tower or a battering ram is on its way. There is no victory, only how long you last.'],
-    how: ['Tap an empty slot to build, tap a building or tower to upgrade or sell it.', 'Barracks and archery train free defenders; the farm brings gold.', 'Tap the gate to repair or rebuild it.'],
-    facts: { Players: 'One', Pace: 'Real time', Extras: 'Leaderboard and replays' },
+      'Place buildings inside the walls and towers on them. When the storm breaks, a siege tower or a battering ram is on its way. There is no victory, only how long you last.',
+      'Between the storms come raids with a plan of their own: powder carriers for the gate, archers on one flank, climbers over the wall, brutes. Every beaten boss gives you one of three rewards to choose.'],
+    how: ['Tap an empty slot to build, tap a building or tower to upgrade or sell it.', 'Barracks and archery train free defenders; the farm brings gold.', 'When the gate is in trouble, a sign with the price appears: one tap repairs it.', 'Arrows at the edge and a line below the field warn of the next raid.'],
+    facts: { Players: 'One', Pace: 'Real time', Extras: 'Sound, leaderboard and replays' },
     shots: [['early', 'A fresh castle'], ['painted', 'The swarm at the gate'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'English castle'], ['models-medieval', '3D medieval'], ['models-samurai', '3D samurai'], ['classic-medieval', 'Retro'], ['classic-samurai', 'Retro samurai']]
   },
