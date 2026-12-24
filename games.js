@@ -45,11 +45,12 @@ const GAMES = [
     id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
     genre: 'Cozy garden', tagline: 'An old villa, a wild garden and a secret notebook.',
     about: ['You inherit a villa from an unknown uncle. Clear the overgrown garden and place flowers, bushes and trees. His wife was a legend of garden-design contests, and you are still invited.',
-      'The garden grows in real time, so you drop in a few times a day. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.'],
+      'The garden grows in real time, so you drop in a few times a day. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.',
+      'Four art styles with the same rules: Painted (a cottage garden in the afternoon sun), Samurai (moss, raked gravel, a koi pond and a samurai manor in feudal Japan), Future samurai (the same garden at twilight in the plasma-katana age) and Classic.'],
     how: ['One tap does the obvious thing: weed, water, harvest or clear.', 'Pick a plant below the garden, then tap free soil. Drag a plant to move it.', 'Each week brings a theme and a contest with three judges.'],
     facts: { Players: 'One', Pace: 'Relaxed, a month of real time', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'The first morning'], ['painted', 'A garden in bloom']],
-    styles: [['painted', 'Painted'], ['classic', 'Classic']]
+    shots: [['early', 'The first morning'], ['painted', 'A garden in bloom'], ['samurai', 'The same garden, Samurai'], ['future', 'The same garden, Future samurai']],
+    styles: [['painted', 'Painted'], ['samurai', 'Samurai'], ['future', 'Future samurai'], ['classic', 'Classic']]
   },
   {
     id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', font: "'Grenze Gotisch', serif", accent: '#f0b94d',
