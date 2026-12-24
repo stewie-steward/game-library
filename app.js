@@ -73,11 +73,15 @@
       ...(rows.length > 1 ? [el('h3', null, 'Older reviews'), ...rows.slice(1).map(r => reviewBlock(g, r, false))] : []));
   }
 
+  // `soon: true` in games.js = in the works: own shelf, no Play button, artwork instead of screenshots, not on the Visuals page
+  const ready = GAMES.filter(g => !g.soon), soon = GAMES.filter(g => g.soon);
+  const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
+    el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, 'In the works') : last(g) ? score(last(g).overall) : null,
+    el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))));
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
-      el('div', { class: 'shelf' }, ...GAMES.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
-        el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), last(g) ? score(last(g).overall) : null,
-        el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))))];
+      covers(ready),
+      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games for the desktop that are still being planned. They cannot be played yet, and names and details may change.'), covers(soon)) : null].filter(Boolean);
   }
 
   // the same scene in every theme: a wipe between two of them, then all of them in a row
@@ -116,19 +120,19 @@
           el('div', { class: 'art' }, el('img', { src: cover(g), alt: 'Cover art of ' + g.name, width: '720', height: '977' })),
           el('div', null,
             el('h1', { style: 'font-family:' + g.font }, g.name), el('p', { class: 'tag' }, g.tagline),
-            el('a', { class: 'play', href: g.url }, '▶ Play'),
+            g.soon ? el('p', { class: 'wait' }, 'In the works. It cannot be played yet.') : el('a', { class: 'play', href: g.url }, '▶ Play'),
             last(g) ? el('button', { type: 'button', class: 'toreview', onclick: () => document.getElementById('review').scrollIntoView() }, score(last(g).overall), el('span', null, last(g).headline)) : null,
             el('dl', null, ...Object.entries(Object.assign({ Genre: g.genre }, g.facts)).map(([k, v]) => el('div', null, el('dt', null, k), el('dd', null, v)))),
-            el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
-      el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'Tap a picture to enlarge it.'),
-        el('div', { class: 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
+            el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, g.soon ? 'How it will play' : 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
+      el('section', null, el('h2', null, g.soon ? 'Artwork' : 'Screenshots'), el('p', { class: 'lead' }, g.soon ? 'How it is meant to look, not pictures from the game. Tap one to enlarge it.' : 'Tap a picture to enlarge it.'),
+        el('div', { class: g.soon ? 'strip wide' : 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
       reviews(g),
-      el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
+      g.soon ? null : el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
   }
 
   function visuals() {
     return [el('p', { class: 'lead' }, 'Compare the themes of every game, each on the same demo scene.'),
-      ...GAMES.map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
+      ...ready.map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
   }
 
   function route(keep) {

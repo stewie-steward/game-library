@@ -1,4 +1,5 @@
-/* The games in the library. To add one: an entry here, a cover in img/covers/<id>.webp and screenshots in img/shots/<id>--<name>.webp */
+/* The games in the library. To add one: an entry here, a cover in img/covers/<id>.webp and screenshots in img/shots/<id>--<name>.webp
+   A game that cannot be played yet has `soon: true`; its shots are artwork in 16:9. Remove it when the game is out. */
 const GAMES = [
   {
     id: 'col-strat', name: 'Col Strat', font: "'Chakra Petch', sans-serif", accent: '#55d6ff',
@@ -64,6 +65,18 @@ const GAMES = [
     facts: { Players: 'One, against the computer', Pace: 'Turn based' },
     shots: [['title', 'Title screen'], ['title-samurai', 'Title screen, Samurai'], ['title-future', 'Title screen, Future samurai'], ['early', 'The first turn'], ['medieval', 'A full battlefield'], ['samurai', 'The same battle, Samurai'], ['future', 'The same battle, Future samurai'], ['action', 'The railgun strikes']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
+  },
+  {
+    id: 'kemari-clash', name: 'Kemari Clash', soon: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
+    genre: 'Samurai volley', tagline: 'One net, one ball, three arts of war.',
+    about: ['Coming to Windows. Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
+      'Three arts, one duel. In Classic only your body plays the ball. In Katana one well-timed cut turns a save into a strike. In Archer nobody touches the ball: three arrows must carry it back over the net, and every arrow that sticks makes it heavier.',
+      'The ball heats up with every pass and flies faster and faster, so a rally is over in seconds and the next one is always worth it. Win a round in two of the three arts to take the match.',
+      'Four fighters: Renji the duelist, Iwao the wall, Shiori the wind and Kaede the hawk. Each exists twice, in the age of plasma katanas and in the time of the warring provinces.'],
+    how: ['Run, jump and one action button: that is all.', 'Stand under the ball to send it up, behind it to send it across. Three touches, then it has to be over.', 'Katana: hold towards the net for a drive, hold down in the air for the finishing cut. The sweet spot lies a hand\'s width behind the tip. And do not miss.', 'Archer: hold to draw, let go to shoot. Your place decides where the ball goes. Save the third arrow.', 'Play a friend at the same screen, with gamepads or on one keyboard, or the computer in three strengths.'],
+    facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Extras: 'Planned for Windows, with sound, gamepads, leaderboard and replays' },
+    shots: [['future', 'Artwork: a falling cut above the citadel'], ['samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
   }
 ];
-for (const g of GAMES) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
+for (const g of GAMES) if (!g.soon) g.url = 'https://stewie-steward.github.io/' + g.id + '/';

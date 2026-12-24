@@ -10,7 +10,7 @@
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@800&family=Chakra+Petch:wght@700&family=Cinzel:wght@800&family=DM+Serif+Display&family=Grenze+Gotisch:wght@800&family=Outfit:wght@400;500;700;800&family=Shippori+Mincho+B1:wght@800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@800&family=Chakra+Petch:wght@700&family=Cinzel:wght@800&family=DM+Serif+Display&family=Grenze+Gotisch:wght@800&family=Outfit:wght@400;500;700;800&family=Shippori+Mincho+B1:wght@800&family=Yuji+Boku&display=swap">
 <style>
 /* One dark "shelf" look: the cover paintings carry the colour, the chrome stays quiet. */
 :root{color-scheme:dark;--bg:#0b0d14;--panel:#141826;--line:#283048;--ink:#eef0f8;--mute:#98a0b8;--accent:#f0b94d;--ui:'Outfit',system-ui,sans-serif}
@@ -121,6 +121,10 @@ figcaption{font-size:13px;color:var(--mute);margin-top:8px;text-align:center}
 .note{color:var(--mute);font-size:14px}
 .all{margin-top:18px}
 .all figure{width:min(40vw,170px)}
+/* games in the works */
+.cover .soon{position:absolute;top:10px;right:10px;padding:8px 11px;border-radius:11px;background:#080a12e0;box-shadow:0 0 0 1px #ffffff2e;font-weight:800;font-size:12px;line-height:1;color:var(--ink)}
+.wait{display:inline-block;margin:0;padding:12px 18px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-weight:700}
+.wide figure{width:min(84vw,520px)}.wide figure img{aspect-ratio:16/9;object-fit:cover}
 /* lightbox */
 #box{position:fixed;inset:0;background:#05060af2;display:flex;align-items:center;justify-content:center;padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));z-index:10;cursor:zoom-out}
 #box[hidden]{display:none}
