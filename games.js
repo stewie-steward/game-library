@@ -37,11 +37,11 @@ const GAMES = [
     id: 'card-skirmish', name: 'Card Skirmish', font: "'Shippori Mincho B1', serif", accent: '#ff6a6a',
     genre: 'Card duel', tagline: 'Samurai Empire against the Celestial Dragon.',
     about: ['A card duel in a futuristic samurai world with two ready-made 40-card decks. Lands give supply, units attack and block, and damage stays on them.',
-      'Three strengths of computer opponent. Bring it from 20 life to 0, or let it run out of cards.',
+      'Three strengths of computer opponent, and the hard one plans its turns ahead without looking at your cards. Bring it from 20 life to 0, or let it run out of cards. Short hints lead you through the first match.',
       'Four themes with the same rules and cards: Future samurai (plasma katana and neon on a rainy night), Samurai (a Sengoku battlefield in the late afternoon sun, samurai against a Ming-style dynasty with war wagons, rocket carts and a war elephant), Oil painting and Retro. In the two samurai themes the units stand on the battlefield as figures.'],
-    how: ['Play at most one land each turn, then deploy units and play actions.', 'Drag a unit upwards to attack, drag your own onto an attacker to block.', 'Press and hold a card to read it.'],
-    facts: { Players: 'One, against the computer', Pace: 'Turn based', Extras: 'Leaderboard and replays' },
-    shots: [['early', 'Opening hand'], ['samurai', 'Samurai: the battle lines']],
+    how: ['Start with 3 or 4 lands: you may change your first hand once.', 'Play at most one land each turn, then deploy units and play actions.', 'Drag a unit upwards to attack, drag your own onto an attacker to block.', 'Press and hold a card to read it.'],
+    facts: { Players: 'One, against the computer', Pace: 'Turn based', Extras: 'Sound, leaderboard and replays' },
+    shots: [['early', 'The first turn'], ['samurai', 'Samurai: the battle lines']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Oil painting'], ['classic', 'Retro']]
   },
   {

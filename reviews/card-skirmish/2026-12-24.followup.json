@@ -1,0 +1,42 @@
+{
+ "schema": "review-followup-1",
+ "game": "card-skirmish",
+ "review": "2026-12-24",
+ "date": "2026-12-24",
+ "rules": "rules 3",
+ "text": "Hints in the first match, bigger cards with full names, sounds, a fairer first hand and a hard level that plans ahead. Matches of older rules go on.",
+ "points": [
+  {
+   "id": "card-skirmish-no-guided-start",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-names-cut",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-hard-is-not-hard",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-land-luck",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-attackers-forgotten",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-empty-middle",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-no-sound",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-tiny-labels",
+   "status": "fixed"
+  }
+ ]
+}
