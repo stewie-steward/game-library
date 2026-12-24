@@ -1,0 +1,188 @@
+{
+ "schema": "game-review-1",
+ "game": "castle-storm",
+ "date": "2026-12-24",
+ "version": {
+  "rules": "rules 6",
+  "commit": "aa7b3fa"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 44.4,
+  "stepped_min": 0,
+  "runs": 4
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Gold is always short, and turrets, soldiers, healing and income need each other. After two runs I built nearly the same castle in the same order, which keeps it from an 8."
+  },
+  {
+   "id": "balance",
+   "score": 5,
+   "text": "The first two minutes and the last three are gripping. Between them the gate stood at full strength for about six minutes in both long runs, and hard only made the end come two minutes sooner."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Slots are large, and each panel shows price, effect and range before you pay. Repairing the gate is possible but nothing points to it, and selling happens at once."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "A night castle under cherry trees that makes you look twice, and the Samurai and English looks are just as good. Enemies are dark on dark, and the big storm comes without a sound."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "One tap to the castle, one sentence of help, and marked places that ask to be tapped. The panels teach the rest while you play, except for the gate."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "The score list and the wish to last longer pull you into a second run. The castle, the map and the order of threats stay the same each time."
+  },
+  {
+   "id": "technical",
+   "score": 6,
+   "text": "No error in 44 minutes, even with more than 250 enemies on the field. But a reload throws away the run, and a run can last a quarter of an hour."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "Three difficulties, a pause in the menu and clear words on every button. Lightning turns the whole field white every few seconds during a storm, and that cannot be switched off."
+  }
+ ],
+ "headline": "A fine siege with a long quiet middle",
+ "verdict": "Recommended if you like to build a defence and watch it hold. Bring a quarter of an hour: the opening and the fall are great, the six minutes between them are not.",
+ "summary": "Enemies come from all sides, gold is short, and your king stands in the middle of a beautiful night castle. Building feels good from the first tap. The middle of a run is too safe, and closing the page costs you everything.",
+ "body": [
+  "Your king stands in a courtyard, and enemies come out of the woods without a break. You tap marked places to build turrets on the walls, big guns in the corners and barracks, farms or a shrine inside. There is no victory. You hold out as long as you can.",
+  "The start is tight and fair. With 160 gold you can afford two turrets, and the first swarm already hits the gate. At two minutes a storm rolls in with a ram, and my gate fell to 362 of 1000 before a shrine healed it again.",
+  "Then my castle was simply too good. From about 3:30 to 9:30 the gate was nearly always at full strength, and I waited ten to forty seconds for the next upgrade. A siege tower docks now and then, but the turrets deal with it.",
+  "The end makes up for much of that. In the thirteenth minute a ram broke the gate, my soldiers fought in the gap, and dozens of dark figures pressed against the walls. The king fell at 15:51. On hard the same fall took less than fifty seconds, from an untouched gate to the end.",
+  "Seven looks are included. The painted ones are splendid, the simple ones are easier to read. In the default look the enemies are dark shapes on dark ground, and only the red under their feet gives them away.",
+  "Play it when you have a real break, not between two stops of the bus. There is no way to save a run or to speed up the calm part."
+ ],
+ "good": [
+  {
+   "text": "With money for one thing at a time, turret, soldiers, farm and shrine are all good and all urgent.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Every panel shows price, effect and range before you decide.",
+   "category": "controls"
+  },
+  {
+   "text": "The painted castles are among the best looking things you will see in a free browser game.",
+   "category": "presentation"
+  },
+  {
+   "text": "The last stand at the broken gate is a real climax.",
+   "category": "balance"
+  },
+  {
+   "text": "A clear countdown warns of each boss.",
+   "category": "first_session"
+  }
+ ],
+ "bad": [
+  {
+   "id": "castle-storm-quiet-middle",
+   "severity": "major",
+   "category": "balance",
+   "text": "Between about 3:30 and 9:30 a decent castle is in no danger, and you mostly wait for gold."
+  },
+  {
+   "id": "castle-storm-reload-loses-run",
+   "severity": "minor",
+   "category": "technical",
+   "text": "A reload, or the phone closing the page, throws away a run that can be fifteen minutes long."
+  },
+  {
+   "id": "castle-storm-theme-names-cut",
+   "severity": "minor",
+   "category": "controls",
+   "text": "In the settings the names of the seven looks are cut off, so you cannot read what you choose."
+  },
+  {
+   "id": "castle-storm-gate-repair-hidden",
+   "severity": "minor",
+   "category": "first_session",
+   "text": "You can repair or rebuild the gate for gold, but nothing on the screen says so."
+  },
+  {
+   "id": "castle-storm-dark-enemies",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the default look the enemies are dark figures on dark ground."
+  },
+  {
+   "id": "castle-storm-white-flashes",
+   "severity": "minor",
+   "category": "accessibility",
+   "text": "During a storm lightning turns the whole field white every two to five seconds, and you cannot switch it off."
+  },
+  {
+   "id": "castle-storm-no-sound",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "There is no sound at all, so storm, ram and the fall of the gate happen in silence."
+  },
+  {
+   "id": "castle-storm-one-map",
+   "severity": "polish",
+   "category": "replay",
+   "text": "Castle, places and the order of threats are the same in every run."
+  },
+  {
+   "id": "castle-storm-boss-words",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The end screen counts \"siege towers\" and \"boss\" for the same number, rams included."
+  },
+  {
+   "id": "castle-storm-sideways-tiny",
+   "severity": "polish",
+   "category": "technical",
+   "text": "On a phone held sideways the castle is only a stamp."
+  },
+  {
+   "id": "castle-storm-small-labels",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Labels in the menu and the notes under the prices are tiny."
+  },
+  {
+   "id": "castle-storm-hard-pays-nothing",
+   "severity": "polish",
+   "category": "replay",
+   "text": "Hard gives no extra points, so the same skill earns fewer points there."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness with hundreds of enemies, heat and battery are unknown."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has none."
+  },
+  {
+   "what": "A full run on easy",
+   "why": "I stopped two easy runs after about two minutes."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The two buttons for it are greyed out."
+  }
+ ]
+}

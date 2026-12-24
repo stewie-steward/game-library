@@ -1,0 +1,188 @@
+{
+ "schema": "game-review-1",
+ "game": "col-strat",
+ "date": "2026-12-24",
+ "version": {
+  "rules": "rules 2",
+  "commit": "cb9650c"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 34.5,
+  "stepped_min": 0,
+  "runs": 10
+ },
+ "overall": 5.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 5,
+   "text": "The idea is good: every purchase either attacks or defends, and you never have money for both. But one unit in the two right lanes wins so often that the other five become decoration."
+  },
+  {
+   "id": "balance",
+   "score": 5,
+   "text": "Matches are short and several of mine ended close, with 125 to 412 of 1600 base points left. A fixed list of purchases beat hard twice without a look at the board, and difficulty only changes the enemy's income."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Pick a unit, tap a lane, done, and a lane flashes red when you cannot pay. The round arrow does not restart but reshuffles the field, and the button for the next match sits where you were just tapping."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "Six painted units stay easy to tell apart, and the medieval look is lovely. In the default look one obstacle can hardly be seen, the field is often empty, and there is no sound."
+  },
+  {
+   "id": "first_session",
+   "score": 5,
+   "text": "One tap to the battle, and the first right move is easy to guess. What the units are good at, what the obstacles do and what the box in the corner gives is never said."
+  },
+  {
+   "id": "replay",
+   "score": 5,
+   "text": "New obstacles every time, a score list and replays you can watch and share. The score gives nothing extra for hard, so the easiest setting tops the list."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "It starts in about three seconds and showed no error during the whole review. A reload in a running match loses it."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "Friend and foe also differ by brightness and by the colour of their bars, and you can pause and slow down the income. Some menu labels are very small."
+  }
+ ],
+ "headline": "A handsome lane battle with one answer too many",
+ "verdict": "Good for two or three quick matches if you like lane battles. Its biggest weakness: artillery in the right lanes wins almost everything, even on hard.",
+ "summary": "Six units, seven lanes, two bases, two minutes. The race between attack and defence can be tense, but one plan wins far too often and the game never explains its units.",
+ "body": [
+  "You buy units and drop them into one of seven lanes. They walk forward on their own and shoot what they meet, then the enemy base at the top right. Your own base sits at the bottom left, so the left lanes defend and the right lanes attack.",
+  "That layout is the best idea here. Every purchase is a choice between holding and hurting. In my first match the enemy base had 16 points left while a tank and a bomber were taking mine apart. I won with 412 of 1600, and it felt earned.",
+  "Then I tried to play well. I answered each enemy with the unit that seemed to fit, held out for 200 seconds and lost. After that I bought a fixed list, mostly artillery and helicopters on the two attack lanes, without looking at the field. That won twice on hard.",
+  "Simulated matches say the same: artillery alone won 37 of 40 on normal and 29 of 40 on hard. A tank, a bomber or a careful defence is mostly a way to make it harder for yourself.",
+  "The game also keeps quiet about its rules. Nothing tells you what a rocketeer is for, that wire hurts infantry, or that the box in the far corner is worth a walk. In the default look the wire is two thin posts on a dark road.",
+  "Matches last one to three minutes, which is perfect for a short break. Play a few for the pictures and the close finishes. Once you have found the artillery there is little reason to stay."
+ ],
+ "good": [
+  {
+   "text": "Attack or defend: with money for one unit at a time, every purchase leaves something open.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A match takes one to three minutes and starts with one tap.",
+   "category": "balance"
+  },
+  {
+   "text": "The painted units are easy to recognise, and the medieval look turns every unit into a fitting counterpart.",
+   "category": "presentation"
+  },
+  {
+   "text": "You can watch any match from the score list again, at up to four times the speed.",
+   "category": "replay"
+  },
+  {
+   "text": "A new match asks before it throws the running one away.",
+   "category": "controls"
+  }
+ ],
+ "bad": [
+  {
+   "id": "col-strat-one-plan-wins",
+   "severity": "major",
+   "category": "gameplay",
+   "text": "Artillery in the two right lanes wins almost every match, also on hard, without any reaction to the enemy."
+  },
+  {
+   "id": "col-strat-units-unexplained",
+   "severity": "major",
+   "category": "first_session",
+   "text": "The game never says what each unit is good against, what the obstacles do or what the box in the corner gives."
+  },
+  {
+   "id": "col-strat-wire-hard-to-see",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the default look the wire that hurts infantry is just two thin posts on a dark road."
+  },
+  {
+   "id": "col-strat-free-reshuffle",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The round arrow looks like \"restart\" but reshuffles all obstacles in the middle of the match, free and as often as you like."
+  },
+  {
+   "id": "col-strat-restart-under-thumb",
+   "severity": "minor",
+   "category": "controls",
+   "text": "When a match ends, \"Play again\" appears where you were just tapping lanes, and a late tap starts a new match before you see the result."
+  },
+  {
+   "id": "col-strat-end-screen-cut",
+   "severity": "minor",
+   "category": "controls",
+   "text": "With a few results in the list, the word \"Victory\" or \"Defeat\" is cut off at the top of the end screen."
+  },
+  {
+   "id": "col-strat-score-rewards-wrong-things",
+   "severity": "minor",
+   "category": "replay",
+   "text": "Hard gives no extra points, and doing nothing scores better than fighting and losing."
+  },
+  {
+   "id": "col-strat-quiet-field",
+   "severity": "minor",
+   "category": "balance",
+   "text": "With the standard income you buy a unit about every ten to fourteen seconds, and between purchases there is little to do."
+  },
+  {
+   "id": "col-strat-no-sound",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "There is no sound at all, while the settings already show greyed out controls for it."
+  },
+  {
+   "id": "col-strat-small-labels",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Subtitles and tab names in the menu are tiny, and the two buttons at the top of the field are small."
+  },
+  {
+   "id": "col-strat-reload-loses-match",
+   "severity": "polish",
+   "category": "technical",
+   "text": "A reload, or the phone closing the page, throws the running match away."
+  },
+  {
+   "id": "col-strat-sideways-tiny",
+   "severity": "polish",
+   "category": "technical",
+   "text": "On a phone held sideways the field is only a stamp."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness, heat and battery are unknown."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has none."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The two buttons for it are greyed out."
+  },
+  {
+   "what": "Long experience",
+   "why": "I played about 35 minutes in ten short matches, less than the 45 minutes planned."
+  }
+ ]
+}

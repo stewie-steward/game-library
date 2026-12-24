@@ -1,0 +1,164 @@
+{
+ "schema": "game-review-1",
+ "game": "card-skirmish",
+ "date": "2026-12-24",
+ "version": {
+  "rules": "rules 2",
+  "commit": "cec27bc"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 12.4,
+  "stepped_min": 0,
+  "runs": 7
+ },
+ "overall": 6,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Attack now and stand open, or hold back and block: that question comes every turn and has a real price. Two ready-made decks with eight kinds of cards each show most of their tricks within a few matches."
+  },
+  {
+   "id": "balance",
+   "score": 5,
+   "text": "The two decks are close to even, and most matches end after eight turns. Every sixth or so is spoiled by missing lands, and hard is hardly stronger than normal."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Drag and tap both work, a turn can be taken back, and glowing cards show what is possible. Card names are cut to four letters, and chosen attackers are forgotten when you play a card."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "Card pictures and figures look great in all four looks, and units stand on the field instead of lying as cards. On the phone a third of the screen is an empty river, and there is no sound."
+  },
+  {
+   "id": "first_session",
+   "score": 5,
+   "text": "One tap and you hold seven cards, but nobody tells you what to do with them. The help is a wall of 265 words behind a question mark."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Two decks, three levels and a score that pays for harder ones. There is no way to change a deck and nothing to unlock."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It started in six seconds on a slow machine, ran without an error, and a match goes on where it was after a reload. Even the settings stay."
+  },
+  {
+   "id": "accessibility",
+   "score": 5,
+   "text": "No time pressure, a log to read back and words on the special units. Names and labels on the cards are 8 to 10 pixels, and only a tap makes them readable."
+  }
+ ],
+ "headline": "A sound duel that keeps its rules in small print",
+ "verdict": "Good for people who know this kind of card game: eight turns, two minutes, real choices. Newcomers get too little help, and about one match in six is lost to missing lands.",
+ "summary": "Two armies, twenty life each, and lands that pay for your units. Attacking and blocking is a real contest. Tiny card names, a silent table and a hard level that is hardly harder keep it down.",
+ "body": [
+  "You lead one of two armies against the computer. Each turn you lay a land, pay for units with your lands and decide who attacks. Units that attack cannot block, and that is where the game gets its tension.",
+  "The best moment came on hard. The enemy had nine life left, and I could count seven points of damage. I took one of its gunships for a turn with a propaganda card and flew the last two points in. Few free games give you a finish like that in a minute and a half.",
+  "The match before was the opposite. I sat on two lands for three turns with six cards I could not pay for, and no choice would have helped. This comes with the genre, but a new hand is only offered with no, one, six or seven lands.",
+  "On the phone the table is hard to read. Names end after four letters, so three different cards start with \"Haya\" or \"Shog\". A tap shows the card in full. Meanwhile a wide river with nothing on it fills the middle of the screen.",
+  "If you have never played such a game, you are left alone. The first screen says \"Your turn\". All rules sit on one long page behind the question mark.",
+  "The computer plays decently on normal and does not cheat. Hard is not much better. Look elsewhere if you want to build your own deck, but for a quick duel this one is fair and good looking."
+ ],
+ "good": [
+  {
+   "text": "Attackers cannot block, so every attack is a risk you have to weigh.",
+   "category": "gameplay"
+  },
+  {
+   "text": "You can take back your whole turn as long as you have not ended it.",
+   "category": "controls"
+  },
+  {
+   "text": "Figures stand on a painted battlefield, and special skills are written on them.",
+   "category": "presentation"
+  },
+  {
+   "text": "A match goes on after you close the page.",
+   "category": "technical"
+  },
+  {
+   "text": "The two decks play differently and are close to even.",
+   "category": "balance"
+  }
+ ],
+ "bad": [
+  {
+   "id": "card-skirmish-no-guided-start",
+   "severity": "major",
+   "category": "first_session",
+   "text": "The first match starts without a word about lands, attacking or blocking, and the help is one page of 265 words."
+  },
+  {
+   "id": "card-skirmish-names-cut",
+   "severity": "major",
+   "category": "controls",
+   "text": "On a phone the names of the cards in your hand are cut to about four letters."
+  },
+  {
+   "id": "card-skirmish-hard-is-not-hard",
+   "severity": "minor",
+   "category": "balance",
+   "text": "The hard level is hardly stronger than the normal one."
+  },
+  {
+   "id": "card-skirmish-land-luck",
+   "severity": "minor",
+   "category": "balance",
+   "text": "About one match in six is decided by missing lands, and a new hand is only offered in the most extreme cases."
+  },
+  {
+   "id": "card-skirmish-attackers-forgotten",
+   "severity": "minor",
+   "category": "controls",
+   "text": "If you choose attackers and then play a card, your choice is forgotten."
+  },
+  {
+   "id": "card-skirmish-empty-middle",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "On the phone a wide river without a function takes the middle of the screen, while cards and units are small."
+  },
+  {
+   "id": "card-skirmish-no-sound",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "There is no sound at all, although the settings show greyed out controls for it."
+  },
+  {
+   "id": "card-skirmish-tiny-labels",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Labels on cards and lands are very small."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has none."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The two buttons for it are greyed out."
+  },
+  {
+   "what": "A long test",
+   "why": "Seven matches, about 12 minutes at normal speed, much less than the 45 planned; matches are short and I played without long thinking."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "library-reviews-1",
+ "games": {
+  "card-skirmish": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": "rules 2",
+    "overall": 6,
+    "headline": "A sound duel that keeps its rules in small print",
+    "followup": false
+   }
+  ],
+  "castle-storm": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": "rules 6",
+    "overall": 6.5,
+    "headline": "A fine siege with a long quiet middle",
+    "followup": false
+   }
+  ],
+  "col-strat": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": "rules 2",
+    "overall": 5.5,
+    "headline": "A handsome lane battle with one answer too many",
+    "followup": true
+   }
+  ],
+  "conquering-settlers": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": "rules 8",
+    "overall": 6.5,
+    "headline": "A living village with a long road to victory",
+    "followup": false
+   }
+  ],
+  "cultivation-secrets": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": "rules 1",
+    "overall": 6,
+    "headline": "A lovely garden that hides its fast lane",
+    "followup": false
+   }
+  ],
+  "siege-of-hollowmere": [
+   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "rules": null,
+    "overall": 6,
+    "headline": "A gorgeous duel that runs out of cards",
+    "followup": false
+   }
+  ]
+ }
+}

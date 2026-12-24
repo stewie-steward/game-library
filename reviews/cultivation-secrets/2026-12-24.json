@@ -1,0 +1,180 @@
+{
+ "schema": "game-review-1",
+ "game": "cultivation-secrets",
+ "date": "2026-12-24",
+ "version": {
+  "rules": "rules 1",
+  "commit": "355c928"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 25.2,
+  "stepped_min": 0,
+  "runs": 4
+ },
+ "overall": 6,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Theme, colour, height and neighbours pull in different directions, so placing a plant is a real little puzzle. Between two purchases you mostly pull weeds and collect coins, and that part never changes."
+  },
+  {
+   "id": "balance",
+   "score": 5,
+   "text": "On normal the first three contests go to almost any tidy garden, and only the fourth bites. Money is short until about Thursday and piles up unused after that, and one possible first theme cannot be met at all."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "One tap does the sensible thing, two round buttons water and harvest everything, and moving a plant is free. The long row of plants has to be pushed sideways a lot, and the theme line is cut off when it matters most."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "The plants are beautiful, and a full bed of sunflowers and marigolds looks like a picture. The default look is so dark that weeds and roses sink into the ground, and there is no sound."
+  },
+  {
+   "id": "first_session",
+   "score": 5,
+   "text": "Help is one clear sentence, and the preview of the judges explains the whole game. But the first garden runs in real time: after a minute your coins are planted and nothing happens for two hours."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Pages of a torn notebook, a night visitor and new themes give reasons to look in again. The second garden goes through the same four weeks with the same steps."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "No errors in the whole review, and the garden is exactly where you left it after a reload. Turned sideways, the garden shrinks to a stamp."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "No hurry, a relaxed level and plenty of words where they help. Prices are small, and weeds in the default look have too little contrast."
+  }
+ ],
+ "headline": "A lovely garden that hides its fast lane",
+ "verdict": "A calm puzzle for people who like to arrange things and look in now and then. If you want to play right now, switch to the quick pace first: the game does not tell you.",
+ "summary": "You clear an overgrown garden, plant it by theme, colour and height, and three judges mark it every week. The puzzle is good and the plants are lovely. Easy early contests, a dark default look and a hidden pace switch hold it back.",
+ "body": [
+  "You inherit a neglected villa garden. You pull weeds, plant flowers, later bushes and trees, and every Sunday three judges come. One loves the theme, one looks at colours, one wants tall plants at the back and no weeds.",
+  "The best screen in the game is the preview of the judges. It shows what they would say now, names your weakest point and tells you how to fix it. On hard I filled the garden with many species for the theme and got 97 for it, and 42 for colour. That tug of war is the heart of the game.",
+  "The start is the problem. The game runs in real time unless you change it, and a daisy takes two hours. My first visit was over in about half a minute. In Settings I found a quick pace, where a garden hour takes a second and a whole month about eleven minutes.",
+  "On normal, the first three contests are gentle. Red, orange and yellow in three rows won for me twice, once even with zero points for the theme. That week asked for trees and big bushes, which cannot be bought yet. The fourth contest is different: 88 points were only good for third place.",
+  "In between there is a rhythm of weeding, watering and collecting. It is pleasant for a week and thin after three. I ended the month with more than 900 coins and little wish to spend them. The torn notebook pages and the visitor at night helped more than the money.",
+  "Hard is truly harder: rivals score ten points more, and a weak first week is not easily repaired. Play this if you like a quiet garden on your phone for a few weeks, or in the quick pace for a puzzle of ten minutes."
+ ],
+ "good": [
+  {
+   "text": "The judges' preview tells you at any time what is weak and how to mend it.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Theme, colours and heights fight each other, so a full garden is never simply right.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A painted bed in full bloom is a joy to look at.",
+   "category": "presentation"
+  },
+  {
+   "text": "Watering and harvesting take one tap each, and moving a plant costs nothing.",
+   "category": "controls"
+  },
+  {
+   "text": "Notebook pages turn weeding into finding a story, and the visitor is named at the end.",
+   "category": "replay"
+  }
+ ],
+ "bad": [
+  {
+   "id": "cultivation-secrets-real-time-start",
+   "severity": "major",
+   "category": "first_session",
+   "text": "The first garden runs in real time without saying so: after one minute there is nothing left to do for two hours."
+  },
+  {
+   "id": "cultivation-secrets-early-contests-too-easy",
+   "severity": "major",
+   "category": "balance",
+   "text": "On normal the first three contests are won by almost any tidy garden, whatever the theme asks for."
+  },
+  {
+   "id": "cultivation-secrets-impossible-first-theme",
+   "severity": "minor",
+   "category": "balance",
+   "text": "The first week can ask for trees and big bushes, although none of them can be bought yet."
+  },
+  {
+   "id": "cultivation-secrets-idle-second-half",
+   "severity": "minor",
+   "category": "balance",
+   "text": "In the second half of each week there is nothing to buy or decide, and coins pile up."
+  },
+  {
+   "id": "cultivation-secrets-dark-default-look",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the default look weeds, roses and bluebells sink into the dark ground."
+  },
+  {
+   "id": "cultivation-secrets-theme-line-cut",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The line with the theme and the time to the contest is cut off on a phone."
+  },
+  {
+   "id": "cultivation-secrets-no-sound",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "There is no sound at all, although this is a game about a calm place."
+  },
+  {
+   "id": "cultivation-secrets-small-prices",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Prices under the plants and labels in the menu are very small."
+  },
+  {
+   "id": "cultivation-secrets-result-tapped-away",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The contest result appears without warning over the garden, and a tap meant for a plant can close it."
+  },
+  {
+   "id": "cultivation-secrets-sideways-tiny",
+   "severity": "polish",
+   "category": "technical",
+   "text": "On a phone held sideways the garden is only a stamp."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has none."
+  },
+  {
+   "what": "Weeks in real time",
+   "why": "I only made one short visit in the real-time pace and played the months in the quick pace."
+  },
+  {
+   "what": "Pond, pavilion, greenhouse and rare plants",
+   "why": "I bought the dog and trees, but not these."
+  },
+  {
+   "what": "A long test",
+   "why": "About 25 minutes at normal speed, less than the 45 planned."
+  }
+ ]
+}

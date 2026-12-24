@@ -1,0 +1,174 @@
+{
+ "schema": "game-review-1",
+ "game": "conquering-settlers",
+ "date": "2026-12-24",
+ "version": {
+  "rules": "rules 8",
+  "commit": "57ada30"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 21.3,
+  "stepped_min": 22.4,
+  "runs": 3
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Woods, carriers, storage and soldiers hang together, and where you build matters. Orders for the army are only \"go there\", which keeps the fighting plain."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "Waves grow and punish a weak army, and patience beats a hasty attack without being the only way. One missing resource blocks everything while hundreds of the others lie around, and a match can take half an hour."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "The ghost of a building tells you what it will do before you pay, and the small map jumps anywhere. But a refused building stays refused after you can pay, and nothing leads you to the place under attack."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "A village at dusk with carriers on worn paths and squads in formation, in three painted looks that all hold together. Trees hide small buildings and enemies in the default look, and there is no sound."
+  },
+  {
+   "id": "first_session",
+   "score": 6,
+   "text": "The first line names three buildings to start with, and every building explains itself. That a wave is seven times bigger than the one before comes as a surprise, and it ended my first match at twelve minutes."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Every map is new, with three sizes, three levels and a score that counts them. After a loss you know what to do better, and that makes you start again."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "No error in the whole review, and a running match is saved by itself: after a reload it went on at the same second. It also works sideways and fills a desktop screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "Resources have their own colours but also fixed places, and pause and levels exist. Colour squares without names stand for the four goods, and the group buttons are only 24 pixels high."
+  }
+ ],
+ "headline": "A living village with a long road to victory",
+ "verdict": "Recommended if you like to build and have half an hour. Not for a short break, and expect to lose the first match to a wave you did not see coming.",
+ "summary": "You build a village on a random map, send carriers and soldiers, and take the enemy's town. It has more depth than its small size suggests. Piles of useless goods, thin warnings and long matches hold it back.",
+ "body": [
+  "Your town center stands in one corner of a random map, the enemy's in the other. You place camps at the wood, hunters in the forest and miners at the rock. Carriers bring the goods home on foot, and you can watch them do it.",
+  "That is where the game shines. I put a timber camp at a rich wood and got nothing from it, because no storage stood near. A small sign said FULL, and I understood. When I added a storage house, the place was so far out that raiders burned it down.",
+  "Then the waves. The second brought five soldiers, the fourth thirty-five. My army stood at the wrong end of the village, and the town center fell in about half a minute. The game had told me the number, but not where they came from.",
+  "My second match, on easy and a small map, ended in victory after thirty minutes. I fast-forwarded much of it, and even so I mostly waited for timber. At the end 984 food and 819 stone lay in the store, and there was no way to trade them.",
+  "The attack itself is simple: choose all squads and tap the enemy town. Groups exist, but I never needed them. Simulated matches show that waiting for a big army is the safer way, and that early attacks can still work.",
+  "All looks are lovely, and the default one is the darkest. Take the time for this one. It is the most complete game of the shelf, but also the slowest."
+ ],
+ "good": [
+  {
+   "text": "Where you build matters: distance to woods, rock and storage decides how fast you grow.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Before you pay, the ghost shows reach and tells you what is missing.",
+   "category": "controls"
+  },
+  {
+   "text": "Every map is different, and size and level can be chosen.",
+   "category": "replay"
+  },
+  {
+   "text": "A match saves itself. After a reload it goes on at the same second.",
+   "category": "technical"
+  },
+  {
+   "text": "Carriers, paths and squads in formation make the village feel alive.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "conquering-settlers-goods-pile-up",
+   "severity": "major",
+   "category": "balance",
+   "text": "One missing resource stops everything while hundreds of the others pile up, and you cannot trade them."
+  },
+  {
+   "id": "conquering-settlers-attack-without-place",
+   "severity": "major",
+   "category": "controls",
+   "text": "When the enemy comes, the game tells you how many soldiers but not where, and your army does not react on its own."
+  },
+  {
+   "id": "conquering-settlers-refused-stays-refused",
+   "severity": "minor",
+   "category": "controls",
+   "text": "If you press Build while you are too poor, the building stays red and \"Not enough resources\" remains even when you can pay."
+  },
+  {
+   "id": "conquering-settlers-wave-jump",
+   "severity": "minor",
+   "category": "balance",
+   "text": "The waves jump from five to thirty-five soldiers within a few minutes, without a word about how strong the next one is."
+  },
+  {
+   "id": "conquering-settlers-long-match",
+   "severity": "minor",
+   "category": "balance",
+   "text": "A match takes fifteen to thirty minutes, and there is no way to speed up the quiet parts."
+  },
+  {
+   "id": "conquering-settlers-hidden-in-trees",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the default look small buildings and raiders disappear between dark trees."
+  },
+  {
+   "id": "conquering-settlers-no-sound",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "There is no sound at all, not even a horn when a wave starts."
+  },
+  {
+   "id": "conquering-settlers-small-group-buttons",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The group buttons for the army are only 24 pixels high, and the four goods are shown as coloured squares without names."
+  },
+  {
+   "id": "conquering-settlers-end-screen-style",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "The end screen uses plain blue and round buttons that do not fit the chosen look."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness, heat and battery are unknown."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has none."
+  },
+  {
+   "what": "Full matches on hard and large maps",
+   "why": "I only played the opening on hard. The simulated matches fill part of the gap."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The two buttons for it are greyed out."
+  },
+  {
+   "what": "A long test",
+   "why": "About 21 minutes at normal speed, less than the 45 planned, plus 22 fast-forwarded minutes."
+  }
+ ]
+}

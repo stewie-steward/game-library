@@ -1,0 +1,58 @@
+{
+ "schema": "review-followup-1",
+ "game": "col-strat",
+ "review": "2026-12-24",
+ "date": "2026-12-24",
+ "rules": "rules 3",
+ "text": "Artillery alone no longer wins, every unit now shows what it beats, defending pays credits, and the game has sound.",
+ "points": [
+  {
+   "id": "col-strat-one-plan-wins",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-units-unexplained",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-wire-hard-to-see",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-free-reshuffle",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-restart-under-thumb",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-end-screen-cut",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-score-rewards-wrong-things",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-quiet-field",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-no-sound",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-small-labels",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-reload-loses-match",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-sideways-tiny",
+   "status": "open"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "schema": "game-review-1",
+ "game": "siege-of-hollowmere",
+ "date": "2026-12-24",
+ "version": {
+  "rules": null,
+  "commit": "e0bfe20"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "time_played": {
+  "played_min": 14.4,
+  "stepped_min": 0,
+  "runs": 7
+ },
+ "overall": 6,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 5,
+   "text": "The first four turns are full of good choices about what to buy and whom to strike. From turn five you draw one card, play it, and watch, because there is nothing else to spend your gold on."
+  },
+  {
+   "id": "balance",
+   "score": 5,
+   "text": "A siege is either over by turn six or turns into a slow slide you cannot stop. Going straight for the enemy base beats careful play by far, and there is no choice of difficulty."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Legal targets glow, a card that is too dear tells you why, and nothing needs a manual. While a blow is being struck, taps are swallowed without a sign, although the button still shines."
+  },
+  {
+   "id": "presentation",
+   "score": 8,
+   "text": "Three complete looks with their own board, cards, colours and effects, and every blow lands with weight. There is sound, which I could not hear, so this score is for the picture alone."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap from the cover to the first card, and the glowing places show where it goes. I won my first siege without a wrong step and with a big final blow."
+  },
+  {
+   "id": "replay",
+   "score": 4,
+   "text": "Every siege opens with the same three cards against the same foe. There is no score, no record and no harder level, so after three wins nothing is left to try."
+  },
+  {
+   "id": "technical",
+   "score": 6,
+   "text": "No error in the whole review, and changing the look in the middle of a siege works. A reload ends the siege, and the sound is on again even if you had switched it off."
+  },
+  {
+   "id": "accessibility",
+   "score": 4,
+   "text": "No time pressure, no meaning by colour alone, and shaking respects the device setting for less motion. But the rules on the cards are printed in 7 to 9 pixel letters."
+  }
+ ],
+ "headline": "A gorgeous duel that runs out of cards",
+ "verdict": "Play it once or twice for the pictures and the fine first turns. Do not expect depth: from the fifth turn on the game mostly plays itself.",
+ "summary": "A small card battle for a citadel, in three splendid looks. It starts at once and explains itself well. Then your hand runs dry, gold piles up unused, and the siege is decided by the next card you draw.",
+ "body": [
+  "War machines march on your citadel. You have a few cards and a little gold. Buildings go beside the castle, soldiers in front of it, and next turn the soldiers strike. Bring the enemy base down before your own falls.",
+  "The first turns are the best of the game. A farm now or a spear carrier? Strengthen the samurai or burn the first machines? In my first siege I put a charge into a drill tank, sent it at the base and took 12 of 20 life in one blow. That felt great.",
+  "But you draw only one card a turn, and your purse grows faster than your hand. From turn five I sat on eight gold with a single card, played it and ended the turn. In my second siege the enemy stood at one life for five turns, because a new shield came each time.",
+  "That makes the outcome a matter of speed. If you strike the base at every chance, it is over by turn six. If you build carefully, big machines arrive faster than your cards. My careful siege was lost on turn 13 with a farm as the last card in hand.",
+  "The looks are the real treasure. The citadel in the rain, the castle garden with koi and the torch-lit keep are three different places with the same rules. You can change between them in the middle of a siege.",
+  "There is no score, no level and no record, and each siege opens the same way. Enjoy two or three, then you have seen it."
+ ],
+ "good": [
+  {
+   "text": "You are playing after one tap, and glowing places always show what is possible.",
+   "category": "first_session"
+  },
+  {
+   "text": "Three complete looks, each with its own board, names, colours and effects.",
+   "category": "presentation"
+  },
+  {
+   "text": "Heavy blows feel heavy: the tank against the base is a small event.",
+   "category": "presentation"
+  },
+  {
+   "text": "In the first four turns gold is short and every card has a good use.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A siege lasts two to four minutes, right for a short break.",
+   "category": "balance"
+  }
+ ],
+ "bad": [
+  {
+   "id": "siege-of-hollowmere-hand-runs-dry",
+   "severity": "major",
+   "category": "gameplay",
+   "text": "From turn five you hold a single card and more gold than you can spend, so there is almost nothing left to decide."
+  },
+  {
+   "id": "siege-of-hollowmere-rush-beats-care",
+   "severity": "major",
+   "category": "balance",
+   "text": "Striking the enemy base at every chance wins far more often than careful play."
+  },
+  {
+   "id": "siege-of-hollowmere-same-start-no-goal",
+   "severity": "major",
+   "category": "replay",
+   "text": "Every siege opens with the same three cards against the same foe, and there is no score, record or harder level."
+  },
+  {
+   "id": "siege-of-hollowmere-card-text-tiny",
+   "severity": "minor",
+   "category": "accessibility",
+   "text": "The rules on the cards are printed in very small letters."
+  },
+  {
+   "id": "siege-of-hollowmere-taps-swallowed",
+   "severity": "minor",
+   "category": "controls",
+   "text": "While a blow is being struck your next taps are ignored, although the button still shines and the soldiers still glow."
+  },
+  {
+   "id": "siege-of-hollowmere-nothing-is-kept",
+   "severity": "minor",
+   "category": "technical",
+   "text": "A reload ends the siege and switches the sound on again."
+  },
+  {
+   "id": "siege-of-hollowmere-shield-unexplained",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "\"Shield\" stands on a third of the cards, but its meaning is only told when you try to strike past one."
+  },
+  {
+   "id": "siege-of-hollowmere-sideways-tiny",
+   "severity": "polish",
+   "category": "technical",
+   "text": "On a phone held sideways the board is only a stamp."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "Sound",
+   "why": "The game has its own sounds for each look, but I could not hear them. The score is for the picture only."
+  },
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness, heat and battery are unknown."
+  },
+  {
+   "what": "Difficulties",
+   "why": "There is only one."
+  },
+  {
+   "what": "A long test",
+   "why": "Seven sieges, about 14 minutes at normal speed, much less than the 45 planned. The simulated sieges fill part of the gap."
+  }
+ ]
+}

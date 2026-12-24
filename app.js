@@ -13,10 +13,70 @@
   box.onclick = () => { box.hidden = true; };
   addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
 
+  // ---- reviews: reviews/index.json lists them per game (newest first), the text is loaded on the game page. Format: README.md
+  const CATS = { gameplay: 'Gameplay', balance: 'Balance and pacing', controls: 'Controls and interface', presentation: 'Look and sound', first_session: 'First session', replay: 'Replay value', technical: 'Technical', accessibility: 'Accessibility' };
+  const WEIGHT = { major: 'Big problem', minor: 'Smaller problem', polish: 'Detail' };
+  let REVIEWS = {};
+  const json = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
+  const day = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const last = g => (REVIEWS[g.id] || [])[0];
+  const score = (n, cls) => el('span', { class: 'score ' + (cls || ''), 'aria-label': 'Our score: ' + n + ' out of 10', title: 'Our own score' }, el('b', null, String(n)), el('i', null, '/10'));
+
+  function bars(r) {
+    return el('ul', { class: 'bars' }, ...Object.entries(CATS).map(([id, name]) => {
+      const c = r.categories.find(x => x.id === id);
+      if (!c) return null;
+      return el('li', null, el('div', { class: 'row' }, el('span', null, name), el('b', null, c.score == null ? 'not scored' : String(c.score))),
+        el('div', { class: 'track', 'aria-hidden': 'true' }, el('div', { style: 'width:' + (c.score || 0) * 10 + '%' })), el('p', null, c.text));
+    }).filter(Boolean));
+  }
+  function reviewText(r, f) {
+    const state = f ? Object.fromEntries(f.points.map(p => [p.id, p])) : {}, done = f ? f.points.filter(p => p.status === 'fixed').length : 0;
+    const rank = Object.keys(WEIGHT), bad = [...r.bad].sort((a, b) => rank.indexOf(a.severity) - rank.indexOf(b.severity)), t = r.time_played, rr = r.rereview;
+    return el('div', { class: 'review' },
+      el('p', { class: 'inhouse' }, el('b', null, 'In-house review. '), r.disclosure.replace(/^This is an in-house review: we rate our own game\. /, 'We rate our own game. ')),
+      el('p', { class: 'verdict' }, r.verdict),
+      f ? el('div', { class: 'follow' }, el('b', null, 'Worked on since this review: ' + done + ' of ' + f.points.length + ' points fixed'),
+        el('span', null, [day(f.date), f.rules].filter(Boolean).join(', ') + '. This is what we changed; it was not reviewed again yet, so the scores stay as they were.'), f.text ? el('p', null, f.text) : null) : null,
+      rr ? el('div', { class: 'prose' }, el('h3', null, 'What changed since the last review'), el('ul', null, ...rr.changes.map(c => el('li', null, c)),
+        ...rr.score_changes.map(c => el('li', null, CATS[c.category] + ': ' + c.from + ' → ' + c.to + '. ' + c.why)))) : null,
+      el('div', { class: 'two' },
+        el('div', null, el('div', { class: 'prose' }, ...r.body.map(p => el('p', null, p))),
+          el('h3', null, 'What is good'), el('ul', { class: 'good' }, ...r.good.map(x => el('li', null, x.text))),
+          el('h3', null, 'What is not'), el('ul', { class: 'bad' }, ...bad.map(x => {
+            const s = state[x.id];
+            return el('li', { class: s && s.status === 'fixed' ? 'done' : '' }, x.text, el('span', { class: 'chips' }, el('span', { class: 'chip ' + x.severity }, WEIGHT[x.severity]), s ? el('span', { class: 'chip ' + s.status }, s.status) : null));
+          }))),
+        el('div', null, el('h3', null, 'Scores'), bars(r),
+          el('h3', null, 'How it was tested'), el('p', { class: 'note' }, 'Played ' + Math.round(t.played_min) + ' minutes at normal speed in ' + t.runs + ' runs. ' + r.platforms.join('; ') + '.'),
+          el('h3', null, 'Not tested'), el('ul', { class: 'note' }, ...r.not_tested.map(n => el('li', null, el('b', null, n.what + '. '), n.why))))));
+  }
+  function reviewBlock(g, row, open) {
+    const body = el('div', { class: 'load' }, el('p', { class: 'note' }, 'Loading the review …')), file = 'reviews/' + g.id + '/' + row.id;
+    let started = false;
+    const load = () => {
+      if (started) return; started = true;
+      Promise.all([json(file + '.json'), row.followup ? json(file + '.followup.json').catch(() => null) : null])
+        .then(([r, f]) => body.replaceChildren(reviewText(r, f)))
+        .catch(() => { started = false; body.replaceChildren(el('p', { class: 'note' }, 'The review could not be loaded. Check your connection and open the page again.')); });
+    };
+    const head = el('div', { class: 'rhead' }, score(row.overall, 'big'), el('div', null, el('h3', { class: 'rtitle' }, row.headline), el('p', { class: 'note' }, 'Reviewed on ' + day(row.date) + (row.rules ? ', version ' + row.rules : ''))));
+    if (open) { load(); return el('article', null, head, body); }
+    const d = el('details', { class: 'older' }, el('summary', null, day(row.date) + ' · ' + row.overall + '/10 · ' + row.headline), body);
+    d.addEventListener('toggle', () => d.open && load());
+    return d;
+  }
+  function reviews(g) {
+    const rows = REVIEWS[g.id];
+    if (!rows || !rows.length) return null;
+    return el('section', { id: 'review', style: accent(g) }, el('h2', null, 'Review'), reviewBlock(g, rows[0], true),
+      ...(rows.length > 1 ? [el('h3', null, 'Older reviews'), ...rows.slice(1).map(r => reviewBlock(g, r, false))] : []));
+  }
+
   function shelf() {
-    return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots and themes.'),
+    return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
       el('div', { class: 'shelf' }, ...GAMES.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
-        el('img', { src: cover(g), alt: 'Cover art of ' + g.name }),
+        el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), last(g) ? score(last(g).overall) : null,
         el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))))];
   }
 
@@ -57,11 +117,13 @@
           el('div', null,
             el('h1', { style: 'font-family:' + g.font }, g.name), el('p', { class: 'tag' }, g.tagline),
             el('a', { class: 'play', href: g.url }, '▶ Play'),
+            last(g) ? el('button', { type: 'button', class: 'toreview', onclick: () => document.getElementById('review').scrollIntoView() }, score(last(g).overall), el('span', null, last(g).headline)) : null,
             el('dl', null, ...Object.entries(Object.assign({ Genre: g.genre }, g.facts)).map(([k, v]) => el('div', null, el('dt', null, k), el('dd', null, v)))),
             el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
       el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'Tap a picture to enlarge it.'),
         el('div', { class: 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
-      el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))];
+      reviews(g),
+      el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
   }
 
   function visuals() {
@@ -69,14 +131,15 @@
       ...GAMES.map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
   }
 
-  function route() {
+  function route(keep) {
     const h = location.hash.replace(/^#\/?/, ''), g = h.startsWith('game/') ? GAMES.find(x => x.id === h.slice(5)) : null;
     box.hidden = true;
     main.replaceChildren(...(g ? game(g) : h === 'visuals' ? visuals() : shelf()));
     document.title = g ? g.name + ' · Game Library' : h === 'visuals' ? 'Visuals · Game Library' : 'Game Library';
     for (const [id, on] of [['nGames', h !== 'visuals'], ['nVisuals', h === 'visuals']]) { const n = document.getElementById(id); if (on) n.setAttribute('aria-current', 'page'); else n.removeAttribute('aria-current'); }
-    scrollTo(0, 0);
+    if (keep !== true) scrollTo(0, 0);
   }
-  addEventListener('hashchange', route);
+  addEventListener('hashchange', () => route());
   route();
+  json('reviews/index.json').then(x => { REVIEWS = x.games; route(true); }).catch(() => { });      // the shelf also works without reviews
 })();
