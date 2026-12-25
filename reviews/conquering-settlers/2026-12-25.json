@@ -1,0 +1,262 @@
+{
+ "schema": "game-review-1",
+ "game": "conquering-settlers",
+ "date": "2026-12-25",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch, only the opening"
+ ],
+ "version": {
+  "rules": "rules 10",
+  "commit": "a92956b"
+ },
+ "time_played": {
+  "played_min": 59.1,
+  "stepped_min": 0,
+  "runs": 3
+ },
+ "overall": 7,
+ "headline": "A tense little war that hides why your village stops growing",
+ "verdict": "Recommended if you like to build and have a quarter of an hour. The waves are fair now, and every match has its scare. But from about minute nine your camps and mines run empty, and the game does not tell you.",
+ "summary": "You build a village in the woods, keep carriers busy and train squads against an enemy who plays by the same rules. You can trade goods, the clock tells the size of the next wave, and an arrow leads to every attack. The weak side is what the game keeps to itself: empty camps, and how strong the enemy is at home.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Timber for a tower or for archers, march now or wait for the next wave: such choices came again and again. Battles are still only \"go there\", and you send your army without knowing what waits."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "I won one match and lost two, each time for a reason I could name, and hard is clearly harder. Timber is still the good that is missing nearly all the time."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Buttons are large, an arrow leads to every attack, and a building can be placed as soon as you can pay. But empty camps and mines look like working ones, and \"Cannot build here\" gives no reason."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The village at dusk is alive, and enemies glow in bright red against it. In the Samurai look, armies vanish between the trees. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "One tap to the map, one line that names the first three buildings, and each building explains itself. I won my first match without reading anything else."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Every map is new, with three sizes and three levels, and after a loss you know what to try next. The buildings and the enemy plan stay the same."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "No fault in an hour, a running match goes on after a reload where it stopped, and recorded matches play back exactly. Held sideways, the map shrinks to a strip."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "All buttons are large, goods have pictures and names, and you can pause, choose a level and change the speed. Some lines under the buttons are small."
+  }
+ ],
+ "body": [
+  "You start with one town center in a wild, wooded land. Woodcutters, hunters and miners fill small stocks, and carriers bring everything home. With that you train squads of five. Somewhere on the other side an enemy does the same, and every two minutes they send a wave. You win when their town center falls.",
+  "The best thing is how close it gets. In my third match I had thrown away my army. The clock said about 35 soldiers were coming, and I had fifteen and some towers. I put every piece of timber and stone into two more towers. When the smoke was gone, not one of my soldiers was alive, and neither was the enemy.",
+  "You see trouble coming now. The clock shows the size of the next wave a minute and more before it starts, and it was right nearly every time. A red arrow leads to any building under attack, and squads standing near it help on their own. If one good is missing, you can swap twenty of another for ten of it. That price hurts, so it stays a decision.",
+  "What holds the game back is silence. Trees and ore run out. After eleven minutes on hard, five of my six camps and mines had nothing left to do, and they looked just like working ones. I found out by asking why my timber stood still. I would call this the one thing to fix first.",
+  "Attacks are a leap in the dark. Twice I sent more than forty soldiers, and twice they were gone in about twenty seconds, because more enemies stood behind the trees than I had counted. And your squads help a little too eagerly: thirty-three of mine left the safety of five towers to save one far camp and died there.",
+  "Hard is a real step up: the enemy comes earlier and with more. You can run quiet minutes at two or four times the speed, and the game slows down by itself when an attack starts. My matches took 13, 17 and 22 minutes.",
+  "Of the four looks, the default one, with a neon castle at dusk, is the most beautiful and now also clear. The Samurai look is lovely until the fighting moves into the woods.",
+  "Play it if you like to see a village grow and do not mind losing it. If you want something for three minutes at the bus stop, take another game."
+ ],
+ "good": [
+  {
+   "text": "The clock tells you how big the next wave is, early enough to answer.",
+   "category": "balance"
+  },
+  {
+   "text": "An arrow leads you to every building under attack, with one tap.",
+   "category": "controls"
+  },
+  {
+   "text": "Trading closes a gap at a price that hurts, so it stays a choice.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A few towers and a handful of soldiers can turn a lost match.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A match goes on after a reload where you left it.",
+   "category": "technical"
+  },
+  {
+   "text": "After a loss, the end screen says what to do better.",
+   "category": "first_session"
+  }
+ ],
+ "bad": [
+  {
+   "id": "conquering-settlers-empty-producers-silent",
+   "severity": "major",
+   "category": "controls",
+   "text": "Camps and mines run out of trees and ore from about minute nine, but they look as if they still worked, and nothing tells you."
+  },
+  {
+   "id": "conquering-settlers-goods-pile-up",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Timber is missing in nearly every match while food piles up; trading helps, but it is slow when you need a lot."
+  },
+  {
+   "id": "conquering-settlers-attack-is-a-guess",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Before an attack you cannot tell how strong the enemy is at home, so a whole army can be gone in twenty seconds."
+  },
+  {
+   "id": "conquering-settlers-squads-leave-towers",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Squads that stand guard run to help any building nearby, also when they leave the cover of your towers and die there."
+  },
+  {
+   "id": "conquering-settlers-hidden-in-trees",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the Samurai look, soldiers of both sides disappear between the trees, so you cannot follow a battle in a wood."
+  },
+  {
+   "id": "conquering-settlers-auto-takes-savings",
+   "severity": "minor",
+   "category": "controls",
+   "text": "Automatic recruiting spends the timber you are saving, so the building you have already placed stays out of reach."
+  },
+  {
+   "id": "conquering-settlers-refusal-without-reason",
+   "severity": "polish",
+   "category": "controls",
+   "text": "\"Cannot build here\" does not say what is in the way, so finding a free spot is trial and error."
+  },
+  {
+   "id": "conquering-settlers-sideways-tiny",
+   "severity": "polish",
+   "category": "controls",
+   "text": "With the phone held sideways, the map is only a thin strip, with the small map and three buttons on top of it."
+  },
+  {
+   "id": "conquering-settlers-clock-mixes-numbers",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The clock counts squads while an attack runs but soldiers for the next wave, and it can say \"Wave due\" for a minute or more without a reason."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  },
+  {
+   "what": "A full match on easy, on a large map and on a desktop screen",
+   "why": "I only saw the opening of an easy match on a small map at desktop size."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-24",
+  "changes": [
+   "Your town center trades twenty of one good for ten of another.",
+   "The clock shows about how many soldiers the next wave brings.",
+   "A red arrow leads to buildings under attack, and squads standing near them help on their own.",
+   "You can run quiet parts at two or four times the speed.",
+   "There is sound with mute and volume.",
+   "Buttons are larger, goods have pictures, and enemies stand out in the default look.",
+   "The enemy plays better, and hints tell you when a good is short."
+  ],
+  "points": [
+   {
+    "id": "conquering-settlers-goods-pile-up",
+    "status": "better",
+    "text": "You can trade now, so nothing stops you completely. Timber is still short in nearly every match."
+   },
+   {
+    "id": "conquering-settlers-attack-without-place",
+    "status": "fixed",
+    "text": "An arrow leads to the place with one tap, and squads nearby help on their own."
+   },
+   {
+    "id": "conquering-settlers-refused-stays-refused",
+    "status": "fixed",
+    "text": "The building turned green by itself as soon as I could pay."
+   },
+   {
+    "id": "conquering-settlers-wave-jump",
+    "status": "fixed",
+    "text": "Waves still grow fast, but the clock tells their size more than a minute before."
+   },
+   {
+    "id": "conquering-settlers-long-match",
+    "status": "fixed",
+    "text": "My matches took 13, 17 and 22 minutes, and quiet parts can run at two or four times the speed."
+   },
+   {
+    "id": "conquering-settlers-hidden-in-trees",
+    "status": "better",
+    "text": "Enemies glow in the default look. In the Samurai look they still vanish in the woods."
+   },
+   {
+    "id": "conquering-settlers-no-sound",
+    "status": "fixed",
+    "text": "Sounds and settings for them exist. I could not hear them."
+   },
+   {
+    "id": "conquering-settlers-small-group-buttons",
+    "status": "fixed",
+    "text": "All buttons are large now, and each good has a picture and a name."
+   },
+   {
+    "id": "conquering-settlers-end-screen-style",
+    "status": "fixed",
+    "text": "The end screen has the same buttons and colours as the menu."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "balance",
+    "from": 6,
+    "to": 7,
+    "why": "You know the size of the next wave, trade closes the worst gaps, and quiet parts can run faster. Hard is clearly harder."
+   },
+   {
+    "category": "first_session",
+    "from": 6,
+    "to": 7,
+    "why": "The wave that came as a surprise is announced now, and hints appear when a good is short. I won my first match without a manual."
+   },
+   {
+    "category": "technical",
+    "from": 8,
+    "to": 7,
+    "why": "Nothing got worse. The thin map on a phone held sideways was missed in the first review, and the other games are measured by the same rule."
+   },
+   {
+    "category": "accessibility",
+    "from": 6,
+    "to": 7,
+    "why": "Buttons are large, goods have pictures and names, and the speed can be changed."
+   }
+  ]
+ }
+}

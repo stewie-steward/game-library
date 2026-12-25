@@ -1,0 +1,223 @@
+{
+ "schema": "game-review-1",
+ "game": "card-skirmish",
+ "date": "2026-12-25",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 3",
+  "commit": "9b72af1"
+ },
+ "time_played": {
+  "played_min": 45.1,
+  "stepped_min": 0,
+  "runs": 18
+ },
+ "overall": 7,
+ "headline": "A tight duel where one life left is enough to win",
+ "verdict": "Worth fifteen minutes if you like card duels with attacking and blocking. The rules are taught step by step now, and the hard level bites. Long matches can still end in a row of useless land cards.",
+ "summary": "Two armies, twenty life each, and lands that pay for your units. Attacking opens your own door, and that makes every turn a small gamble. The first match teaches itself, and hard is a real opponent. Only two fixed decks and late runs of lands hold it back.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Who attacks cannot block, and that one rule makes nearly every turn a real question. With two fixed decks you know all tricks after a handful of matches."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Both decks are even, and easy, normal and hard are clearly three opponents. Late in a match, a run of lands can still take the decision away from you."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Dragging and tapping both work, a whole turn can be taken back, and the glowing button says when you are done. With seven cards you only see half of your hand."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The card pictures are a pleasure, units stand on a painted battlefield, and the four looks are really different. On the small phone screen the figures of tanks and guards are dark on dark ground. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "Short hints come at the right moment: first a land, then a unit, then attack and block. The starting hand is judged for you. I still lost my first two matches before I knew when to hold back."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Two decks, three levels, a best list with replays, and matches that go very different ways. But you cannot change a deck, and nothing new waits for you."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It ran without an error, a match goes on after a reload in the middle of an attack, and it works upright, sideways and on a big screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "No time pressure, words on every special unit, readable names and a log to read back. There is no choice of text size."
+  }
+ ],
+ "body": [
+  "You and the computer have twenty life each. Lands pay for units, units attack, and an attacker cannot block in the enemy's turn. That is nearly all, and it is enough.",
+  "My best match was on hard with the Samurai deck. I was down to 1 life, the enemy had 6, and both tables were nearly empty. An Air Strike removed their last jet. Then one damaged Railgun attacked three times, and I won.",
+  "The next match ended the other way. We both had 1 life. I had two units at home against one attacker and thought I was safe. The computer played Propaganda, took my own tank and beat me with it. I was angry for a second, but I had seen that card before.",
+  "The first match teaches well now. A hint appears when you can do something for the first time, and only then. Before the match, the game tells you if your hand is good. The defeat screen gives one tip that fits.",
+  "What holds it back comes late. Both hands are empty by turn eight or so. Then you draw one card and play it. On hard, I had the enemy at 1 life and drew land after land until I lost. In two more lost matches I ended with ten lands and nothing to pay for.",
+  "There are two decks, and you cannot change a single card in them. After an evening you know every trick, although no two matches went the same way.",
+  "Play it if you like to think about when to attack. Start on easy: normal is not gentle, and I lost my first three matches there. Later I won six of nine on hard, so there is something to learn, and it pays."
+ ],
+ "good": [
+  {
+   "text": "Attacking leaves you open, so every turn asks how brave you are.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Hints come one at a time, exactly when you can use them.",
+   "category": "first_session"
+  },
+  {
+   "text": "The hard computer plans and trades well, without cheating.",
+   "category": "balance"
+  },
+  {
+   "text": "You can take back a whole turn, so trying things out is safe.",
+   "category": "controls"
+  },
+  {
+   "text": "Lovely card pictures in four looks that change the whole table.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "card-skirmish-late-land-runs",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Late in a match, both hands are empty and a run of lands can decide it, because extra lands are worth nothing."
+  },
+  {
+   "id": "card-skirmish-half-hand-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "With seven cards in your hand you see only three and a half on a phone, and must push the row to find the rest."
+  },
+  {
+   "id": "card-skirmish-fixed-decks",
+   "severity": "minor",
+   "category": "replay",
+   "text": "There are only two decks, and you cannot change a single card."
+  },
+  {
+   "id": "card-skirmish-dark-units",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "In the default look, tired tanks and dark guards nearly vanish on the dark ground."
+  },
+  {
+   "id": "card-skirmish-normal-not-gentle",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "New players start on normal, but normal is a hard teacher."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There is sound with mute and volume, but I could not hear it. It did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  }
+ ],
+ "rereview": {
+  "changes": [
+   "Your first match gives short hints at the right moment.",
+   "A new hand always has three or four lands.",
+   "The hard level plans ahead.",
+   "Cards are bigger and names can be read.",
+   "Units you chose for an attack stay chosen.",
+   "There is sound, and the game works with the phone held sideways."
+  ],
+  "points": [
+   {
+    "id": "card-skirmish-no-guided-start",
+    "status": "fixed",
+    "text": "Hints for land, unit, attack and block come one by one in the first match only."
+   },
+   {
+    "id": "card-skirmish-names-cut",
+    "status": "fixed",
+    "text": "All card names can be read to the end."
+   },
+   {
+    "id": "card-skirmish-hard-is-not-hard",
+    "status": "fixed",
+    "text": "The hard computer beats the normal one in about 78 of 100 matches."
+   },
+   {
+    "id": "card-skirmish-land-luck",
+    "status": "fixed",
+    "text": "Only about 5 of 100 players are short of lands after five turns. Late runs of lands are a new point."
+   },
+   {
+    "id": "card-skirmish-attackers-forgotten",
+    "status": "fixed",
+    "text": "Two chosen attackers were still chosen after I played a card."
+   },
+   {
+    "id": "card-skirmish-empty-middle",
+    "status": "fixed",
+    "text": "The river is narrow now, and the cards are larger."
+   },
+   {
+    "id": "card-skirmish-no-sound",
+    "status": "fixed",
+    "text": "Sounds and settings for them exist. I could not hear them."
+   },
+   {
+    "id": "card-skirmish-tiny-labels",
+    "status": "fixed",
+    "text": "No text under eleven pixels was found."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "balance",
+    "why": "The three levels are far apart now, and bad starting hands are rare.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "controls",
+    "why": "Names can be read, and a chosen attack is not forgotten any more.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "first_session",
+    "why": "The first match teaches the four basic steps without a page of text.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "accessibility",
+    "why": "The tiny labels are gone.",
+    "from": 5,
+    "to": 7
+   }
+  ],
+  "previous": "2026-12-24"
+ }
+}

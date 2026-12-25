@@ -1,0 +1,261 @@
+{
+ "schema": "game-review-1",
+ "game": "col-strat",
+ "date": "2026-12-25",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 3",
+  "commit": "5ea0c4c"
+ },
+ "time_played": {
+  "played_min": 45.0,
+  "stepped_min": 0,
+  "runs": 14
+ },
+ "overall": 6.5,
+ "headline": "Two tense minutes in which every coin attacks or defends",
+ "verdict": "A good match for a short break: two minutes, clear rules, a hard level that really bites. On normal, the same wave of tanks and guns wins again and again.",
+ "summary": "Six units, seven lanes, two bases. Left lanes defend, right lanes attack, and you never have money for both. The game tells you now who beats whom, and simple tricks no longer win. What is missing is a reason to use all six units.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Attack or defend, and with what: that question comes every eight seconds. My wins on normal all came from the same tanks and artillery on the right, so half of the units stay in the box."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Three levels that are far apart, no single unit wins, and most losses can be explained. Doubled hits after two minutes bring every match to an end."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Pick a unit, tap a lane, and a refused order says how much money is missing. Only the lowest strip of a lane takes the tap, and taps above it get no answer at all."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The units are fine little pictures, the medieval field in the evening sun is lovely, and arrows make a busy field readable. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "One hint per moment, a line that shows who beats whom, and a help page with pictures. I won my first full match, although the first tap on a lane did not work."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "A new field each time, ranks, replays and a hard level to beat make you try again. After ten matches nothing new appears."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It starts in a few seconds, showed no error, and a match goes on after a reload. It plays well upright, sideways and on a big screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Arrows and words instead of colour alone, a slider for the pace of the money, and a pause. The lanes are narrow for big fingers when the phone lies sideways."
+  }
+ ],
+ "body": [
+  "Your base is at the bottom left, the enemy's at the top right. You pick one of six units, tap a lane, and it walks straight ahead. Left lanes defend your base, right lanes attack theirs. Money comes slowly, and each coin can only do one of the two.",
+  "The game explains itself now. A line under the field says what your chosen unit beats and what it loses to. Arrows over the enemies say the same. When I lost to a bomber, the end screen told me what beats it.",
+  "The best matches are on hard. In my last one, the enemy base had 248 of 2000 points left. Then a single Artillery stood before my own base for over a minute, and I never had the money for a Helicopter. I lost at 142 seconds and knew exactly why.",
+  "On normal it is another story. Tanks in the two right lanes, an Artillery behind them, and one answer on the left when it burns: that won all five matches I finished. Tanks alone or Artillery alone do not work any more, and that is good.",
+  "The Bomber costs as much as three Tanks, and I hardly ever had a reason to save for it. Infantry is cheap, but it mostly takes a few shots and falls. In a game with six units I would like to need all six.",
+  "Matches are short, about two minutes. After two minutes hits on a base count double, so nobody has to wait for the end.",
+  "Play it in a break, start on normal, and go to hard after your second win. Hard is where the game lives."
+ ],
+ "good": [
+  {
+   "text": "Every coin either attacks or defends, and both can save you.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The game shows at all times what your unit beats and what beats it.",
+   "category": "first_session"
+  },
+  {
+   "text": "Easy, normal and hard are three different opponents, and hard gives more points.",
+   "category": "balance"
+  },
+  {
+   "text": "The end screen tells you which unit beat you and what would have stopped it.",
+   "category": "replay"
+  },
+  {
+   "text": "The medieval look with its fields in the evening sun is a small beauty.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "col-strat-same-wave-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "On normal, Tanks and an Artillery in the two right lanes win every time, and Bomber and Infantry are hardly needed."
+  },
+  {
+   "id": "col-strat-lane-tap-ignored",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The hint says \"tap a lane below\", but only the lowest strip takes the tap. A tap a little higher does nothing, without a sign."
+  },
+  {
+   "id": "col-strat-sideways-narrow-lanes",
+   "severity": "polish",
+   "category": "controls",
+   "text": "With the phone held sideways the lanes are very narrow, and I would expect wrong lanes with a thumb."
+  },
+  {
+   "id": "col-strat-nothing-new-later",
+   "severity": "minor",
+   "category": "replay",
+   "text": "After about ten matches you have seen all units and obstacles, and nothing new is waiting."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  }
+ ],
+ "rereview": {
+  "changes": [
+   "Every unit has clear strengths, and the game shows them all the time.",
+   "The enemy answers with the right unit, on hard more often.",
+   "Money comes faster, and hits on a base count double after two minutes.",
+   "The score rewards hard, and the end screen says what beat you.",
+   "A match goes on after a reload, and the field fits a phone held sideways.",
+   "There is sound."
+  ],
+  "points": [
+   {
+    "id": "col-strat-one-plan-wins",
+    "status": "fixed",
+    "text": "Sending only one kind of unit never won in 20 computer matches, on any level."
+   },
+   {
+    "id": "col-strat-units-unexplained",
+    "status": "fixed",
+    "text": "A line under the field, arrows over the enemies and a help page say who beats whom."
+   },
+   {
+    "id": "col-strat-wire-hard-to-see",
+    "status": "fixed",
+    "text": "The wire is a row of thick, bright coils now."
+   },
+   {
+    "id": "col-strat-free-reshuffle",
+    "status": "fixed",
+    "text": "The button is called New field and goes away after your first unit."
+   },
+   {
+    "id": "col-strat-restart-under-thumb",
+    "status": "fixed",
+    "text": "Seven seconds of tapping after the end did not start a new match."
+   },
+   {
+    "id": "col-strat-end-screen-cut",
+    "status": "fixed",
+    "text": "With several results in the list, the word Victory or Defeat is fully visible."
+   },
+   {
+    "id": "col-strat-score-rewards-wrong-things",
+    "status": "fixed",
+    "text": "Hard multiplies the points by 1.25, and doing nothing gives no points."
+   },
+   {
+    "id": "col-strat-quiet-field",
+    "status": "fixed",
+    "text": "You can buy something about every eight seconds, and several units fight at any time."
+   },
+   {
+    "id": "col-strat-no-sound",
+    "status": "fixed",
+    "text": "Sounds and settings for them exist. I could not hear them."
+   },
+   {
+    "id": "col-strat-small-labels",
+    "status": "fixed",
+    "text": "No text under eleven pixels and no small button was found."
+   },
+   {
+    "id": "col-strat-reload-loses-match",
+    "status": "fixed",
+    "text": "After a reload in the middle, Continue led me back to the same second."
+   },
+   {
+    "id": "col-strat-sideways-tiny",
+    "status": "fixed",
+    "text": "Held sideways, the field uses the full height."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "gameplay",
+    "why": "No single unit wins any more, so you must look at the enemy and mix.",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "category": "balance",
+    "why": "The three levels are far apart, and matches stay close on hard.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "controls",
+    "why": "The confusing round arrow and the button under your thumb are gone.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "presentation",
+    "why": "The wire can be seen, and arrows keep a busy field readable.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "first_session",
+    "why": "Units, obstacles and the box are explained when you need them.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "replay",
+    "why": "Hard is a real goal now and pays more points.",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "category": "technical",
+    "why": "A running match survives a reload, and the sideways view works.",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "category": "accessibility",
+    "why": "The small labels are gone, and arrows help without colour.",
+    "from": 6,
+    "to": 7
+   }
+  ],
+  "previous": "2026-12-24"
+ }
+}

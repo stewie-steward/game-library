@@ -1,0 +1,259 @@
+{
+ "schema": "game-review-1",
+ "game": "cultivation-secrets",
+ "date": "2026-12-24",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 2",
+  "commit": "94c6980"
+ },
+ "time_played": {
+  "played_min": 46.1,
+  "stepped_min": 10280,
+  "runs": 6
+ },
+ "overall": 6.5,
+ "headline": "A lovely garden puzzle that is solved a little too soon",
+ "verdict": "Worth ten minutes if you like to arrange things, and worth a month if you like to look in now and then. The first garden is a fine puzzle. In the second one you may already know the answer.",
+ "summary": "You clear an overgrown garden, plant it by theme, colour and height, and three judges mark it every week. The start is clear now, the contests are fair and the plants are lovely. Once you know that full rows win, the weeks feel alike, and changing a full garden takes too many taps.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Themes, colours, heights and good neighbours pull against each other, and bushes for next week can hurt you this week. But one layout in full rows won all four contests on hard, with small changes."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Beginners get prizes, careful gardeners win, and hard ends with one point between first and second place. The second half of a week is still mostly waiting."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "One tap does the sensible thing and two round buttons do the daily work. A full bed is clumsy to change, chosen tools switch themselves off, and one swipe can throw you out of the game."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "Rows of sunflowers, poppies and azaleas look like a painting, wilted plants are clear at once, and all four looks can be read at night. Sounds exist, but I could not hear them."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "The game asks at once if you want weeks or ten minutes, and one line always says what comes next. In the fast pace, weeds grow while you still read."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Torn notebook pages, a night visitor, changing themes and a local best list are good reasons to return. The four weeks keep the same order of events and the same steps."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "No errors in the whole review. The garden opened again exactly as I left it after a reload, and it works well when the phone is held sideways."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "No small text or buttons found, warnings use symbols and words, and there is a relaxed level. The menu pauses the garden."
+  }
+ ],
+ "body": [
+  "You inherit a villa with a wild garden. You pull weeds, plant flowers, later bushes and trees, and every Sunday three judges come. One loves the theme, one looks at colours, one wants tall plants at the back and no weeds.",
+  "The first choice is now a good one: a garden for weeks, or a month in ten minutes. I took the short month. My first garden was a mess of tulips and weeds and still came third. That is a friendly start.",
+  "The best screen is the preview of the judges. It names your weakest point and says how to mend it. In week three I tore out all white and purple flowers for a week of warm colours, and planted a red maple and a pink cherry tree. I came second, five points behind. That week was the best of my month.",
+  "Then I started again on hard, and knew too much. I planted full rows from the first minute: sunflowers, poppies, daisies, tulips. The same rows won all four contests. Only the last one was close, 100 points against 99. By then I had more than 800 coins and nothing I needed to buy.",
+  "The hands have more work than the head. Changing one plant in a full bed takes five taps, and you cannot swap two plants. Three times a swipe along the row of plants made my browser leave the game. The garden was safe, but it is a shock.",
+  "The slow pace suits the game better. A visit takes two or three minutes, there are only a few weeds, and the screen tells you at what time your daisies will bloom. After six days without me, the garden stood last but alive.",
+  "Play it if you like quiet games and pretty plants. If you want a hard puzzle for many evenings, you will reach its end soon."
+ ],
+ "good": [
+  {
+   "text": "The judges' preview tells you at any time what is weak and how to mend it.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A messy first garden still wins a small prize, and the last contest on hard was decided by one point.",
+   "category": "balance"
+  },
+  {
+   "text": "Full beds in bloom look like a painting, and each week brings its own season and weather.",
+   "category": "presentation"
+  },
+  {
+   "text": "You choose between a slow garden for weeks and a month in ten minutes before you plant anything.",
+   "category": "first_session"
+  },
+  {
+   "text": "One line always says what happens next and when, so you know when to come back.",
+   "category": "controls"
+  },
+  {
+   "text": "The notebook of the aunt gives useful tips and a small mystery at the same time.",
+   "category": "replay"
+  }
+ ],
+ "bad": [
+  {
+   "id": "cultivation-secrets-one-layout-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Once you know it, one layout in full rows wins every week, even on hard, so the second month has few new choices."
+  },
+  {
+   "id": "cultivation-secrets-idle-second-half",
+   "severity": "minor",
+   "category": "balance",
+   "text": "In the second half of each week you mostly water and collect. A good gardener ends the month with hundreds of coins and nothing to buy."
+  },
+  {
+   "id": "cultivation-secrets-swipe-leaves-game",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A swipe to the right along the row of plants can make the browser go back and leave the game."
+  },
+  {
+   "id": "cultivation-secrets-full-bed-rework",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A full bed is hard to change: plants cannot swap places, and replacing one takes five taps."
+  },
+  {
+   "id": "cultivation-secrets-tool-switches-off",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A chosen tool stays on when you leave the Build page, so choosing it again switches it off and your next tap does something else."
+  },
+  {
+   "id": "cultivation-secrets-build-row-scrolled",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The Build page opens as far to the side as the row of plants was, so the first tools can be hidden."
+  },
+  {
+   "id": "cultivation-secrets-clearing-price-hidden",
+   "severity": "polish",
+   "category": "controls",
+   "text": "Clearing wild ground costs 18 coins and more, but you learn the price only after you have paid."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds, a mute button and volume settings, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Weeks in real time",
+   "why": "One visit in the slow pace was played; the days after it were fast-forwarded."
+  },
+  {
+   "what": "Greenhouse, orchid and blue rose",
+   "why": "I never needed them to win."
+  }
+ ],
+ "rereview": {
+  "changes": [
+   "The game asks for the pace before the first plant.",
+   "A market with prize feed gives late money a use.",
+   "The first contests are harder for gardens that ignore the theme.",
+   "Plants and weeds have bright edges in the default look.",
+   "There is sound, with mute and volume.",
+   "The game fits a phone that is held sideways."
+  ],
+  "points": [
+   {
+    "id": "cultivation-secrets-real-time-start",
+    "status": "fixed",
+    "text": "The pace is chosen first, and the screen names the time of the next bloom."
+   },
+   {
+    "id": "cultivation-secrets-early-contests-too-easy",
+    "status": "fixed",
+    "text": "One single species won 15 of 100 first contests on normal in a computer test. My own untidy garden came third."
+   },
+   {
+    "id": "cultivation-secrets-impossible-first-theme",
+    "status": "fixed",
+    "text": "The first week now only asks for things that flowers can do."
+   },
+   {
+    "id": "cultivation-secrets-idle-second-half",
+    "status": "better",
+    "text": "Prize feed gives one more decision a week, but good gardens still have quiet days and too many coins."
+   },
+   {
+    "id": "cultivation-secrets-dark-default-look",
+    "status": "fixed",
+    "text": "Weeds and flowers stand out at night, also without colour."
+   },
+   {
+    "id": "cultivation-secrets-theme-line-cut",
+    "status": "fixed",
+    "text": "The theme and the time to the contest can be read in full."
+   },
+   {
+    "id": "cultivation-secrets-no-sound",
+    "status": "fixed",
+    "text": "Sounds and settings for them exist. I could not hear them."
+   },
+   {
+    "id": "cultivation-secrets-small-prices",
+    "status": "fixed",
+    "text": "No text under eleven pixels was found."
+   },
+   {
+    "id": "cultivation-secrets-result-tapped-away",
+    "status": "fixed",
+    "text": "A tap right after the result appears no longer closes it."
+   },
+   {
+    "id": "cultivation-secrets-sideways-tiny",
+    "status": "fixed",
+    "text": "Held sideways, the garden fills the height and stays easy to use."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "balance",
+    "why": "Themes count now, levels differ clearly, and the last week is close.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "controls",
+    "why": "Longer play showed faults that were missed before: swapping, tools that switch off, and a swipe that leaves the game.",
+    "from": 7,
+    "to": 6
+   },
+   {
+    "category": "presentation",
+    "why": "The default look can be read at night now. The sound did not count, because nobody heard it.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "first_session",
+    "why": "The hidden pace switch is gone, and the next step is always written on the screen.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "accessibility",
+    "why": "Small prices are gone and weeds have contrast.",
+    "from": 6,
+    "to": 7
+   }
+  ],
+  "previous": "2026-12-24"
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "schema": "game-review-1",
+ "game": "siege-of-hollowmere",
+ "date": "2026-12-25",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 2",
+  "commit": "b3c1daa"
+ },
+ "time_played": {
+  "played_min": 45.3,
+  "stepped_min": 0,
+  "runs": 30
+ },
+ "overall": 7,
+ "headline": "A quick card siege that now gives you something to decide every turn",
+ "verdict": "Worth your break if you like small card battles. A siege takes a few minutes, looks splendid and asks real questions. Sometimes a lucky ram ends it before it gets interesting.",
+ "summary": "You defend a citadel with a hand of cards and shut down the enemy base across the river. There is always a card to play and gold to spend well. Three levels feel different. Many sieges are over by turn six, and after an evening you can beat the hard level again and again.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Every turn you weigh soldiers, buildings, spells and a bought card against each other, and the order of your blows matters. Only the enemy's small buildings give you no reason to touch them."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "Easy, normal and hard are truly different, and several plans win. But a Drill Tank with a spell often ends a siege by turn six, also on hard. A lost board on hard hardly ever comes back."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Places and targets glow, quick orders wait their turn, and a card that is too dear says why. The help line in the middle is often covered by soldiers and numbers."
+  },
+  {
+   "id": "presentation",
+   "score": 8,
+   "text": "Three complete looks with their own boards, cards and effects, all sharp and readable. There is sound, which I could not hear, so this is for the picture alone."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap leads from the cover to the first card, glowing places show where it goes, and tapping a card explains it. I won my first siege without help."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "First hands differ, there are three levels, and your wins and best siege are kept. But the deck and the enemy stay the same, and I had the hard level under control after ten tries."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "No errors at all. A siege goes on after a reload, the sound setting is kept, and the game works well when the phone is held sideways."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "No time pressure, nothing is told by colour alone, and shaking follows the device setting. The rules on the cards can be read now, but they are still small."
+  }
+ ],
+ "body": [
+  "The war machines of a dead city stand on the other side of a river. You have a citadel, some gold and a few cards. Soldiers go on the rings in front, buildings beside your walls, and spells hit at once. Shut down the enemy base before your own falls.",
+  "The best thing is that each turn is a small sum with more than one answer. On hard, I had 8 gold, two shielded enemies in front of me and five cards. I crushed one with the Railgun, let two archers take the other, and still had enough for a guard.",
+  "That siege took 14 turns and stayed good to the end. My archers did the work, my shields took the blows, and the enemy base went from 15 to 12 to 5 to 3. This is the game at its best.",
+  "It is not always like that. On normal, I put two Overcharge spells on one Drill Tank while no shield stood in its way. It dealt 21 damage to a base with 16 life, on turn four. That is funny once. Five of my eight normal sieges ended on turn four or five.",
+  "The other weak spot is losing. On hard, an enemy with five soldiers clears your board every turn. I once had them down to 1 life, lost my soldiers, and then watched for four turns. You know you have lost, but the end takes its time. On normal I did come back once from an empty board, with two spells on one archer, and that was the best siege of all.",
+  "Easy is a calm start, normal is fair, and hard first beat me five times in eleven sieges. Then I had learned its habits and won seven in a row, one without any building. All three looks are complete worlds. I like the moonlit samurai garden most.",
+  "Play it if you like small card games with quick results. After ten sieges you have seen all cards and all enemies, and hard keeps you busy for ten more."
+ ],
+ "good": [
+  {
+   "text": "There is always something to do with your gold: play a card, build, or buy another card.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Shields, archers and spells work together, so the order of your attacks matters.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Three looks with their own boards, cards and names, and each one is beautiful.",
+   "category": "presentation"
+  },
+  {
+   "text": "You can play within seconds, and a tap on anything tells you in one line what it does.",
+   "category": "first_session"
+  },
+  {
+   "text": "Easy, normal and hard feel like three different sieges.",
+   "category": "balance"
+  }
+ ],
+ "bad": [
+  {
+   "id": "siege-of-hollowmere-early-burst",
+   "severity": "minor",
+   "category": "balance",
+   "text": "A Drill Tank with one or two Overcharges can end a siege on turn four, before anything has happened."
+  },
+  {
+   "id": "siege-of-hollowmere-no-comeback",
+   "severity": "minor",
+   "category": "balance",
+   "text": "On hard, once the enemy has five soldiers and you have none, the siege is lost, but it goes on for several turns."
+  },
+  {
+   "id": "siege-of-hollowmere-enemy-buildings-pointless",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "The small enemy buildings are targets in name only: striking them never paid, so one of the choices on the board is empty."
+  },
+  {
+   "id": "siege-of-hollowmere-same-foe-same-deck",
+   "severity": "minor",
+   "category": "replay",
+   "text": "You always play the same 21 cards against the same five enemy soldiers, so after about ten sieges nothing new turns up."
+  },
+  {
+   "id": "siege-of-hollowmere-help-line-covered",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The help line lies on the board without a background, and soldiers, numbers and spells often cover it."
+  },
+  {
+   "id": "siege-of-hollowmere-defeat-says-little",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "The defeat screen tells you the turn, but not how close you were or what to try next."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There is sound and a switch that is remembered, but I could not hear it. It did not count for the score."
+  }
+ ],
+ "rereview": {
+  "changes": [
+   "You draw two cards a turn and can buy more with spare gold.",
+   "Three levels, with different first hands.",
+   "Your wins and your best siege are kept, and a siege goes on after a reload.",
+   "Quick orders are no longer lost.",
+   "Card texts are bigger, and the game fits a phone held sideways."
+  ],
+  "points": [
+   {
+    "id": "siege-of-hollowmere-hand-runs-dry",
+    "status": "fixed",
+    "text": "You always hold several cards, and gold is almost never left over."
+   },
+   {
+    "id": "siege-of-hollowmere-rush-beats-care",
+    "status": "fixed",
+    "text": "In computer sieges, care and rush now win equally often: 72 and 68 of 100 on normal."
+   },
+   {
+    "id": "siege-of-hollowmere-same-start-no-goal",
+    "status": "fixed",
+    "text": "First hands differ, there is a hard level, and your best siege is kept."
+   },
+   {
+    "id": "siege-of-hollowmere-card-text-tiny",
+    "status": "fixed",
+    "text": "No text on a card is under eleven pixels, also with five cards."
+   },
+   {
+    "id": "siege-of-hollowmere-taps-swallowed",
+    "status": "fixed",
+    "text": "Two quick attack orders are both carried out."
+   },
+   {
+    "id": "siege-of-hollowmere-nothing-is-kept",
+    "status": "fixed",
+    "text": "The siege and the sound setting survive a reload."
+   },
+   {
+    "id": "siege-of-hollowmere-shield-unexplained",
+    "status": "fixed",
+    "text": "Tapping such a card says that foes must strike this one first."
+   },
+   {
+    "id": "siege-of-hollowmere-sideways-tiny",
+    "status": "fixed",
+    "text": "Held sideways, the board fills the height and the cards stand beside it."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "gameplay",
+    "why": "There are real choices on every turn now, not only on the first four.",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "category": "balance",
+    "why": "Three levels that differ, and careful play works as well as a rush.",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "category": "controls",
+    "why": "No order is lost any more, and refused taps give a reason.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "replay",
+    "why": "Levels, records and different first hands give a reason for another siege.",
+    "from": 4,
+    "to": 6
+   },
+   {
+    "category": "technical",
+    "why": "The siege and the settings survive a reload, and the sideways view works.",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "category": "accessibility",
+    "why": "The rules on the cards can be read now.",
+    "from": 4,
+    "to": 6
+   }
+  ],
+  "previous": "2026-12-24"
+ }
+}

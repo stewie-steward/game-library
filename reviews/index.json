@@ -3,6 +3,14 @@
  "games": {
   "card-skirmish": [
    {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "rules": "rules 3",
+    "overall": 7,
+    "headline": "A tight duel where one life left is enough to win",
+    "followup": false
+   },
+   {
     "id": "2026-12-24",
     "date": "2026-12-24",
     "rules": "rules 2",
@@ -12,6 +20,14 @@
    }
   ],
   "castle-storm": [
+   {
+    "id": "2026-12-24-2",
+    "date": "2026-12-24",
+    "rules": "rules 7",
+    "overall": 7,
+    "headline": "A gripping siege that ends in tapping one button",
+    "followup": false
+   },
    {
     "id": "2026-12-24",
     "date": "2026-12-24",
@@ -23,6 +39,14 @@
   ],
   "col-strat": [
    {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "rules": "rules 3",
+    "overall": 6.5,
+    "headline": "Two tense minutes in which every coin attacks or defends",
+    "followup": false
+   },
+   {
     "id": "2026-12-24",
     "date": "2026-12-24",
     "rules": "rules 2",
@@ -32,6 +56,14 @@
    }
   ],
   "conquering-settlers": [
+   {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "rules": "rules 10",
+    "overall": 7,
+    "headline": "A tense little war that hides why your village stops growing",
+    "followup": false
+   },
    {
     "id": "2026-12-24",
     "date": "2026-12-24",
@@ -43,6 +75,14 @@
   ],
   "cultivation-secrets": [
    {
+    "id": "2026-12-24-2",
+    "date": "2026-12-24",
+    "rules": "rules 2",
+    "overall": 6.5,
+    "headline": "A lovely garden puzzle that is solved a little too soon",
+    "followup": false
+   },
+   {
     "id": "2026-12-24",
     "date": "2026-12-24",
     "rules": "rules 1",
@@ -52,6 +92,14 @@
    }
   ],
   "siege-of-hollowmere": [
+   {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "rules": "rules 2",
+    "overall": 7,
+    "headline": "A quick card siege that now gives you something to decide every turn",
+    "followup": false
+   },
    {
     "id": "2026-12-24",
     "date": "2026-12-24",

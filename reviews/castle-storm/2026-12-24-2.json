@@ -1,0 +1,259 @@
+{
+ "schema": "game-review-1",
+ "game": "castle-storm",
+ "date": "2026-12-24",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI reviewer in a test browser, not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 7",
+  "commit": "e946ab9"
+ },
+ "time_played": {
+  "played_min": 53.9,
+  "stepped_min": 8.9,
+  "runs": 4
+ },
+ "overall": 7,
+ "headline": "A gripping siege that ends in tapping one button",
+ "verdict": "Play it: a run is tense from the first minute, and the castle at night is a beauty. After about minute six you repair the gate every few seconds, and that is more work than thought.",
+ "summary": "Enemies come from all sides, gold is short, and your king stands in the middle of a splendid castle. Raids and bosses keep you on your toes now, and closing the page costs nothing. The late game leans too much on one cheap repair button.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Where to build, what to upgrade and which reward to take are good questions for six minutes. Then one act beats all others: tap the gate sign, pay 40 gold, repeat."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "My mixed castles were in danger all the time, and hard is clearly harder. A castle full of soldiers is stronger and much calmer, so the plans are not even."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Places are large, panels tell price, effect and range, and arrows show where a raid comes from. The reward for a boss hides behind any open panel."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The night castle with its cherry trees makes you look twice, and storms, lightning and blue shots give it life. Late crowds melt into one red mass. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap to the castle, one sentence of help, scouts who name the danger, and a sign at the gate when it is weak. My first run lasted almost thirteen minutes and had two great scares."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Another flank, other raids and other rewards make runs differ, and ranks and scores pull you back. The castle and its places stay the same."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "A run goes on after a reload to the second, and it plays well upright, sideways and on a big screen. I saw no error in the game."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Three levels, a pause in the menu, a switch against flashes and clear words on every button. The late game asks for very quick fingers."
+  }
+ ],
+ "body": [
+  "Your king stands on a round stone in the middle of a castle. Enemies come from the road and from the woods, without a break. You build turrets on the walls, houses in the yard and big guns in the corners. You cannot win, only last.",
+  "The best moment of my first run came at 2:15. A siege tower rolled up to the back wall, where I had built nothing. I put a Railgun and a Flame Vent beside it. The tower docked, and they broke it with 150 health left.",
+  "Two minutes later, powder carriers blew up my gate in the same second as the next boss arrived. A small sign said \"Rebuild, 150 gold\". I had 342. That is how a castle game should feel.",
+  "Then the game changes. From about minute six, the gate loses 300 health every few seconds, and a repair for 300 costs only 40 gold. So you tap the sign again and again. In my three long runs I tapped it about a hundred times each. On hard, I lost with 786 gold in my purse, because I could not tap faster.",
+  "Soldiers are the quiet way. With three Barracks and a Dojo the gate stood nearly untouched until minute nine. Later all my turrets were gone, and still the repairs alone held the castle. I stopped after 27 minutes. In a computer test with this plan the king did fall, but only after 17 to 23 minutes.",
+  "Raids are announced 14 seconds ahead, with an arrow on the right side. That was enough every time to build or upgrade one thing there. It feels fair.",
+  "Play it for the first ten minutes, which are some of the best in this collection. I hope the last five will one day need your head as much as the first five."
+ ],
+ "good": [
+  {
+   "text": "Bosses and raids are announced in time, and you can always answer with one good building.",
+   "category": "balance"
+  },
+  {
+   "text": "A beaten boss gives you a choice of three rewards.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The castle at night is a beauty, and the bright samurai garden is just as good.",
+   "category": "presentation"
+  },
+  {
+   "text": "You can build within seconds, and the gate itself tells you when it needs help.",
+   "category": "first_session"
+  },
+  {
+   "text": "You can close the page in the middle of a siege and go on later.",
+   "category": "technical"
+  }
+ ],
+ "bad": [
+  {
+   "id": "castle-storm-repair-tapping",
+   "severity": "major",
+   "category": "gameplay",
+   "text": "From about minute six, the best thing you can do is tap the repair sign every few seconds. Nothing else is worth so much."
+  },
+  {
+   "id": "castle-storm-quiet-middle",
+   "severity": "minor",
+   "category": "balance",
+   "text": "With three Barracks and a Dojo you are in no danger until about minute nine, while other castles fight for their life."
+  },
+  {
+   "id": "castle-storm-reward-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The choice of a reward does not show while a building panel is open, so you can miss it for a long time."
+  },
+  {
+   "id": "castle-storm-no-reward-unexplained",
+   "severity": "polish",
+   "category": "controls",
+   "text": "If the ram breaks your gate, it falls apart and you get no reward, but nobody tells you why."
+  },
+  {
+   "id": "castle-storm-late-crowd-blur",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "Late in a run, the enemies become one red mass, and you cannot see who is dangerous."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  },
+  {
+   "what": "A full run on easy",
+   "why": "I played normal and hard to the late minutes, not easy."
+  }
+ ],
+ "rereview": {
+  "changes": [
+   "Raids with a plan of their own come between the bosses, 14 seconds after a warning.",
+   "A beaten boss gives one of three rewards.",
+   "A sign at the gate shows the price of a repair.",
+   "A run goes on after a reload.",
+   "Hard gives more points, and each run has its own weak side.",
+   "There is sound, a switch for fewer effects, and a layout for the phone held sideways."
+  ],
+  "points": [
+   {
+    "id": "castle-storm-quiet-middle",
+    "status": "better",
+    "text": "A mixed castle is under pressure all the time now. A castle full of soldiers still has quiet minutes."
+   },
+   {
+    "id": "castle-storm-reload-loses-run",
+    "status": "fixed",
+    "text": "After a reload, Continue led me back to the same second with the same castle."
+   },
+   {
+    "id": "castle-storm-theme-names-cut",
+    "status": "fixed",
+    "text": "All seven names can be read in full."
+   },
+   {
+    "id": "castle-storm-gate-repair-hidden",
+    "status": "fixed",
+    "text": "A sign with the price stands at the gate when it is weak."
+   },
+   {
+    "id": "castle-storm-dark-enemies",
+    "status": "fixed",
+    "text": "Enemies have a bright red edge now and stand out on the dark ground."
+   },
+   {
+    "id": "castle-storm-white-flashes",
+    "status": "fixed",
+    "text": "There is a switch for fewer effects, and I saw no white field in any storm."
+   },
+   {
+    "id": "castle-storm-no-sound",
+    "status": "fixed",
+    "text": "Sounds and settings for them exist. I could not hear them."
+   },
+   {
+    "id": "castle-storm-one-map",
+    "status": "fixed",
+    "text": "The side of the extra enemies, the raids and the rewards differ from run to run."
+   },
+   {
+    "id": "castle-storm-boss-words",
+    "status": "fixed",
+    "text": "The end screen counts bosses, whatever they were."
+   },
+   {
+    "id": "castle-storm-sideways-tiny",
+    "status": "fixed",
+    "text": "Held sideways, the castle fills the height and the buttons stand beside it."
+   },
+   {
+    "id": "castle-storm-small-labels",
+    "status": "fixed",
+    "text": "No text under eleven pixels was found."
+   },
+   {
+    "id": "castle-storm-hard-pays-nothing",
+    "status": "fixed",
+    "text": "Hard multiplies the points by 1.3, and the settings say so."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "gameplay",
+    "why": "The gate can be saved with one cheap button now that you see it, and late in a run that button is nearly all you do.",
+    "from": 7,
+    "to": 6
+   },
+   {
+    "category": "balance",
+    "why": "Mixed castles are never safe any more, and raids and rewards break the long middle.",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "category": "first_session",
+    "why": "The gate, the one thing nobody explained, now explains itself.",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "category": "replay",
+    "why": "Runs really differ now: flank, raids and rewards.",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "category": "technical",
+    "why": "A run survives a reload, and the sideways view works.",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "category": "accessibility",
+    "why": "Flashes can be switched off, and the tiny labels are gone.",
+    "from": 6,
+    "to": 7
+   }
+  ],
+  "previous": "2026-12-24"
+ }
+}
