@@ -1,0 +1,185 @@
+{
+ "schema": "game-review-1",
+ "game": "cool-smash",
+ "date": "2026-12-25",
+ "version": {
+  "rules": null,
+  "commit": "c390231"
+ },
+ "reviewer": "Claude",
+ "disclosure": "This is an in-house review: the reviewer works with the people who make the game, but did not build it. It was played by an AI reviewer in a test browser, partly with a small script that looks at the picture and presses the keys. No person played.",
+ "platforms": [
+  "Edge on Windows with an RTX 3070 Ti, 1600x900, mouse and keyboard",
+  "Short looks at 1280x720 and 1920x1080"
+ ],
+ "time_played": {
+  "played_min": 22.3,
+  "stepped_min": 0,
+  "runs": 10
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Where you stand under the ball really changes the shot, and body, blade and bow ask for three different ways of thinking. I saw too little of good play with blade and bow to go higher."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "The computer levels are clearly different, and every pass over the net makes the ball faster. The step from body to blade is steep, and the winner of a point also serves the next one."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "A marker shows where the ball will land, dots count the touches and the keys stand below the court. A few menu rows are rough, such as a volume row that mutes the game by accident."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "Clear shapes, a rainy roof at night and visible hits keep every rally readable. The painted heroes of the menu do not appear on the court, and I only ever saw one court."
+  },
+  {
+   "id": "first_session",
+   "score": 6,
+   "text": "You play within two clicks, and one line per round explains the idea. Then the default opponent is a practised one, the blade arrives in round two, and there is nowhere to practise."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Three arts, two fighters, three computer levels and a second player give you reasons for more matches. No ladder, record or goal links one match to the next."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "It ran evenly and without an error, kept my settings and took every window size. A reload in the middle ends the match."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Pause, a speed slider, a calm mode and three levels are all there, and nothing depends on colour alone. The keys cannot be changed, and small labels get tiny in a small window."
+  }
+ ],
+ "headline": "Volleyball with body, blade and bow, and no place to practise",
+ "verdict": "A quick, readable duel for one or two at a keyboard, worth ten minutes. Start with Classic against the Student, because the default match throws you in at the deep end.",
+ "summary": "Keep the ball off your floor, first with your body, then with a katana, then with a bow. Rallies are easy to read and heat up nicely. Beginners get a strong opponent and no practice, and little ties one match to the next.",
+ "body": [
+  "Two samurai stand on a wet roof with a net between them. The ball must come down on the other side, and you have three touches. You run and jump, and the spot of your body that meets the ball sets its direction. I understood that within the first minute, because a marker on the floor shows where the ball will land.",
+  "Classic is the part I can recommend with the most confidence. I lost the first round against the Student 5:9, moved a little further behind the ball, and won the next two 10:8 and 9:3. Such a small change with such a clear result is what makes a sport game worth learning.",
+  "Every pass over the net makes the ball faster, and the ball changes colour with it. When I let two Masters play each other, it went from pale blue to violet. A long rally gets its own tension this way.",
+  "Then you get a blade. The three cuts look good and each sweeps a different area. But the hanging ball at the serve is too high for the cuts I tried from the ground, and nobody tells you to jump. I lost six rounds 0:9 against the weakest computer, in three matches. The winner of a point serves the next one, so I hardly ever had a calm ball to learn with.",
+  "The bow is the strangest art. You have three arrows until the ball changes sides, and each one sticks in it and makes it heavier. I won no point in the short time I had with it, so I cannot say how good it gets.",
+  "A word about me: I look at single pictures and play with a slow script. My defeats show that blade and bow ask for much more than Classic. They do not show how hard the game is for human hands, or how fast it feels.",
+  "If you have a friend beside you, this looks like a good way to settle an argument, though I could not test that. Alone, begin with Classic, use the speed slider under Tuning, and take the blade when you win."
+ ],
+ "good": [
+  {
+   "text": "The landing marker, the three touch dots and the arrow for a ball above the screen tell you all you need during a rally.",
+   "category": "controls"
+  },
+  {
+   "text": "One step to the side changes the shot. Finding the right spot turned a lost first round into a won match.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Three arts with really different rules in one match: body, blade and bow.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The ball gets faster and changes colour with every pass, so long rallies grow tense.",
+   "category": "balance"
+  },
+  {
+   "text": "Every option in the menu explains itself in one short line.",
+   "category": "first_session"
+  },
+  {
+   "text": "You can watch the last point again at once, or let two computers play and learn from them.",
+   "category": "replay"
+  }
+ ],
+ "bad": [
+  {
+   "id": "cool-smash-no-practice",
+   "severity": "major",
+   "category": "first_session",
+   "text": "New players are thrown in: the default opponent is a practised one, the blade comes in round two, and there is no place to practise."
+  },
+  {
+   "id": "cool-smash-serve-out-of-reach",
+   "severity": "minor",
+   "category": "balance",
+   "text": "In Katana the ball at your serve hangs too high for a cut from the ground, and nothing tells you to jump."
+  },
+  {
+   "id": "cool-smash-no-advice-after-loss",
+   "severity": "minor",
+   "category": "first_session",
+   "text": "After a clear defeat the end screen only says that the computer was better. It gives no reason and does not offer an easier opponent."
+  },
+  {
+   "id": "cool-smash-tuning-words",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The best help for slow hands, the game speed, hides under Tuning between words that only a developer understands."
+  },
+  {
+   "id": "cool-smash-volume-label",
+   "severity": "polish",
+   "category": "controls",
+   "text": "A click on the word Volume in the settings mutes the game."
+  },
+  {
+   "id": "cool-smash-no-key-choice",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Alone you can also play with the arrow keys, but the court only shows A, D and W. No key can be changed."
+  },
+  {
+   "id": "cool-smash-title-and-court",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "The menu shows painted warriors before a castle. On the court you meet simple cut-out figures, always on the same roof."
+  },
+  {
+   "id": "cool-smash-no-goal-between-matches",
+   "severity": "minor",
+   "category": "replay",
+   "text": "Nothing links your matches: no record, no ladder, no next opponent after a win."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "Difficulty and feel of speed for human hands",
+   "why": "The clock stood still while I looked, and a slow script pressed most of the keys. Only people can judge timing, tension and fairness of the blade and the bow."
+  },
+  {
+   "what": "The full 45 minutes",
+   "why": "The timetable allowed 22 minutes of running game, about two and a half of them watching the computer play itself."
+  },
+  {
+   "what": "Good play with blade and bow",
+   "why": "I won one point in Katana, without using the blade, and none in Archer. One Archer match does not count, because my script did not shoot."
+  },
+  {
+   "what": "The Master as an opponent, the bow in a full Three Arts match, equal fighters and pure rules",
+   "why": "No time. I only watched two Masters in part of a match."
+  },
+  {
+   "what": "Two people at one keyboard, gamepads",
+   "why": "There was only one player and no gamepad. I used the two-player match to practise alone."
+  },
+  {
+   "what": "Sound",
+   "why": "There is a volume setting, but I cannot hear."
+  },
+  {
+   "what": "Full screen and the calm mode in play",
+   "why": "I only saw the switches."
+  },
+  {
+   "what": "A real iPhone or any touch screen",
+   "why": "The game is made for a keyboard. In a tall, narrow window it became a small strip."
+  }
+ ]
+}
