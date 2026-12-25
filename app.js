@@ -82,7 +82,7 @@
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
       covers(shelved),
-      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games in development, so details may change. Test versions are for the desktop and are played with a keyboard.'), covers(soon)) : null].filter(Boolean);
+      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games in development, so details may change. Test versions are made for the desktop; some can also be played by touch.'), covers(soon)) : null].filter(Boolean);
   }
 
   // the same scene in every theme: a wipe between two of them, then all of them in a row
