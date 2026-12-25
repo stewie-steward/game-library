@@ -74,14 +74,15 @@
   }
 
   // `soon: true` in games.js = in the works: own shelf, no Play button, artwork instead of screenshots, not on the Visuals page
-  const ready = GAMES.filter(g => !g.soon), soon = GAMES.filter(g => g.soon);
+  // `works: true` = a finished page with Play button, score and visuals, but on the shelf "In the works"
+  const ready = GAMES.filter(g => !g.soon), shelved = ready.filter(g => !g.works), soon = GAMES.filter(g => g.soon || g.works);
   const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
     el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, g.test ? 'Test version' : 'In the works') : last(g) ? score(last(g).overall) : null,
     el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))));
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
-      covers(ready),
-      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games for the desktop and the browser, in development. Test versions can already be played with a keyboard; details may change.'), covers(soon)) : null].filter(Boolean);
+      covers(shelved),
+      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games in development, so details may change. Test versions are for the desktop and are played with a keyboard.'), covers(soon)) : null].filter(Boolean);
   }
 
   // the same scene in every theme: a wipe between two of them, then all of them in a row
@@ -121,6 +122,7 @@
           el('div', null,
             el('h1', { style: 'font-family:' + g.font }, g.name), el('p', { class: 'tag' }, g.tagline),
             g.url ? el('a', { class: 'play', href: g.url }, g.soon ? '▶ Play the test version' : '▶ Play') : el('p', { class: 'wait' }, 'In the works. It cannot be played yet.'),
+            g.works ? el('p', { class: 'note' }, 'In the works: you can play it, but details may still change.') : null,
             g.test ? el('p', { class: 'note' }, 'An early test version with simple graphics. The first start loads about 10 MB.') : null,
             last(g) ? el('button', { type: 'button', class: 'toreview', onclick: () => document.getElementById('review').scrollIntoView() }, score(last(g).overall), el('span', null, last(g).headline)) : null,
             el('dl', null, ...Object.entries(Object.assign({ Genre: g.genre }, g.facts)).map(([k, v]) => el('div', null, el('dt', null, k), el('dd', null, v)))),

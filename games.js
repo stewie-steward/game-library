@@ -57,7 +57,7 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Cottage garden'], ['classic', 'Retro']]
   },
   {
-    id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', font: "'Grenze Gotisch', serif", accent: '#f0b94d',
+    id: 'siege-of-hollowmere', name: 'Siege of Hollowmere', works: true, font: "'Grenze Gotisch', serif", accent: '#f0b94d',
     genre: 'Card battle', tagline: 'Hold your keep against an army of the dead.',
     about: ['The dead of the Gravewood march on your keep. You answer with farms, smithies, chapels and watchtowers, then send knights and longbowmen across the moat.',
       'A short turn-based battle against the computer. Win by bringing the barrow down before your walls fall. Three levels, a new first hand each time, and a record for each level on your device.',
