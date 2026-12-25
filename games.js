@@ -75,7 +75,7 @@ const GAMES = [
       'The ball heats up with every pass and flies faster and faster, so a rally is over in seconds and the next one is always worth it. Win a round in two of the three arts to take the match.',
       'Four fighters: Renji the duelist, Iwao the wall, Shiori the wind and Kaede the hawk. Each exists twice, in the age of plasma katanas and in the time of the warring provinces.'],
     how: ['Run, jump and one action button: that is all.', 'Stand under the ball to send it up, behind it to send it across. Three touches, then it has to be over.', 'Katana: hold towards the net for a drive, hold down in the air for the finishing cut. The sweet spot lies a hand\'s width behind the tip. And do not miss.', 'Archer: hold to draw, let go to shoot. Your place decides where the ball goes. Save the third arrow.', 'Play a friend at the same screen, with gamepads or on one keyboard, or the computer in three strengths.'],
-    facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Controls: 'Keyboard or gamepad, no touch yet' },
+    facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Controls: 'Keyboard, gamepad or touch (turn the phone sideways)' },
     screens: [['play-katana', 'Katana against the computer'], ['play-archer', 'Archer'], ['play-classic', 'Classic']],
     shots: [['future', 'Artwork: a falling cut above the citadel'], ['samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
