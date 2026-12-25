@@ -104,6 +104,15 @@ const GAMES = [
     screens: [['play-medieval', 'A fight in the medieval theme'], ['play-future', 'The same fight in the future theme'], ['play-village', 'Taking a village']],
     shots: [['future', 'Battle for the village (concept picture)'], ['samurai', 'The same battle, Samurai (concept picture)']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
+  },
+  {
+    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
+    genre: 'Hack and slay', tagline: 'The dark takes the colour. Cut it back.',
+    about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
+    how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
+    facts: { Players: 'One', Pace: 'Real time', Platform: 'Windows and Linux desktop', Status: 'In planning, not playable yet' },
+    shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
+    styles: [['samurai', 'Samurai']]
   }
 ];
 for (const g of GAMES) if (!g.soon || g.test) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
