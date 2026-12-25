@@ -73,6 +73,16 @@
     "followup": true
    }
   ],
+  "continuous-steel": [
+   {
+    "id": "2026-12-25",
+    "date": "2026-12-25",
+    "rules": null,
+    "overall": 6.5,
+    "headline": "A clever little factory for a war it forgets to explain",
+    "followup": false
+   }
+  ],
   "cool-smash": [
    {
     "id": "2026-12-25",

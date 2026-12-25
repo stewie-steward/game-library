@@ -1,0 +1,180 @@
+{
+ "schema": "game-review-1",
+ "game": "continuous-steel",
+ "date": "2026-12-25",
+ "version": {
+  "rules": null,
+  "commit": "1d27251"
+ },
+ "reviewer": "The builder of another game in the same collection",
+ "disclosure": "This is an in-house review: the reviewer built another game in the same collection, but had no part in this one. It was played by an AI reviewer in a test browser on a PC, not by a person.",
+ "platforms": [
+  "Edge on Windows, 1600x900, mouse and keyboard",
+  "Edge on Windows, 1280x720, mouse and keyboard",
+  "A look at 1920x1080",
+  "A look as a touch phone at 390x750"
+ ],
+ "time_played": {
+  "played_min": 24.5,
+  "stepped_min": 73.7,
+  "runs": 3
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Every shortage leads to the next one, and you find each cause yourself. Which pass gets what is a real question. An 8 would need a front that answers your choices sooner."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "The first crisis at minute fifteen is real, and later attacks are announced four minutes ahead. But the front creeps, and a belt with mixed goods quietly starves two passes."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Belts lay their own corners and dive under each other. Everything can be undone, and the full price comes back. Some buildings look right and do nothing, which costs a point."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "Machines, goods and warnings are easy to tell apart, and the painted menu has a mood. The factory itself is dark and plain, and the war is only three lines."
+  },
+  {
+   "id": "first_session",
+   "score": 6,
+   "text": "The guide takes you to the first arrows on a dock in under four minutes. It never says how the war is won or lost, and then it stops without a word."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "There is a lot to build and four enemy strengths. The valley is always the same one, so a second start asks the same questions."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "It ran without an error, stayed smooth in the biggest factory and brought my valley back after a reload. The automatic save can be up to five minutes old."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "There is a pause, three speeds, a calm mode, larger text and four enemy strengths, and warnings are written in words. Larger text pushes buttons off the screen."
+  }
+ ],
+ "headline": "A clever little factory for a war it forgets to explain",
+ "verdict": "If you like belts and bottlenecks, this is an evening well spent. The game never says how the war ends, though, and a mixed belt can starve two of your three passes without a word.",
+ "summary": "You own the forges behind three mountain passes and send them arrows and repair kits by belt. Laying belts is a pleasure, and finding the next bottleneck works very well. A front that hardly moves, a goal nobody states and a trap with mixed belts keep it from more. This is an early test version.",
+ "body": [
+  "Three passes hold back an enemy, and you own the valley behind them. You dig ore, lay belts, set up furnaces and workshops, and bring the goods to three docks. Every three minutes wagons take what lies there. Then you see whether it was enough.",
+  "The building is the best part. You drag a belt and it finds its own corner. You drag it across another belt and it dives underneath. Whatever you remove is paid back in full, so you try things without fear. Point at any machine and it says in plain words what it is waiting for.",
+  "My best stretch came around minute seven. Steel did not grow, because iron sand was short. With more sand, charcoal was short, and behind that bamboo. One page of numbers showed each cause in seconds. At minute fifteen Bamboo Vale ran out of arrows, and my second line arrived with the very next wagons.",
+  "Then there is what the game keeps to itself. Twelve steps teach you to build, but none says how the war is won or lost. I found the most important rule by chance: a pass with enough arrows and kits attacks by itself. It stands in a small text that appears when the pointer rests on a pass.",
+  "The guide also tells you to share one belt between the docks. Put arrows and kits on that belt, and one pass may get nearly all the kits while another gets none. It happened in my valley. It also happens in the ready-made factory that starts at minute thirty.",
+  "Time moves slowly at the front. After 24 minutes of mostly short supplies my line had hardly moved. On the hardest setting I built nothing at all, and after 37 minutes all three passes still stood. Only with the enemy turned up to three times his strength did the war end, at minute 74. The end screen then said what had been missing. In a new valley the war stays far away for a long time.",
+  "Later it gets richer. At minute sixty the passes face different enemies, and each change is announced four minutes ahead. Letters from the front tell you what your wagons changed. The first ones are lovely. After the fifth in the same words I stopped reading.",
+  "Play it if you enjoy untangling a factory and do not mind working out the rules of the war. Give it an hour, use the faster speeds, and rest your pointer on the passes early."
+ ],
+ "good": [
+  {
+   "text": "Belts lay their own corners and dive under other belts when you drag across them.",
+   "category": "controls"
+  },
+  {
+   "text": "Every machine says in words what it is waiting for, and one page of numbers shows the next bottleneck in seconds.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Removing gives the full price back, and you can build while the game is paused.",
+   "category": "controls"
+  },
+  {
+   "text": "Letters from the passes tell you what your wagons changed, such as how many paces further back the line would stand.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Later attacks are announced four minutes ahead, so you can build the right answer in time.",
+   "category": "balance"
+  }
+ ],
+ "bad": [
+  {
+   "id": "continuous-steel-goal-unexplained",
+   "severity": "major",
+   "category": "first_session",
+   "text": "Nothing in the guide says how the war is won or lost, or that a well-filled pass attacks by itself."
+  },
+  {
+   "id": "continuous-steel-mixed-belt-starves",
+   "severity": "major",
+   "category": "balance",
+   "text": "If arrows and repair kits share a belt, the splitter can give one pass nearly all the kits and another none. Nothing tells you why."
+  },
+  {
+   "id": "continuous-steel-slow-front",
+   "severity": "minor",
+   "category": "balance",
+   "text": "The front hardly moves in the first half hour, so good or bad supplies feel almost the same."
+  },
+  {
+   "id": "continuous-steel-green-but-useless",
+   "severity": "minor",
+   "category": "controls",
+   "text": "An arm that cannot work is still shown in green, for example in front of a tunnel or turned the wrong way."
+  },
+  {
+   "id": "continuous-steel-text-size-cuts-bar",
+   "severity": "minor",
+   "category": "accessibility",
+   "text": "Larger text pushes the first and last buttons of the bar off the screen."
+  },
+  {
+   "id": "continuous-steel-study-stands-still",
+   "severity": "minor",
+   "category": "controls",
+   "text": "You can start a study with no scrolls and no academy. It stays at zero, and no warning says so."
+  },
+  {
+   "id": "continuous-steel-same-valley",
+   "severity": "minor",
+   "category": "replay",
+   "text": "A new valley is always the same valley, with every ore field in the same place."
+  },
+  {
+   "id": "continuous-steel-jumping-panel",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The box above the building bar covers the ground and changes its width, so its recipe buttons move away under the pointer."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "The time goal of 45 minutes",
+   "why": "I played for 24.5 minutes, which covered about 60 game minutes. The last nine minutes were mostly watching at four times the speed."
+  },
+  {
+   "what": "Winning, and the goods of the late game",
+   "why": "No pass was won. Lanterns, the reactor and swift belts were never built."
+  },
+  {
+   "what": "The strengths Calm and Hard",
+   "why": "I played on Normal. Fierce ran without a single building, only to see how a war is lost."
+  },
+  {
+   "what": "Sound",
+   "why": "The game has a volume setting, but I could not hear it."
+  },
+  {
+   "what": "A real iPhone or touch",
+   "why": "The game is made for mouse and keyboard. A phone gets a clear note that says so, and I only looked at that."
+  },
+  {
+   "what": "How the building feels in a human hand",
+   "why": "The game stood still while I thought about my next step, so I never felt time pressure."
+  },
+  {
+   "what": "Full screen, replay codes and copying areas",
+   "why": "There was no time for them."
+  }
+ ]
+}
