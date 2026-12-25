@@ -77,8 +77,8 @@
   // `works: true` = a finished page with Play button, score and visuals, but on the shelf "In the works"
   const ready = GAMES.filter(g => !g.soon), shelved = ready.filter(g => !g.works), soon = GAMES.filter(g => g.soon || g.works);
   const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
-    el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, g.test ? 'Test version' : 'In the works') : last(g) ? score(last(g).overall) : null,
-    el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline)))));
+    ...[el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, g.test ? 'Test version' : 'In the works') : null, last(g) ? score(last(g).overall) : null,
+    el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline))].filter(Boolean))));
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
       covers(shelved),
