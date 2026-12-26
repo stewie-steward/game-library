@@ -103,8 +103,7 @@ const GAMES = [
     facts: { Players: 'One, against the computer', Pace: 'Real time, about a quarter of an hour', Controls: 'Keyboard and mouse, no touch yet' },
     screens: [['play-medieval', 'A fight in the medieval theme'], ['play-future', 'The same fight in the future theme'], ['play-village', 'Taking a village']],
     shots: [['art-future', 'Battle for the village (concept picture)'], ['art-samurai', 'The same battle, Samurai (concept picture)']],
-    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']],
-    themeAt: 'the theme is chosen on the Play page'
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
   },
   {
     id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',

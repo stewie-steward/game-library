@@ -109,7 +109,7 @@
     }
     update();
     const side = el('div', null, ...rows, el('p', { class: 'note' }, 'Both pictures show the same moment. Drag the divider. ' +
-      (g.themeAt ? 'In the game, ' + g.themeAt + '.' : 'In the game, switch under Settings → Video' + (g.id === 'castle-storm' ? '; medieval or samurai scenery is on the Game tab.' : '.'))));
+      'In the game, switch under Settings → Video' + (g.id === 'castle-storm' ? '; medieval or samurai scenery is on the Game tab.' : '.')));
     return el('div', null, el('div', { class: g.wide ? 'cmp wide' : 'cmp' }, wipe, side),
       el('div', { class: g.wide ? 'strip all wide' : 'strip all' }, ...styles.map(([id, name]) => el('figure', null, zoom(shot(g, id), g.name + ', ' + name), el('figcaption', null, name)))));
   }
