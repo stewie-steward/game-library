@@ -73,7 +73,7 @@
       ...(rows.length > 1 ? [el('h3', null, 'Older reviews'), ...rows.slice(1).map(r => reviewBlock(g, r, false))] : []));
   }
 
-  // `soon: true` in games.js = in the works: own shelf, no Play button, artwork instead of screenshots, not on the Visuals page
+  // `soon: true` in games.js = in the works: own shelf, no Play button, artwork instead of screenshots; on the Visuals page only with `test: true`
   // `works: true` = a finished page with Play button, score and visuals, but on the shelf "In the works"
   const ready = GAMES.filter(g => !g.soon), shelved = ready.filter(g => !g.works), soon = GAMES.filter(g => g.soon || g.works);
   const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
@@ -89,7 +89,7 @@
   function compare(g) {
     const styles = g.styles;
     if (styles.length < 2) return el('div', null, el('p', { class: 'note' }, 'This game has one theme, ' + styles[0][1] + '.'),
-      el('div', { class: 'strip' }, el('figure', null, zoom(shot(g, styles[0][0]), g.name + ', ' + styles[0][1]), el('figcaption', null, styles[0][1]))));
+      el('div', { class: g.wide ? 'strip wide' : 'strip' }, el('figure', null, zoom(shot(g, styles[0][0]), g.name + ', ' + styles[0][1]), el('figcaption', null, styles[0][1]))));
     let left = styles[styles.length - 1][0], right = styles[0][0];
     const label = id => styles.find(s => s[0] === id)[1];
     const a = el('img', { alt: '' }), b = el('img', { alt: '', class: 'right' }), la = el('span', { class: 'lab l' }), lb = el('span', { class: 'lab r' });
@@ -108,10 +108,10 @@
       for (const row of rows) for (const btn of row.querySelectorAll('button')) btn.setAttribute('aria-pressed', String(btn.dataset.s === row.get()));
     }
     update();
-    const side = el('div', null, ...rows, el('p', { class: 'note' }, 'Both pictures show the same moment. Drag the divider. In the game, switch under Settings → Video' +
-      (g.id === 'castle-storm' ? '; medieval or samurai scenery is on the Game tab.' : '.')));
-    return el('div', null, el('div', { class: 'cmp' }, wipe, side),
-      el('div', { class: 'strip all' }, ...styles.map(([id, name]) => el('figure', null, zoom(shot(g, id), g.name + ', ' + name), el('figcaption', null, name)))));
+    const side = el('div', null, ...rows, el('p', { class: 'note' }, 'Both pictures show the same moment. Drag the divider. ' +
+      (g.themeAt ? 'In the game, ' + g.themeAt + '.' : 'In the game, switch under Settings → Video' + (g.id === 'castle-storm' ? '; medieval or samurai scenery is on the Game tab.' : '.'))));
+    return el('div', null, el('div', { class: g.wide ? 'cmp wide' : 'cmp' }, wipe, side),
+      el('div', { class: g.wide ? 'strip all wide' : 'strip all' }, ...styles.map(([id, name]) => el('figure', null, zoom(shot(g, id), g.name + ', ' + name), el('figcaption', null, name)))));
   }
 
   function game(g) {
@@ -132,12 +132,12 @@
       el('section', null, el('h2', null, g.soon ? 'Artwork' : 'Screenshots'), el('p', { class: 'lead' }, g.soon ? 'How it is meant to look one day, not pictures from the game. Tap one to enlarge it.' : 'Tap a picture to enlarge it.'),
         el('div', { class: g.soon ? 'strip wide' : 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
       reviews(g),
-      g.soon ? null : el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
+      g.soon && !g.test ? null : el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
   }
 
   function visuals() {
     return [el('p', { class: 'lead' }, 'Compare the themes of every game, each on the same demo scene.'),
-      ...ready.map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
+      ...GAMES.filter(g => !g.soon || g.test).map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
   }
 
   function route(keep) {

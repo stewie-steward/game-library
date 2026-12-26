@@ -68,7 +68,7 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
   },
   {
-    id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
+    id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, wide: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
     genre: 'Samurai volley', tagline: 'One net, one ball, three arts of war.',
     about: ['Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
       'Three arts, one duel. In Classic only your body plays the ball. In Katana one well-timed cut turns a save into a strike. In Archer nobody touches the ball: three arrows must carry it back over the net, and every arrow that sticks makes it heavier.',
@@ -77,11 +77,11 @@ const GAMES = [
     how: ['Run, jump and one action button: that is all.', 'Stand under the ball to send it up, behind it to send it across. Three touches, then it has to be over.', 'Katana: hold towards the net for a drive, hold down in the air for the finishing cut. The sweet spot lies a hand\'s width behind the tip. And do not miss.', 'Archer: hold to draw, let go to shoot. Your place decides where the ball goes. Save the third arrow.', 'Play a friend at the same screen, with gamepads or on one keyboard, or the computer in three strengths.'],
     facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Controls: 'Keyboard, gamepad or touch (turn the phone sideways)' },
     screens: [['play-katana', 'Katana against the computer'], ['play-archer', 'Archer'], ['play-classic', 'Classic']],
-    shots: [['future', 'Artwork: a falling cut above the citadel'], ['samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
-    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
+    shots: [['art-future', 'Artwork: a falling cut above the citadel'], ['art-samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
+    styles: [['future', 'Future samurai']]
   },
   {
-    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
+    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, wide: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
     genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
     about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
       'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
@@ -93,7 +93,7 @@ const GAMES = [
     styles: [['future', 'Future samurai']]
   },
   {
-    id: 'clashing-shadows', name: 'Clashing Shadows', soon: true, test: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
+    id: 'clashing-shadows', name: 'Clashing Shadows', soon: true, test: true, wide: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
     genre: 'Real-time strategy', tagline: 'One valley. Two armies. Five villages between them.',
     about: ['A big real-time strategy game for the desktop: raise a castle town, feed it with rice and lead your squads across a wide valley against a rival commander. Lead the Samurai or the Celestial Dragon Dynasty; the ninjas of the Shadow Shogunate come later.',
       'Your storehouses run dry, so sooner or later you must leave your walls. Five villages lie between the two castles. Whoever holds them has the income, and whoever holds most of them long enough wins without storming the keep.',
@@ -102,18 +102,19 @@ const GAMES = [
     how: ['Send builders to raise granaries, dojos and war yards wherever you dare.', 'Train squads that answer what your scouts have seen.', 'Take villages early and guard the way your porters walk.', 'Win by bringing down the enemy\'s keep, by holding most of the villages, or by making the rival general give up.'],
     facts: { Players: 'One, against the computer', Pace: 'Real time, about a quarter of an hour', Controls: 'Keyboard and mouse, no touch yet' },
     screens: [['play-medieval', 'A fight in the medieval theme'], ['play-future', 'The same fight in the future theme'], ['play-village', 'Taking a village']],
-    shots: [['future', 'Battle for the village (concept picture)'], ['samurai', 'The same battle, Samurai (concept picture)']],
-    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']]
+    shots: [['art-future', 'Battle for the village (concept picture)'], ['art-samurai', 'The same battle, Samurai (concept picture)']],
+    styles: [['future', 'Future samurai'], ['samurai', 'Samurai']],
+    themeAt: 'the theme is chosen on the Play page'
   },
   {
-    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
+    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
     genre: 'Hack and slay', tagline: 'They take the colour. Cut it back.',
     about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
     how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
     facts: { Players: 'One', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)', Status: 'Early test version' },
     screens: [['play-samurai', 'In the game: the samurai'], ['play-archer', 'In the game: the archer'], ['play-void', 'A Void province and its lord'], ['play-snow', 'The snow pass']],
     shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
-    styles: [['samurai', 'Samurai']]
+    styles: [['future', 'Future samurai'], ['retro', 'Retro']]
   }
 ];
 for (const g of GAMES) if (!g.soon || g.test) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
