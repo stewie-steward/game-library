@@ -88,10 +88,12 @@
   // the game's own asset sheet (?demo): every picture it loads, live, so it is never out of date
   const sheet = g => el('p', { class: 'assets' }, el('a', { href: g.url + '?demo' }, 'Asset sheet: every picture of ' + g.name), el('span', null, 'Opens in the game. Your browser’s back button brings you here again.'));
 
+  const sub = t => el('h3', { class: 'sub' }, t);
+
   // the same scene in every theme: all of them in a row, then a wipe between two of them
   function compare(g) {
     const styles = g.styles;
-    if (styles.length < 2) return el('div', null, el('p', { class: 'note' }, 'This game has one theme, ' + styles[0][1] + '.'),
+    if (styles.length < 2) return el('div', null, sub('Themes'), el('p', { class: 'note' }, 'This game has one theme, ' + styles[0][1] + '.'),
       el('div', { class: g.wide ? 'strip wide' : 'strip' }, el('figure', null, zoom(shot(g, styles[0][0]), g.name + ', ' + styles[0][1]), el('figcaption', null, styles[0][1]))), sheet(g));
     let left = styles[styles.length - 1][0], right = styles[0][0];
     const label = id => styles.find(s => s[0] === id)[1];
@@ -113,9 +115,9 @@
     update();
     const side = el('div', null, ...rows, el('p', { class: 'note' }, 'Both pictures show the same moment. Drag the divider. ' +
       'In the game, switch under Settings → Video' + (g.id === 'castle-storm' ? '; medieval or samurai scenery is on the Game tab.' : '.')));
-    return el('div', null,
+    return el('div', null, sub('Themes'),
       el('div', { class: g.wide ? 'strip all wide' : 'strip all' }, ...styles.map(([id, name]) => el('figure', null, zoom(shot(g, id), g.name + ', ' + name), el('figcaption', null, name)))),
-      el('div', { class: g.wide ? 'cmp wide' : 'cmp' }, wipe, side), sheet(g));
+      sub('Comparison'), el('div', { class: g.wide ? 'cmp wide' : 'cmp' }, wipe, side), sheet(g));
   }
 
   function game(g) {
@@ -133,10 +135,10 @@
             el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, g.soon && !g.test ? 'How it will play' : 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
       g.screens ? el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'From the test version. Tap a picture to enlarge it.'),
         el('div', { class: 'strip wide' }, ...g.screens.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))) : null,
-      el('section', null, el('h2', null, g.soon ? 'Artwork' : 'Themes'), el('p', { class: 'lead' }, g.soon ? 'How it is meant to look one day, not pictures from the game. Tap one to enlarge it.' : 'Tap a picture to enlarge it.'),
+      el('section', null, el('h2', null, g.soon ? 'Artwork' : 'Screenshots'), el('p', { class: 'lead' }, g.soon ? 'How it is meant to look one day, not pictures from the game. Tap one to enlarge it.' : 'Tap a picture to enlarge it.'),
         el('div', { class: g.soon ? 'strip wide' : 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),
-      reviews(g),
-      g.soon && !g.test ? null : el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g))].filter(Boolean);
+      g.soon && !g.test ? null : el('section', null, el('h2', null, 'Visuals'), el('p', { class: 'lead' }, 'The same demo scene in each theme.'), compare(g)),
+      reviews(g)].filter(Boolean);
   }
 
   function visuals() {
