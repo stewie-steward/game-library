@@ -1,0 +1,185 @@
+{
+ "schema": "game-review-1",
+ "game": "castle-storm",
+ "date": "2026-12-26",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. An AI played it in a test browser (smaller models played, a larger model judged), not a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 7",
+  "commit": "af92cf0"
+ },
+ "time_played": {
+  "played_min": 93.0,
+  "stepped_min": 0,
+  "runs": 7
+ },
+ "overall": 7,
+ "headline": "A gripping siege that still leans on one repair button",
+ "verdict": "Worth your ten minutes: you build within seconds and the castle at night is a beauty. The biggest weakness is still there: tapping the repair button often keeps you alive much longer.",
+ "summary": "Enemies come without a break, gold is short at the start and your king stands in the middle of a splendid castle. The rules are unchanged since the last review, and so are the scores. In a computer test, quick repair tapping still made runs far longer.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Where to build, what to upgrade and which reward to take are good questions. Quick repair tapping still counts for more than it should."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "Weak castles fall in two or three minutes, built-up ones last much longer, and hard is harder. The late game was not reached by hand this time, so the score stays."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Places are large and panels tell price and effect. A repair button stands at a weak gate. Whether a boss reward can still hide behind an open panel was not tried."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The night castle is lovely and every look stayed readable in a busy moment. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap to the castle, one line of help, and scouts who name the danger. Nothing says in words what happens when the King bar is empty."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Flank, raids and rewards make runs differ, and ranks and scores pull you back. The castle stays the same."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "A run is still there after a reload, and it plays upright, sideways and on a big screen. I saw no error on screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Three levels, a pause in the menu, a switch for fewer effects and clear words on the buttons. Keeping up late asks for quick fingers."
+  }
+ ],
+ "body": [
+  "Your king stands in the middle of a castle and enemies come without a break. You put turrets on the walls, big guns in the corners and houses in the yard. You cannot win, only last.",
+  "It starts fast. One tap leads to the castle, and the first turret stands a few seconds later. By half a minute the enemy is at the gate. When the gate gets weak, a button with the price appears right there.",
+  "The first boss is the high point of a short run. A siege tower or a ram arrives in rain and lightning, and if you beat it you pick one of three rewards. Where your big guns stand matters: in one of our runs the tower sat for two minutes and took no damage.",
+  "The weak spot is the repair. It costs 40 gold for 300 health. I checked it with a computer test over ten runs. Repairing every 1.5 seconds instead of every 10 seconds made a run about 38 percent longer on normal. On hard it was about 40 percent. More healing huts did not change that: with them, quick tapping helped even more.",
+  "All seven looks stayed readable, the game fits a phone held sideways, and after a reload your run is still there. Play it if you like a siege you can finish in a break."
+ ],
+ "good": [
+  {
+   "text": "You go from the menu to your first turret in a few seconds.",
+   "category": "first_session"
+  },
+  {
+   "text": "A weak gate shows a repair button with its price, and the tap answers at once.",
+   "category": "controls"
+  },
+  {
+   "text": "A beaten boss gives you a choice of three rewards.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The castle at night is a beauty, and you can switch between seven looks in the middle of a run.",
+   "category": "presentation"
+  },
+  {
+   "text": "After a reload your run is still there.",
+   "category": "technical"
+  }
+ ],
+ "bad": [
+  {
+   "id": "castle-storm-repair-tapping",
+   "severity": "major",
+   "category": "gameplay",
+   "text": "Tapping the repair button every second or two keeps you alive far longer than repairing now and then. It turns the fight into work for one finger."
+  },
+  {
+   "id": "castle-storm-quiet-middle",
+   "severity": "minor",
+   "category": "balance",
+   "text": "With three Barracks and a Dojo you are in no danger until about minute nine, while other castles fight for their life."
+  },
+  {
+   "id": "castle-storm-reward-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The choice of a reward does not show while a building panel is open, so you can miss it for a long time."
+  },
+  {
+   "id": "castle-storm-no-reward-unexplained",
+   "severity": "polish",
+   "category": "controls",
+   "text": "If the ram breaks your gate, it falls apart and you get no reward, but nobody tells you why."
+  },
+  {
+   "id": "castle-storm-late-crowd-blur",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "Late in a run, the enemies become one red mass, and you cannot see who is dangerous."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "The late game by hand",
+   "why": "No run went past 8:22. Late points rest on the last review and on computer tests."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-24-2",
+  "changes": [
+   "Places on the map are at least 44 pixels to tap.",
+   "The main menu fits a phone held sideways.",
+   "Your chosen look is kept.",
+   "The replay label no longer covers the boss line.",
+   "Settings have a new page that shows the game pictures.",
+   "The rules are the same."
+  ],
+  "points": [
+   {
+    "id": "castle-storm-repair-tapping",
+    "status": "open",
+    "text": "The computer test still shows that quick tapping makes a run much longer. More healing huts do not change that."
+   },
+   {
+    "id": "castle-storm-quiet-middle",
+    "status": "not_checked",
+    "text": "The test for the soldier castle was not repeated."
+   },
+   {
+    "id": "castle-storm-reward-hidden",
+    "status": "not_checked",
+    "text": "Nobody beat a boss with a building panel open this time."
+   },
+   {
+    "id": "castle-storm-no-reward-unexplained",
+    "status": "not_checked",
+    "text": "No ram broke a gate on hard in these runs."
+   },
+   {
+    "id": "castle-storm-late-crowd-blur",
+    "status": "not_checked",
+    "text": "No run by hand reached minute twelve."
+   }
+  ],
+  "score_changes": []
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "schema": "game-review-1",
+ "game": "clashing-shadows",
+ "date": "2026-12-26",
+ "version": {
+  "rules": null,
+  "commit": "e10cc31"
+ },
+ "reviewer": "stewie",
+ "disclosure": "In-house review, an AI played it in a test browser (smaller models played, a larger model judged).",
+ "platforms": [
+  "Chromium, desktop size 1600x900, mouse and keyboard",
+  "Chromium, 1280x800, 1280x720 and 750x390, looked at only"
+ ],
+ "time_played": {
+  "played_min": 20.0,
+  "stepped_min": 0,
+  "runs": 4
+ },
+ "overall": 6,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Money, buildings, squads and five villages give you real things to weigh, and holding villages is a second way to win. Only one match was played to the end and no fight was watched closely, so it gets no more."
+  },
+  {
+   "id": "balance",
+   "score": null,
+   "text": "Not scored. Only one match on the easiest strength was finished, so the strengths could not be compared fairly."
+  },
+  {
+   "id": "first_session",
+   "score": 6,
+   "text": "A short list of first steps tells you what to do. Next to it stands a dense block of mouse and key commands, and the win rule is only half told."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Selecting, building and sending squads works and the top bar is clear. Build buttons show no names, the lower panel covers part of your base, and the win progress has no label."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "A clean, consistent look with two dress styles, and squads stand out against the calm ground. The future style is dim, and motion in battle and sound were not judged."
+  },
+  {
+   "id": "replay",
+   "score": null,
+   "text": "Not scored. One finished match says too little, and the replay codes and the leaderboard entry were not tried."
+  },
+  {
+   "id": "technical",
+   "score": 5,
+   "text": "It opened fast and no error showed up. But reloading the page in a running match lost that match."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "There are settings for text size and a calm mode, and three strengths. Text gets very small on a small wide screen, and village owners are shown by coloured dots."
+  }
+ ],
+ "headline": "A tidy little war game that still needs to show you more",
+ "verdict": "Worth a try if you like building a base and sending squads. Do not reload the page in a match, because the match is gone.",
+ "summary": "You build a base, train squads and fight over five villages against a computer army. The screen is clean and the first steps are listed for you. Unnamed buttons, an unlabelled win bar and a match lost on reload hold it back.",
+ "body": [
+  "You start with a keep, two builders and a yellow storehouse. A supply hall brings money, a dojo trains squads, and you send those squads out to take villages. You can also win by breaking the enemy keep. A short list at the top left walks you through the first steps.",
+  "The best part of my longest match was growing from nothing to three held villages. New things kept arriving: a war council, a railgun unit and a rain of plasma that squads can call. I did not use the plasma rain, so I cannot say how good it is.",
+  "Then I lost. I was holding three villages on the easiest strength and the win bar was about a third full. I looked away from my base for a while, and at 10:26 my keep fell. The end screen helps: two graphs show that the enemy army had grown bigger than mine.",
+  "What holds it back is what the screen does not say. Build buttons show a key, a price and a tiny picture, but no name until you choose one. The bar that counts towards a village win has no words and no time on it.",
+  "There are two dress styles, samurai of the future or of the middle ages, and they change the look and the names, not the rules. I played mostly with mouse and keyboard on a large screen. Touch play was not tried."
+ ],
+ "good": [
+  {
+   "text": "A short list of first steps tells you what to build and where to go.",
+   "category": "first_session"
+  },
+  {
+   "text": "You can win by breaking the keep or by holding villages, so you have two plans to weigh.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The end screen shows graphs of both armies and both incomes, so you can see where it went wrong.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The screen is calm and clean: your squads and your money are easy to find.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "clashing-shadows-reload-loses-match",
+   "severity": "major",
+   "category": "technical",
+   "text": "Reload the page in a running match and the match is lost: Continue stays greyed out."
+  },
+  {
+   "id": "clashing-shadows-build-buttons-unnamed",
+   "severity": "minor",
+   "category": "controls",
+   "text": "Build buttons show only a key, a price and a tiny picture; names appear only once you hover or choose one."
+  },
+  {
+   "id": "clashing-shadows-village-win-progress",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The bar that counts towards winning by villages has no label or time, and the village dots are not explained."
+  },
+  {
+   "id": "clashing-shadows-panel-covers-base",
+   "severity": "minor",
+   "category": "controls",
+   "text": "With squads selected, the panel at the bottom hides part of your own base."
+  },
+  {
+   "id": "clashing-shadows-placing-mode-stays",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The building you are placing stays on the pointer after you switch to your squads with a number key."
+  },
+  {
+   "id": "clashing-shadows-small-screen-text",
+   "severity": "minor",
+   "category": "accessibility",
+   "text": "On a small wide screen the top bar and the first steps become very small to read."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone and touch play",
+   "why": "Played with mouse and keyboard in a desktop browser."
+  },
+  {
+   "what": "Sound",
+   "why": "It could not be heard in the test browser."
+  },
+  {
+   "what": "Normal and Hard matches to the end, the Dragon army, a won match",
+   "why": "One match was played to the end, on Easy with the samurai."
+  },
+  {
+   "what": "Replay codes and a leaderboard entry",
+   "why": "No code was at hand and the leaderboard was not opened after the match."
+  },
+  {
+   "what": "Fights seen up close and whether there is a warning when the base is attacked",
+   "why": "No picture was taken while the keep was under attack."
+  }
+ ]
+}

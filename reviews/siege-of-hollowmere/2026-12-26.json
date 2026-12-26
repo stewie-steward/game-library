@@ -1,0 +1,205 @@
+{
+ "schema": "game-review-1",
+ "game": "siege-of-hollowmere",
+ "date": "2026-12-26",
+ "reviewer": "stewie",
+ "disclosure": "In-house review, an AI played it in a test browser (smaller models played, a larger model judged).",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 2",
+  "commit": "c8b333b"
+ },
+ "time_played": {
+  "played_min": 14.6,
+  "stepped_min": 0,
+  "runs": 7
+ },
+ "overall": 7,
+ "headline": "A good card siege with a new menu and replays, and the same soft spots",
+ "verdict": "Worth your break if you like small card battles. A siege is quick, looks splendid and asks real questions, but one strong tank blow can still end it all at once.",
+ "summary": "You defend a citadel with a hand of cards and shut down the enemy base across the river. The update adds a main menu, a score list and replays you can watch. The siege itself plays as before: rich, quick and sometimes over in one blow.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "You weigh soldiers, buildings, spells and a bought card against each other, and shields decide whom you may hit. The enemy's small buildings still give you no clear reason to touch them."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "The three levels differ and several plans work. A Drill Tank with two spells can still take the whole enemy base in one blow, and a lost board on hard is hard to win back."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Places and targets glow and a card that is too dear is greyed out. The help line in the middle has no background, so numbers and figures can run over it."
+  },
+  {
+   "id": "presentation",
+   "score": 8,
+   "text": "Complete looks with their own boards, cards and names, all sharp and readable. There is sound, which I could not hear, so this is for the picture alone."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap leads from the menu to the first card, and a short line says what to do. Nobody says what the two numbers under a soldier mean."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Levels, a score list and replays give a reason for another siege. The deck and the enemy stay the same from one siege to the next."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It starts quickly, keeps your siege for later and works when the phone is held sideways. No fault showed on screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "No time pressure, shields have their own mark and shaking follows the device setting. The rules on the cards are small when you hold five."
+  }
+ ],
+ "body": [
+  "The war machines of a dead city stand on the other side of a river. You have a citadel, some gold and a few cards. Soldiers go on the rings in front, buildings beside your walls, and spells hit at once. Shut down the enemy base before your own falls.",
+  "The best thing is still the small sum every turn brings. In the middle of a hard siege three or four strong enemies stood in front of me, some of them shielded. My shields took the blows, my archers struck without being struck back, and one guard held on with a single point of life. I won on turn 11 with 25 of 28 life.",
+  "The weak spot is the Drill Tank. On normal I put two Overcharge spells on it and struck the enemy base once. It went from 16 to nothing on turn six, without one hit before that. It is fun to see, but the siege is over before it has grown.",
+  "Losing still says little about what to do next. The defeat screen shows how much damage you did to the enemy base, and your score, but gives no tip.",
+  "New are a proper main menu, a list of your best sieges and replays with pause and fast forward. You now pick the level under Settings. Two large buttons for playing with others sit on the menu and do nothing yet.",
+  "Play it if you like small card games with quick results. All three levels and all looks are there, but the deck and the enemy do not change."
+ ],
+ "good": [
+  {
+   "text": "Each turn you choose between soldiers, buildings, spells and buying another card.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Shields and archers work together, so the order of your attacks matters.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Several looks with their own boards, cards and names, all beautiful.",
+   "category": "presentation"
+  },
+  {
+   "text": "You can play within seconds, and tapping a card tells you what it does.",
+   "category": "first_session"
+  },
+  {
+   "text": "Every siege can be watched again as a replay, with pause and faster speeds.",
+   "category": "replay"
+  }
+ ],
+ "bad": [
+  {
+   "id": "siege-of-hollowmere-early-burst",
+   "severity": "minor",
+   "category": "balance",
+   "text": "A Drill Tank with two Overcharges can take the whole enemy base in one blow and end a siege early."
+  },
+  {
+   "id": "siege-of-hollowmere-no-comeback",
+   "severity": "minor",
+   "category": "balance",
+   "text": "On hard, once the enemy has five soldiers and you have none, the siege is lost, but it goes on for several turns."
+  },
+  {
+   "id": "siege-of-hollowmere-enemy-buildings-pointless",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "The small enemy buildings are targets in name only: striking them never paid, so one of the choices on the board is empty."
+  },
+  {
+   "id": "siege-of-hollowmere-same-foe-same-deck",
+   "severity": "minor",
+   "category": "replay",
+   "text": "You always play the same 21 cards against the same five enemy soldiers, so after about ten sieges nothing new turns up."
+  },
+  {
+   "id": "siege-of-hollowmere-help-line-covered",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The help line lies on the board without a background, and soldiers, numbers and spells often cover it."
+  },
+  {
+   "id": "siege-of-hollowmere-defeat-says-little",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "The defeat screen shows the damage you did, but nothing about what to try next."
+  },
+  {
+   "id": "siege-of-hollowmere-menu-dead-buttons",
+   "severity": "polish",
+   "category": "controls",
+   "text": "Two large buttons on the main menu, for playing with others, are only marked \"soon\" and do nothing."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "I could not hear it. It did not count for the score."
+  },
+  {
+   "what": "A long session",
+   "why": "About a quarter of an hour of play, so most scores are carried over where nothing new was seen."
+  },
+  {
+   "what": "A turn-four win, attacks on the small enemy buildings and a full row of five soldiers",
+   "why": "These situations did not come up."
+  },
+  {
+   "what": "Pasting a replay code, continuing after a reload, deleting saved data and quitting",
+   "why": "Not tried."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "A new main menu with Continue, a score list and settings.",
+   "Every siege gets a score and a replay you can watch or share.",
+   "The level is now chosen under Settings.",
+   "The rules of the siege are the same."
+  ],
+  "points": [
+   {
+    "id": "siege-of-hollowmere-early-burst",
+    "status": "open",
+    "text": "The one-blow win still happens; I saw it on turn six, not on turn four."
+   },
+   {
+    "id": "siege-of-hollowmere-no-comeback",
+    "status": "open",
+    "text": "A lost hard board still ran on for turns, and there is no give-up button."
+   },
+   {
+    "id": "siege-of-hollowmere-enemy-buildings-pointless",
+    "status": "not_checked",
+    "text": "Striking them was not tried this time."
+   },
+   {
+    "id": "siege-of-hollowmere-same-foe-same-deck",
+    "status": "open",
+    "text": "Opening hands differ, as before, but the deck and the enemy are the same."
+   },
+   {
+    "id": "siege-of-hollowmere-help-line-covered",
+    "status": "open",
+    "text": "A spell number still ran over the line."
+   },
+   {
+    "id": "siege-of-hollowmere-defeat-says-little",
+    "status": "better",
+    "text": "You now see the damage done to the enemy base, but still no tip."
+   }
+  ],
+  "score_changes": []
+ }
+}

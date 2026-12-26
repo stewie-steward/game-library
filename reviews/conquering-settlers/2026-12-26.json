@@ -1,0 +1,247 @@
+{
+ "schema": "game-review-1",
+ "game": "conquering-settlers",
+ "date": "2026-12-26",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. An AI played it in a test browser, not a person on a phone: smaller models played and a larger model judged.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch, only the opening"
+ ],
+ "version": {
+  "rules": "rules 10",
+  "commit": "8dda6d5"
+ },
+ "time_played": {
+  "played_min": 31.7,
+  "stepped_min": 0,
+  "runs": 4
+ },
+ "overall": 7,
+ "headline": "Still a tense little war that keeps too much to itself",
+ "verdict": "Recommended if you like to build and have a quarter of an hour. The biggest weakness is still open as far as we know: camps and mines run empty without saying so, and we did not reach that point cleanly this time.",
+ "summary": "You build a village in the woods, keep carriers busy and train squads against a village that plays by the same rules. The clock warns you how big the next wave is. Some things stay hidden: empty camps, why a building cannot go here, and on a phone even half of the build row.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Timber for a tower or for archers, march now or wait for the next wave: such choices came again and again. Battles are still only \"go there\", and you send your army without knowing what waits."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Waves grow steadily and the loss at the end could be explained: too few soldiers and no timber left. Timber can run out completely late in a match."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Buttons are large and the clock warns you early. But empty camps and mines look like working ones, a refused place often gives no reason, and part of the build row is off the edge on a phone."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The village at dusk is alive, and enemies glow in bright red against it. In the Samurai look, armies vanish between the trees. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "One tap to the map, one line that names the first three buildings, and each building explains itself. That you lose with the town center is only said when you tap it."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Every map is new, with three sizes and three levels, and after a loss you get a tip to try. The buildings and the enemy plan stay the same."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "No fault in half an hour, and a running match goes on after a reload where it stopped. Held sideways, the map shrinks to a strip."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Buttons are large, texts have been made bigger, and you can pause, choose a level, change the speed and reduce effects. Goods in the top bar are told apart by pictures only, so it is not more."
+  }
+ ],
+ "body": [
+  "You start with one town center in a wild, wooded land. Woodcutters, hunters and miners fill small stocks, and carriers bring everything home. With that you train squads of five. An enemy village on the other side does the same and sends waves at you. You win when their town center falls.",
+  "The first steps are easy. One tap on Play puts you on the map, and one line says what to build first. Each building explains itself when you pick it. The best thing is still the warning: the clock shows how many soldiers the next wave brings, so you can answer in time.",
+  "This round's full match ran fourteen minutes and ended in defeat. The waves grew from about five soldiers to about thirty. One big wave took my army from thirty three soldiers to ten, with the barracks, a camp and a tower. Then the next one was announced, and there was no timber left to rebuild. The end screen gave a plain tip: keep about as many soldiers at home.",
+  "What holds the game back is what it does not say. Camps and mines can run empty and look like working ones. That was the main finding last time; this round did not test it far enough to say it changed. A refused building place often gives no reason. On a phone the barracks and other buildings sit off the edge of the build row, with nothing that shows you can swipe.",
+  "The default look, a neon castle at dusk, is handsome. The autumn Samurai look and the Medieval look are warm and clear around the village. Retro is flat and plain. There is now a setting for fewer effects.",
+  "Play it if you like to see a village grow and do not mind losing it. If you want something for three minutes at the bus stop, take another game."
+ ],
+ "good": [
+  {
+   "text": "The clock tells you how big the next wave is, early enough to answer.",
+   "category": "balance"
+  },
+  {
+   "text": "An arrow leads you to every building under attack, with one tap.",
+   "category": "controls"
+  },
+  {
+   "text": "Trading closes a gap at a price that hurts, so it stays a choice.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A few towers and a handful of soldiers can turn a lost match.",
+   "category": "gameplay"
+  },
+  {
+   "text": "A match goes on after a reload where you left it.",
+   "category": "technical"
+  },
+  {
+   "text": "After a loss, the end screen says what to do better.",
+   "category": "first_session"
+  }
+ ],
+ "bad": [
+  {
+   "id": "conquering-settlers-empty-producers-silent",
+   "severity": "major",
+   "category": "controls",
+   "text": "Camps and mines run out of trees and ore from about minute nine, but they look as if they still worked, and nothing tells you."
+  },
+  {
+   "id": "conquering-settlers-goods-pile-up",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Timber is missing in nearly every match while food piles up; trading helps, but it is slow when you need a lot."
+  },
+  {
+   "id": "conquering-settlers-attack-is-a-guess",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Before an attack you cannot tell how strong the enemy is at home, so a whole army can be gone in twenty seconds."
+  },
+  {
+   "id": "conquering-settlers-squads-leave-towers",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Squads that stand guard run to help any building nearby, also when they leave the cover of your towers and die there."
+  },
+  {
+   "id": "conquering-settlers-hidden-in-trees",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "In the Samurai look, soldiers of both sides disappear between the trees, so you cannot follow a battle in a wood."
+  },
+  {
+   "id": "conquering-settlers-auto-takes-savings",
+   "severity": "minor",
+   "category": "controls",
+   "text": "Automatic recruiting spends the timber you are saving, so the building you have already placed stays out of reach."
+  },
+  {
+   "id": "conquering-settlers-refusal-without-reason",
+   "severity": "polish",
+   "category": "controls",
+   "text": "\"Cannot build here\" does not say what is in the way, so finding a free spot is trial and error."
+  },
+  {
+   "id": "conquering-settlers-sideways-tiny",
+   "severity": "polish",
+   "category": "controls",
+   "text": "With the phone held sideways, the map is only a thin strip, with the small map and three buttons on top of it."
+  },
+  {
+   "id": "conquering-settlers-clock-mixes-numbers",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The clock counts squads while an attack runs but soldiers for the next wave, and it can say \"Wave due\" for a minute or more without a reason."
+  },
+  {
+   "id": "conquering-settlers-build-row-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "On a phone the build row shows four buildings, and nothing shows that the barracks and the others are off to the side."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, smoothness, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but we could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say soon."
+  },
+  {
+   "what": "A won match, and attacking the enemy village",
+   "why": "The one full match was lost without an attack."
+  },
+  {
+   "what": "Empty camps, attack strength, guarding squads, automatic recruiting and battles in the woods",
+   "why": "The players did not reach these situations."
+  },
+  {
+   "what": "A full match on easy or hard, on a large map, or on a desktop screen; watching a replay",
+   "why": "Only openings or nothing."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "Small texts are bigger.",
+   "There is a setting for fewer effects.",
+   "The recruit buttons show a picture of the soldier.",
+   "The main menu fits a phone held sideways.",
+   "Settings has a new sheet that shows the game pictures."
+  ],
+  "points": [
+   {
+    "id": "conquering-settlers-empty-producers-silent",
+    "status": "not_checked",
+    "text": "This round did not reach the point where camps run empty in a way we could judge."
+   },
+   {
+    "id": "conquering-settlers-goods-pile-up",
+    "status": "not_checked",
+    "text": "Not measured again."
+   },
+   {
+    "id": "conquering-settlers-attack-is-a-guess",
+    "status": "not_checked",
+    "text": "No attack was made."
+   },
+   {
+    "id": "conquering-settlers-squads-leave-towers",
+    "status": "not_checked",
+    "text": "The situation did not come up."
+   },
+   {
+    "id": "conquering-settlers-hidden-in-trees",
+    "status": "not_checked",
+    "text": "No battle in a wood was seen."
+   },
+   {
+    "id": "conquering-settlers-auto-takes-savings",
+    "status": "not_checked",
+    "text": "Automatic recruiting was not tried."
+   },
+   {
+    "id": "conquering-settlers-refusal-without-reason",
+    "status": "open",
+    "text": "A barracks on the castle is still refused without a reason."
+   },
+   {
+    "id": "conquering-settlers-sideways-tiny",
+    "status": "open",
+    "text": "Held sideways, the map is still a thin strip."
+   },
+   {
+    "id": "conquering-settlers-clock-mixes-numbers",
+    "status": "open",
+    "text": "The clock still counts squads during an attack and soldiers before the next one."
+   }
+  ],
+  "score_changes": []
+ }
+}

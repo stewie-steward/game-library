@@ -1,117 +1,15 @@
 {
  "schema": "library-reviews-1",
  "games": {
-  "card-skirmish": [
+  "": [
    {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "rules": "rules 3",
-    "overall": 7,
-    "headline": "A tight duel where one life left is enough to win",
-    "followup": false
-   },
-   {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
+    "id": "2026-12-26",
+    "date": "2026-12-26",
     "rules": "rules 2",
-    "overall": 6,
-    "headline": "A sound duel that keeps its rules in small print",
-    "followup": true
-   }
-  ],
-  "castle-storm": [
-   {
-    "id": "2026-12-24-2",
-    "date": "2026-12-24",
-    "rules": "rules 7",
     "overall": 7,
-    "headline": "A gripping siege that ends in tapping one button",
+    "headline": "A good card siege with a new menu and replays, and the same soft spots",
     "followup": false
    },
-   {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
-    "rules": "rules 6",
-    "overall": 6.5,
-    "headline": "A fine siege with a long quiet middle",
-    "followup": true
-   }
-  ],
-  "col-strat": [
-   {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "rules": "rules 3",
-    "overall": 6.5,
-    "headline": "Two tense minutes in which every coin attacks or defends",
-    "followup": false
-   },
-   {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
-    "rules": "rules 2",
-    "overall": 5.5,
-    "headline": "A handsome lane battle with one answer too many",
-    "followup": true
-   }
-  ],
-  "conquering-settlers": [
-   {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "rules": "rules 10",
-    "overall": 7,
-    "headline": "A tense little war that hides why your village stops growing",
-    "followup": false
-   },
-   {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
-    "rules": "rules 8",
-    "overall": 6.5,
-    "headline": "A living village with a long road to victory",
-    "followup": true
-   }
-  ],
-  "continuous-steel": [
-   {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "rules": null,
-    "overall": 6.5,
-    "headline": "A clever little factory for a war it forgets to explain",
-    "followup": true
-   }
-  ],
-  "cool-smash": [
-   {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "rules": null,
-    "overall": 6.5,
-    "headline": "Volleyball with body, blade and bow, and no place to practise",
-    "followup": false
-   }
-  ],
-  "cultivation-secrets": [
-   {
-    "id": "2026-12-24-2",
-    "date": "2026-12-24",
-    "rules": "rules 2",
-    "overall": 6.5,
-    "headline": "A lovely garden puzzle that is solved a little too soon",
-    "followup": false
-   },
-   {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
-    "rules": "rules 1",
-    "overall": 6,
-    "headline": "A lovely garden that hides its fast lane",
-    "followup": false
-   }
-  ],
-  "siege-of-hollowmere": [
    {
     "id": "2026-12-25",
     "date": "2026-12-25",

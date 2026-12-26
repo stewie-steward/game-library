@@ -1,0 +1,191 @@
+{
+ "schema": "game-review-1",
+ "game": "card-skirmish",
+ "date": "2026-12-26",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. An AI played it in a test browser (smaller models played, a larger model judged), not a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, 750x390, main menu only",
+  "Chromium, desktop size 1280x800, main menu only"
+ ],
+ "version": {
+  "rules": "rules 3",
+  "commit": "b71b520"
+ },
+ "time_played": {
+  "played_min": 15.5,
+  "stepped_min": 0,
+  "runs": 8
+ },
+ "overall": 7,
+ "headline": "Still a tight card duel, still held back by two fixed decks",
+ "verdict": "Worth fifteen minutes if you like card duels with attacking and blocking. Not much has changed for players since the last review: the full hand still does not fit on a phone, and normal is still the first level.",
+ "summary": "Two armies, twenty life each, and lands that pay for your units. Short hints teach the first steps, and the three levels are far apart. Two fixed decks and a hand that is half hidden hold it back.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Who attacks cannot block, and that one rule makes nearly every turn a real question. With two fixed decks you know all tricks after a handful of matches."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Both decks are even, and easy, normal and hard are clearly three opponents. Late in a match, a run of lands can still take the decision away from you."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Dragging and tapping both work, a whole turn can be taken back, and the glowing button says when you are done. With seven cards you only see half of your hand."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The card pictures are a pleasure, units stand on a painted battlefield, and the four looks are really different. On the small phone screen the figures of tanks and guards are dark on dark ground. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "Short hints come at the right moment: first a land, then a unit, then attack and block. The starting hand is judged for you."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Two decks, three levels, a best list with replays, and matches that go very different ways. But you cannot change a deck, and nothing new waits for you."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It ran without an error, a match goes on after a reload in the middle of an attack, and it works upright, sideways and on a big screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "No time pressure, words on every special unit, readable names and a log to read back. There is no choice of text size."
+  }
+ ],
+ "body": [
+  "You and the computer have twenty life each. Lands pay for units, units attack, and an attacker cannot block in the enemy's turn. That one rule is the heart of the game.",
+  "The start is friendly. You get seven cards, may change them once, and short hints show the first land, the first unit and the first attack. Code of Bushido and other action cards explain themselves when you tap them.",
+  "Defence matters. In two short matches in this check I kept playing units but never attacked, and both ended in defeat. The end screen then tells you to keep one or two units at home. That is fair, and no fault of the game.",
+  "On a phone only about three and a half of your cards are on screen. You push the row to see the others. There are still just two decks, and you cannot change a card in them.",
+  "This was a short check after small changes. It did not reach a long match, so the scores for the late game come from the earlier review and from matches the computer played against itself.",
+  "Play it if you like to think about when to attack. Try easy first if normal beats you."
+ ],
+ "good": [
+  {
+   "text": "Attacking leaves you open, so every turn asks how brave you are.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Hints come one at a time, exactly when you can use them.",
+   "category": "first_session"
+  },
+  {
+   "text": "The hard computer plans and trades well, without cheating.",
+   "category": "balance"
+  },
+  {
+   "text": "You can take back a whole turn, so trying things out is safe.",
+   "category": "controls"
+  },
+  {
+   "text": "Lovely card pictures in four looks that change the whole table.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "card-skirmish-late-land-runs",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Late in a match, both hands are empty and a run of lands can decide it, because extra lands are worth nothing."
+  },
+  {
+   "id": "card-skirmish-half-hand-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "With seven cards in your hand you see only three and a half on a phone, and must push the row to find the rest."
+  },
+  {
+   "id": "card-skirmish-fixed-decks",
+   "severity": "minor",
+   "category": "replay",
+   "text": "There are only two decks, and you cannot change a single card."
+  },
+  {
+   "id": "card-skirmish-dark-units",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "In the default look, tired tanks and dark guards nearly vanish on the dark ground."
+  },
+  {
+   "id": "card-skirmish-normal-not-gentle",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "New players start on normal, but normal is a hard teacher."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "I could not hear it. It did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  },
+  {
+   "what": "A long match, a win and a full hard match",
+   "why": "This check was short and the matches played to the end were lost without attacking."
+  },
+  {
+   "what": "The usual twenty minutes of play for a second review",
+   "why": "Only about fifteen minutes were played."
+  },
+  {
+   "what": "Contrast of tired dark units and long rows of land cards",
+   "why": "Neither came up in play, so both old points stay as they were."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "The main menu now fits a phone held sideways.",
+   "There is a new setting for fewer effects.",
+   "The settings can show a sheet of the game's pictures."
+  ],
+  "points": [
+   {
+    "id": "card-skirmish-late-land-runs",
+    "status": "not_checked",
+    "text": "No match reached the point where this can be seen."
+   },
+   {
+    "id": "card-skirmish-half-hand-hidden",
+    "status": "open",
+    "text": "With seven cards, about three and a half are on screen."
+   },
+   {
+    "id": "card-skirmish-fixed-decks",
+    "status": "open",
+    "text": "Still two decks and no way to change a card."
+   },
+   {
+    "id": "card-skirmish-dark-units",
+    "status": "not_checked",
+    "text": "A tired dark tank did not come up in play."
+   },
+   {
+    "id": "card-skirmish-normal-not-gentle",
+    "status": "open",
+    "text": "The first match still starts on normal."
+   }
+  ],
+  "score_changes": []
+ }
+}

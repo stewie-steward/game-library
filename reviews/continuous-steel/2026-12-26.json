@@ -1,0 +1,191 @@
+{
+ "schema": "game-review-1",
+ "game": "continuous-steel",
+ "date": "2026-12-26",
+ "version": {
+  "rules": null,
+  "commit": "e51bf7c"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review. An AI played it in a test browser: smaller models played and a larger model judged. No person played it.",
+ "platforms": [
+  "A test browser on a PC, 1600x900, mouse and keyboard",
+  "A look at 1280x720"
+ ],
+ "time_played": {
+  "played_min": 32.9,
+  "stepped_min": 0,
+  "runs": 7
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Every shortage leads to the next one, and which pass gets what is a real question. This time nobody played far enough to see it answer faster, so the score stands."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "A shared belt now feeds all three passes, and each pass shows how far the line moved. Whether there are two good plans and a close finish was not reached, so this is not yet a 7."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Taps and keys do what they say in what was tried, the recipe box stays put and a study that cannot run says why. One warning about a useless arm is still mostly hidden."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "Machines, goods and warnings are easy to tell apart. The factory is still dark and plain, and the war is three lines."
+  },
+  {
+   "id": "first_session",
+   "score": 6,
+   "text": "The guide now says in its first panel how you win and lose, and it ends with the attack rule. It is still a lot of text, and the first task needs a canal that is off the first screen."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "There is a lot to build and four enemy strengths. A new valley is still the same valley."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "No page errors turned up. The automatic save is not instant: a reload after about a minute lost a new run."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "Pause, three speeds, calm mode, four strengths and larger text that no longer cuts the bar. At the largest size the warnings slip behind the bar."
+  }
+ ],
+ "headline": "The war now explains itself; the late game still waits for a second look",
+ "verdict": "If you like belts and bottlenecks, this is worth an evening. Most of the old traps are gone, but the valley is always the same and a new player has a lot to read.",
+ "summary": "You own the forges behind three mountain passes and send them arrows and repair kits by belt. The guide now states the goal, a mixed belt feeds all passes, and each pass shows how far its line moved. This check did not reach the late game.",
+ "body": [
+  "Three passes hold back an enemy, and you own the valley behind them. You dig ore, lay belts, set up furnaces and workshops, and bring the goods to three docks. Every three minutes the wagons take what lies there.",
+  "The biggest change is that the game now tells you what the war is about. The first panel says that you win when two enemy fortresses fall and lose when the enemy comes down one pass. The last panel says when a pass attacks on its own.",
+  "The old trap with a shared belt is gone. In the ready-made factory at minute thirty all three passes got the same number of repair kits. Each pass also shows how far its line moved since the last wagons, so a slow front can at least be read.",
+  "The start is still slow to grasp. The first task is to put water wheels at the canal, but the canal is not on the first screen. In a short first try I was still on the second of twelve steps after a minute and a half.",
+  "Smaller things remain. A new valley has the same ore fields every time. An arm that cannot reach into a tunnel now says so, but another box covers most of the sentence. With the largest text, warnings slip behind the building bar.",
+  "I did not reach the late game this time, so what I say about it rests on the earlier review. Play it if you enjoy untangling a factory and do not mind reading at the start."
+ ],
+ "good": [
+  {
+   "text": "The guide says in its first panel how the war is won and lost, and it ends with the rule for attacks.",
+   "category": "first_session"
+  },
+  {
+   "text": "Each pass shows how far its line moved since the last wagons.",
+   "category": "balance"
+  },
+  {
+   "text": "A splitter now shares each kind of goods on its own, so one mixed belt can feed all three passes.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Belts lay their own corners and dive under other belts when you drag across them.",
+   "category": "controls"
+  },
+  {
+   "text": "A study that cannot run says what it is waiting for.",
+   "category": "controls"
+  }
+ ],
+ "bad": [
+  {
+   "id": "continuous-steel-same-valley",
+   "severity": "minor",
+   "category": "replay",
+   "text": "A new valley is always the same valley, with every ore field in the same place."
+  },
+  {
+   "id": "continuous-steel-green-but-useless",
+   "severity": "polish",
+   "category": "controls",
+   "text": "An arm aimed at a tunnel now has a warning, but the box for the arm covers most of its text."
+  },
+  {
+   "id": "continuous-steel-warnings-behind-bar",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "With the largest text, the warnings at the lower left slip behind the building bar."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "The late game, winning and losing",
+   "why": "Nobody got that far. The long try stopped at 33 game minutes with only two drills and three water wheels."
+  },
+  {
+   "what": "The strength Hard, and longer play on the others",
+   "why": "Calm and Fierce ran for about two minutes each; the rest was on Normal."
+  },
+  {
+   "what": "Sound",
+   "why": "It could not be heard."
+  },
+  {
+   "what": "A real iPhone or touch",
+   "why": "Only a desktop browser with a mouse was used."
+  },
+  {
+   "what": "Leaderboard, replays and saving in detail",
+   "why": "The menus were opened, but these were not tried."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "The guide says how the war is won and lost, and it now has a clear end.",
+   "A splitter shares each kind of goods on its own.",
+   "Each pass shows how far its line moved since the last wagons.",
+   "A study without an academy now says so.",
+   "Large text no longer pushes buttons off the screen, and the recipe box stays put."
+  ],
+  "points": [
+   {
+    "id": "continuous-steel-goal-unexplained",
+    "status": "fixed",
+    "text": "The first panel names how you win and lose. The last one gives the attack rule and says the guide ends."
+   },
+   {
+    "id": "continuous-steel-mixed-belt-starves",
+    "status": "fixed",
+    "text": "In the factory at minute thirty all three passes now get the same share of repair kits."
+   },
+   {
+    "id": "continuous-steel-slow-front",
+    "status": "fixed",
+    "text": "The line is still slow, but each pass now shows how far it moved since the last wagons."
+   },
+   {
+    "id": "continuous-steel-green-but-useless",
+    "status": "better",
+    "text": "There is now a warning with the reason, but it is mostly covered by another box."
+   },
+   {
+    "id": "continuous-steel-text-size-cuts-bar",
+    "status": "fixed",
+    "text": "At the largest text size all buttons of the bar stay on a 1280x720 screen."
+   },
+   {
+    "id": "continuous-steel-study-stands-still",
+    "status": "fixed",
+    "text": "The research page and a warning now say that the study needs an academy."
+   },
+   {
+    "id": "continuous-steel-same-valley",
+    "status": "open",
+    "text": "A new valley still has the same ore fields."
+   },
+   {
+    "id": "continuous-steel-jumping-panel",
+    "status": "fixed",
+    "text": "The recipe buttons stay where they are when you change the recipe."
+   }
+  ],
+  "score_changes": []
+ }
+}

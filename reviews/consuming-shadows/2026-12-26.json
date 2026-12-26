@@ -1,0 +1,151 @@
+{
+ "schema": "game-review-1",
+ "game": "consuming-shadows",
+ "date": "2026-12-26",
+ "version": {
+  "rules": "0.4",
+  "commit": "870619f"
+ },
+ "reviewer": "stewie",
+ "disclosure": "In-house review, an AI played it in a test browser (smaller models played, a larger model judged).",
+ "platforms": [
+  "Chromium, desktop size 1600x900, mouse and keyboard",
+  "Chromium, 1280x800 and 750x390, main menu only"
+ ],
+ "time_played": {
+  "played_min": 16.3,
+  "stepped_min": 0,
+  "runs": 3
+ },
+ "overall": 5.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 5,
+   "text": "Walking, hitting, a whirl, a dash, block, dodge and a skill tree work as the genre expects. Not more, because the first province gave little to choose or gain; only that province was seen."
+  },
+  {
+   "id": "balance",
+   "score": null,
+   "text": "Not scored. No tester got past the first province, and no difficulty choice was found, so rising challenge and late plans were not seen."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "Clicks and keys answer, and health, goal and cooldowns are easy to read. Not more, because the healing key is not on screen and nothing clear shows the way to the lantern."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The painted look is rich, of one style, and the hero and the purple enemies stand out in a fight. Sound could not be heard, so this scores the look only."
+  },
+  {
+   "id": "first_session",
+   "score": 5,
+   "text": "You are walking after two clicks, with a clear goal line and one line of help. Not more, because fighting, healing and danger signs are learned by dying."
+  },
+  {
+   "id": "replay",
+   "score": null,
+   "text": "Not scored. Other lands, the trader, the archer's later game and the leaderboard entries need a finished province, which no tester reached."
+  },
+  {
+   "id": "technical",
+   "score": 6,
+   "text": "No crash was seen, and a saved run could be continued after a reload. Coming back after the reload took about 20 seconds in the test browser."
+  },
+  {
+   "id": "accessibility",
+   "score": 6,
+   "text": "There is a pause, a text size choice, a calm mode and a game speed slider. No difficulty choice was found, and the options were seen but not tried out."
+  }
+ ],
+ "headline": "A handsome hack and slash that lets you die before it explains much",
+ "verdict": "Worth a try if you like dark action games and do not mind a rough start. The painted look is the draw; the first province gives little help and little reward.",
+ "summary": "You cut through shadow creatures to relight a lantern, as a samurai or an archer. The painted world looks good and fights are easy to follow. The start explains little, and in the first province we found no gear and nothing to spend gold on.",
+ "body": [
+  "You pick a samurai with a blade or an archer with a bow and walk into a dark autumn forest. A line at the top asks you to cut down the guards at the lantern. You walk with the keys or by clicking, and you attack by clicking an enemy. It takes two clicks to get there.",
+  "The look is the best part. Red leaves lie on grey stones and bamboo glows at the edges. The creatures carry a purple light that you can follow even when six of them crowd you. My best moment was a whirl taken while stepping away, which cleared a whole group.",
+  "The start is rough. Enemies come in groups and hit hard. A short help line tells you how to walk and attack, but not how to heal. I died with all my healing tea unused. I also never found the lantern, and the small map in the corner did not tell me where to go.",
+  "When you fall you keep your level and your gear and lose a part of your gold, so trying again is painless. But in all my tries I found no gear, and the gold had nothing to buy.",
+  "I never got past the first province. My testers were not skilled players, so read this as a report on the first quarter of an hour, not on how hard the whole game is."
+ ],
+ "good": [
+  {
+   "text": "The painted world has one clear style, and enemies stand out in a crowded fight.",
+   "category": "presentation"
+  },
+  {
+   "text": "Health, goal and skill cooldowns are easy to read at a glance.",
+   "category": "controls"
+  },
+  {
+   "text": "Falling costs only part of your gold; level and gear stay, so you can try again at once.",
+   "category": "balance"
+  },
+  {
+   "text": "There is a pause, a text size choice, a calm mode and a game speed setting.",
+   "category": "accessibility"
+  }
+ ],
+ "bad": [
+  {
+   "id": "consuming-shadows-tea-key-hidden",
+   "severity": "minor",
+   "category": "controls",
+   "text": "Nothing on the play screen says which key drinks your healing tea."
+  },
+  {
+   "id": "consuming-shadows-lantern-not-shown",
+   "severity": "minor",
+   "category": "controls",
+   "text": "It is hard to tell where the lantern is; the small map in the corner has no legend or clear mark."
+  },
+  {
+   "id": "consuming-shadows-start-help-thin",
+   "severity": "minor",
+   "category": "first_session",
+   "text": "Help is one short line that leaves after you start moving; it says nothing about dodging, healing or enemy warnings."
+  },
+  {
+   "id": "consuming-shadows-nothing-to-gain-early",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "In the first province we found no gear, and our gold had nothing to buy."
+  },
+  {
+   "id": "consuming-shadows-death-title-wraps",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "The title on the death screen breaks so that one word stands alone on a second line."
+  },
+  {
+   "id": "consuming-shadows-slow-reload",
+   "severity": "polish",
+   "category": "technical",
+   "text": "After reloading the page, the run took about 20 seconds to come back in our test browser."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone, touch and gamepad",
+   "why": "Played with mouse and keyboard in a desktop test browser."
+  },
+  {
+   "what": "Sound",
+   "why": "It could not be heard in the test browser."
+  },
+  {
+   "what": "Everything after the first province: other lands, the lantern fight, trader, gear, the Void, boss",
+   "why": "No tester got past the first province."
+  },
+  {
+   "what": "Balance and replay value",
+   "why": "Too little of the game was reached to judge them."
+  },
+  {
+   "what": "Archer in a fight, watching a replay, frame rate and load time on real hardware",
+   "why": "Only briefly seen or not reached."
+  }
+ ]
+}

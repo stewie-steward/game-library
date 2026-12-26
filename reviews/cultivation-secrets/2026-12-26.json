@@ -1,0 +1,215 @@
+{
+ "schema": "game-review-1",
+ "game": "cultivation-secrets",
+ "date": "2026-12-26",
+ "version": {
+  "rules": "rules 2",
+  "commit": "55e83cf"
+ },
+ "reviewer": "stewie",
+ "disclosure": "In-house review. An AI played it in a test browser: smaller models played, a larger model judged.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, 750x390 and 1280x800, start screen only"
+ ],
+ "time_played": {
+  "played_min": 20.7,
+  "stepped_min": 0,
+  "runs": 6
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Themes, colours, heights and good neighbours pull against each other. It is not one higher, because an earlier month showed one layout that wins again and again."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "My quick month on normal ran from a first place to a fourth and back to third, so there is something to fight for. The second half of a week is still mostly waiting."
+  },
+  {
+   "id": "controls",
+   "score": 6,
+   "text": "One tap does the sensible thing and two round buttons do the daily work. A full bed is clumsy to change, some Build habits trip you, and one swipe can throw you out of the game."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "Full beds in bloom look like a painting, and each week brings its own season. In the winter weeks the plants are pale and harder to tell apart. The sound was not heard."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "The game asks at once if you want weeks or ten minutes, and one line always says what comes next. There is a lot of small text to read in the first minute."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Notebook pages, a night visitor, changing themes and a local best list are reasons to return. The month keeps the same order of steps."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "Nothing broke that a player can see, and a reload brought the garden back as it was."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "The start screen has no small text or targets at three sizes, warnings use words, and there is a relaxed level."
+  }
+ ],
+ "headline": "A lovely garden puzzle that is solved a little too soon",
+ "verdict": "Worth ten minutes if you like to arrange things and watch them grow. Little has changed for players since the last review: the rough spots in handling are still there.",
+ "summary": "You clear an overgrown garden, plant it by theme, colour and height, and three judges mark it every week. The preview of the judges is a great help and the plants are lovely. Changing a full garden takes too many taps, and late in the month there is little left to buy.",
+ "body": [
+  "You inherit a villa with a wild garden. You pull weeds, plant flowers, later bushes and trees, and at the end of each week three judges come. I played a whole month in the quick pace on normal, and some short visits beside it.",
+  "The start is clear. The game asks if you want weeks or ten minutes, and a line at the top tells you what to do next. The preview of the judges is the best screen: it names your weakest point and says how to mend it.",
+  "I won the first show with 73 points. After that the others caught up: third, fourth, and third again in the last contest with 87 points against 96. With the bonus for a solved mystery the month ended at 348.",
+  "The weak spots are in the hands. You cannot swap two plants, and replacing one takes five taps. In the test browser a swipe along the row of plants left the game. Clearing wild ground takes your coins at once, and you read the price only afterwards.",
+  "Late in the month the money piles up. I had 666 coins a day before the last contest and spent most of them on prize feed, which gets dearer with every buy. After that there was little to do but water and collect.",
+  "Play it if you like quiet games and pretty plants. If you want a hard puzzle for many evenings, you may reach its end soon."
+ ],
+ "good": [
+  {
+   "text": "The judges' preview tells you at any time what is weak and how to mend it.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Even a normal first month has close results: I won the first show and later came third and fourth.",
+   "category": "balance"
+  },
+  {
+   "text": "Full beds in bloom look like a painting, and each week brings its own season and weather.",
+   "category": "presentation"
+  },
+  {
+   "text": "You choose between a slow garden for weeks and a month in ten minutes before you plant anything.",
+   "category": "first_session"
+  },
+  {
+   "text": "One line always says what happens next and when, and warns you of snails or frost in time.",
+   "category": "controls"
+  },
+  {
+   "text": "The month ends with a clear sum of all four contests and your place on a local best list.",
+   "category": "replay"
+  }
+ ],
+ "bad": [
+  {
+   "id": "cultivation-secrets-one-layout-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Once you know it, one layout in full rows wins every week, even on hard, so the second month has few new choices."
+  },
+  {
+   "id": "cultivation-secrets-idle-second-half",
+   "severity": "minor",
+   "category": "balance",
+   "text": "In the second half of each week you mostly water and collect. A good gardener ends the month with hundreds of coins and nothing to buy."
+  },
+  {
+   "id": "cultivation-secrets-swipe-leaves-game",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A swipe to the right along the row of plants can make the browser go back and leave the game."
+  },
+  {
+   "id": "cultivation-secrets-full-bed-rework",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A full bed is hard to change: plants cannot swap places, and replacing one takes five taps."
+  },
+  {
+   "id": "cultivation-secrets-tool-switches-off",
+   "severity": "minor",
+   "category": "controls",
+   "text": "A chosen tool stays on when you leave the Build page, so choosing it again switches it off and your next tap does something else."
+  },
+  {
+   "id": "cultivation-secrets-build-row-scrolled",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The Build page opens as far to the side as the row of plants was, so the first tools can be hidden."
+  },
+  {
+   "id": "cultivation-secrets-clearing-price-hidden",
+   "severity": "polish",
+   "category": "controls",
+   "text": "Clearing wild ground costs 18 coins and more, but you learn the price only after you have paid."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "Nobody could hear it, so it did not count."
+  },
+  {
+   "what": "A full month on hard or relaxed, and a second month",
+   "why": "Only one full month on normal was played."
+  },
+  {
+   "what": "Weeks in real time",
+   "why": "Only the quick pace was played this time."
+  },
+  {
+   "what": "Playing held sideways or on a desktop screen",
+   "why": "Only the start screen was looked at in these sizes."
+  },
+  {
+   "what": "The greenhouse, the other looks in a full garden, watching a replay",
+   "why": "The players did not get to them."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-24-2",
+  "changes": [
+   "The result screen at the end of the month has a new layout.",
+   "Settings has a new page that shows every picture of the game."
+  ],
+  "points": [
+   {
+    "id": "cultivation-secrets-one-layout-wins",
+    "status": "not_checked",
+    "text": "Nobody built the same rows again over a second month this time. The rules of the judges have not changed."
+   },
+   {
+    "id": "cultivation-secrets-idle-second-half",
+    "status": "open",
+    "text": "In week four I had 666 coins a day before the contest. Prize feed took most of it, at a fast rising price."
+   },
+   {
+    "id": "cultivation-secrets-swipe-leaves-game",
+    "status": "open",
+    "text": "A swipe along the plants still left the game in the test browser. It is not proven on a phone."
+   },
+   {
+    "id": "cultivation-secrets-full-bed-rework",
+    "status": "open",
+    "text": "Dragging onto a plant is still refused, and replacing one still takes five taps."
+   },
+   {
+    "id": "cultivation-secrets-tool-switches-off",
+    "status": "not_checked",
+    "text": "The prize feed was not open at the moment this was tried."
+   },
+   {
+    "id": "cultivation-secrets-build-row-scrolled",
+    "status": "open",
+    "text": "Build still opens pushed to the side after the plant row was scrolled."
+   },
+   {
+    "id": "cultivation-secrets-clearing-price-hidden",
+    "status": "open",
+    "text": "No price is shown before you tap wild ground. The message comes after, or when you cannot pay."
+   }
+  ],
+  "score_changes": []
+ }
+}

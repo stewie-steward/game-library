@@ -1,0 +1,173 @@
+{
+ "schema": "game-review-1",
+ "game": "col-strat",
+ "date": "2026-12-26",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI in a test browser (smaller models played, a larger model judged), not by a person on a phone.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, touch"
+ ],
+ "version": {
+  "rules": "rules 3",
+  "commit": "e29470d"
+ },
+ "time_played": {
+  "played_min": 30.9,
+  "stepped_min": 0,
+  "runs": 8
+ },
+ "overall": 6.5,
+ "headline": "Two tense minutes in which every coin attacks or defends",
+ "verdict": "A good match for a short break: short, clear rules, and a hard level that really bites. On normal, one wave of tanks and guns is still much too reliable.",
+ "summary": "Six units, seven lanes, two bases. Left lanes defend, right lanes attack, and you never have money for both. Held sideways, the game now has large buttons for the lanes. Upright, a tap a little too high still does nothing.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 6,
+   "text": "Attack or defend, and with what: that question comes all the time. Computer test matches still win on normal most often with one tank and gun wave, so some units stay in the box."
+  },
+  {
+   "id": "balance",
+   "score": 7,
+   "text": "Three levels that are far apart, no single unit wins, and most losses can be explained. Doubled hits after two minutes bring every match to an end."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "Pick a unit, tap a lane, and a refused order says how much money is missing. Only the lowest strip of a lane takes the tap, and taps above it get no answer at all."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "The units are fine little pictures, the medieval field in the evening sun is lovely, and arrows make a busy field readable. There is sound, which I could not hear."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "One hint per moment, a line that shows who beats whom, and a help page with pictures."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "A new field each time, ranks, replays and a hard level to beat make you try again. After ten matches I would expect nothing new to appear."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It starts in about a second, showed no error to the player, and a match goes on after a reload. It works upright, sideways and on a big screen."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Arrows and words instead of colour alone, a slider for the pace of the money, and a way to stop the match. Held sideways, the lane buttons are now large."
+  }
+ ],
+ "body": [
+  "Your base is at the bottom left, the enemy's at the top right. You pick one of six units, tap a lane, and it walks straight ahead. Left lanes defend your base, right lanes attack theirs. Money comes slowly, and each coin can only do one of the two.",
+  "The game explains itself. A line under the field says what your chosen unit beats and what it loses to. Arrows over the enemies say the same. One tap on Play and you are on the field.",
+  "The pressure is real. I sent tanks down the right and led early, then enemy tanks and guns broke through on the left while rocketeers took my tanks apart. I lost after about two and a half minutes. Sending only tanks ended even sooner.",
+  "The weak spot on normal has not changed. In computer test matches, a steady push on the right wins nearly every time, while every single-unit rush almost always fails.",
+  "Held sideways, seven large buttons now stand beside the field, one for each lane. Upright, only the lowest strip of a lane takes your tap, and a tap above it gets no answer.",
+  "Play it in a break, start on normal, and go to hard when normal gets easy."
+ ],
+ "good": [
+  {
+   "text": "Every coin either attacks or defends, and both can save you.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The game shows at all times what your unit beats and what beats it.",
+   "category": "first_session"
+  },
+  {
+   "text": "Easy, normal and hard are clearly different opponents, and hard gives more points.",
+   "category": "balance"
+  },
+  {
+   "text": "The end screen can name the unit that reached your base and what would have stopped it.",
+   "category": "replay"
+  },
+  {
+   "text": "The medieval look with its fields in the evening sun is a small beauty.",
+   "category": "presentation"
+  }
+ ],
+ "bad": [
+  {
+   "id": "col-strat-same-wave-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "On normal, a steady wave of tanks and guns in the right lanes wins far too often, so there is little reason to use all six units."
+  },
+  {
+   "id": "col-strat-lane-tap-ignored",
+   "severity": "minor",
+   "category": "controls",
+   "text": "The hint says \"tap a lane below\", but only the lowest strip takes the tap. A tap a little higher does nothing, without a sign."
+  },
+  {
+   "id": "col-strat-nothing-new-later",
+   "severity": "minor",
+   "category": "replay",
+   "text": "After about ten matches I would expect you to have seen all units and obstacles, with nothing new waiting."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone",
+   "why": "Played in a desktop browser at phone size, so touch feel, heat and battery are unknown."
+  },
+  {
+   "what": "The sound",
+   "why": "There are sounds with mute and volume, but I could not hear them. They did not count for the score."
+  },
+  {
+   "what": "Matches against another person",
+   "why": "The buttons exist but say \"soon\"."
+  },
+  {
+   "what": "A won match and the screen after it",
+   "why": "No match in this round of play was won, so the old scores for balance and replay stay."
+  },
+  {
+   "what": "Many matches in a row",
+   "why": "Too few were played to check what is new after ten matches."
+  },
+  {
+   "what": "The other two looks in a busy match",
+   "why": "They were only seen as a choice in the settings."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "Held sideways, seven large buttons beside the field place your units in the lanes.",
+   "The settings have a new page that shows the pictures of the game."
+  ],
+  "points": [
+   {
+    "id": "col-strat-same-wave-wins",
+    "status": "open",
+    "text": "A steady push on the right still wins nearly every computer test match on normal."
+   },
+   {
+    "id": "col-strat-lane-tap-ignored",
+    "status": "open",
+    "text": "A tap a little above the lowest strip still does nothing."
+   },
+   {
+    "id": "col-strat-sideways-narrow-lanes",
+    "status": "fixed",
+    "text": "Large lane buttons beside the field take the tap, and one tap placed a unit."
+   },
+   {
+    "id": "col-strat-nothing-new-later",
+    "status": "not_checked",
+    "text": "Not enough matches were played to judge it."
+   }
+  ],
+  "score_changes": []
+ }
+}

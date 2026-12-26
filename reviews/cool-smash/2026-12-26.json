@@ -1,0 +1,225 @@
+{
+ "schema": "game-review-1",
+ "game": "cool-smash",
+ "date": "2026-12-26",
+ "version": {
+  "rules": null,
+  "commit": "a5c2857"
+ },
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review by people who work with the makers of the game. An AI played it in a test browser: smaller models played and a larger model judged. No person played.",
+ "platforms": [
+  "Test browser, 1600x900, mouse and keyboard",
+  "Short looks at 1280x800 and 750x390"
+ ],
+ "time_played": {
+  "played_min": 31.9,
+  "stepped_min": 0,
+  "runs": 9
+ },
+ "overall": 6.5,
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Where you stand under the ball changes the shot, and body, blade and bow ask for different ways of thinking. I still saw too little good play with blade and bow to go higher."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "There are three clearly named computer levels, and long rallies get faster. The step from body to blade looks steep, and these sessions brought no good play that could change that view."
+  },
+  {
+   "id": "controls",
+   "score": 7,
+   "text": "The hint at the ball and the keys below the court help, and game speed now sits plainly in Settings. Test tools and two different key names for them are still in view."
+  },
+  {
+   "id": "presentation",
+   "score": 6,
+   "text": "Clear shapes and a rainy roof at night keep rallies readable. The painted heroes of the menu do not appear on the court, and all three arts share one court."
+  },
+  {
+   "id": "first_session",
+   "score": 7,
+   "text": "You play within two clicks, the first opponent is now the easiest one and a line at the ball says what to do. There is still no place to practise, so it is not higher."
+  },
+  {
+   "id": "replay",
+   "score": 6,
+   "text": "Several arts, three levels and a second player invite more matches, and a new table is meant to show whom you have beaten. I only saw it empty, so the score stays."
+  },
+  {
+   "id": "technical",
+   "score": 7,
+   "text": "It showed no error, took the window sizes and kept the settings screen in order. A reload in the middle still ends the match."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Pause, a speed slider, a calm mode, a text size setting and three levels are there. The keys cannot be changed, and text gets very small in a phone-sized window."
+  }
+ ],
+ "headline": "Volleyball with body, blade and bow, now easier to get into",
+ "verdict": "A quick, readable duel for one or two at a keyboard, worth ten minutes. You now start against the easiest computer, but there is still no place to practise the blade or the bow.",
+ "summary": "Keep the ball off your floor with your body, a katana or a bow. The start is friendlier than before: an easy first opponent, a hint at the ball and speed in the settings. There is still no practice, and little ties one match to the next.",
+ "body": [
+  "Two samurai stand on a wet roof with a net between them. The ball must come down on the other side, and you have three touches. You run and jump, and the spot of your body that meets the ball sets its direction. A marker on the floor helps you find the right place.",
+  "The best thing is how much one step changes the shot. Every pass over the net also makes the ball faster, so a long rally grows tense on its own. Then the blade and the bow ask you to think in new ways.",
+  "Starting is easier now. The first opponent is the Student, and a line at the ball tells you to jump, or to jump and then cut. I jumped, cut, and the serve flew. Serving may still take a second try.",
+  "What holds it back is that you learn under pressure. There is no practice where the ball simply comes back to you. A lost match ends with a useful tip, such as to run to the mark on the floor first. All the matches I looked at were played on the same roof, far plainer than the painted menu.",
+  "If you have a friend beside you, this looks like a good way to settle an argument, though I could not test that. Alone, begin with Classic against the Student and lower the game speed if the ball is too quick."
+ ],
+ "good": [
+  {
+   "text": "The landing marker, the three touch dots and the arrow for a ball above the screen tell you all you need during a rally.",
+   "category": "controls"
+  },
+  {
+   "text": "One step to the side changes the shot. Standing at the net and jumping won me one round, though not the match.",
+   "category": "gameplay"
+  },
+  {
+   "text": "Three arts with really different rules in one match: body, blade and bow.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The ball gets faster and changes colour with every pass, so long rallies grow tense.",
+   "category": "balance"
+  },
+  {
+   "text": "A line at the ball tells you how to serve, and two clicks take you from the title into a match.",
+   "category": "first_session"
+  },
+  {
+   "text": "Game speed and aim help are now in the settings, with a plain line that says lower is easier.",
+   "category": "accessibility"
+  }
+ ],
+ "bad": [
+  {
+   "id": "cool-smash-no-practice",
+   "severity": "minor",
+   "category": "first_session",
+   "text": "There is no place to practise: you learn the serve, the blade and the bow in a running match, with the other side scoring."
+  },
+  {
+   "id": "cool-smash-no-advice-after-loss",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "A lost match now ends with a useful tip, but a lost round in between shows only the score. I did not see whether harder levels offer an easier rematch."
+  },
+  {
+   "id": "cool-smash-volume-label",
+   "severity": "polish",
+   "category": "controls",
+   "text": "Last time a click on the word Volume muted the game. This was not tried again."
+  },
+  {
+   "id": "cool-smash-title-and-court",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "The menu shows painted warriors before a castle. On the court you meet simple cut-out figures on the same roof, in Classic and in Katana."
+  },
+  {
+   "id": "cool-smash-no-goal-between-matches",
+   "severity": "minor",
+   "category": "replay",
+   "text": "A table now lists whom you have beaten, but winning still leads to no next step that I could see. I only saw the table empty."
+  },
+  {
+   "id": "cool-smash-test-tools-shown",
+   "severity": "polish",
+   "category": "controls",
+   "text": "Test tools such as Asset sheet and Tuning sliders sit among the normal settings, and two screens name different keys for them."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone or any touch screen",
+   "why": "Only a test browser with mouse and keyboard was used. Touch controls are new and were not tried."
+  },
+  {
+   "what": "Sound",
+   "why": "The test browser cannot be heard."
+  },
+  {
+   "what": "Difficulty and speed for human hands",
+   "why": "An AI played with slow, timed key presses and lost often. That does not show how hard the game is for people."
+  },
+  {
+   "what": "A won match, the table after a win and replays",
+   "why": "Every finished match was lost."
+  },
+  {
+   "what": "Good play with blade and bow",
+   "why": "Both were only played with fixed key patterns."
+  },
+  {
+   "what": "Two people at one keyboard and gamepads",
+   "why": "There was no second player and no gamepad."
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-25",
+  "changes": [
+   "The first computer opponent is now the Student.",
+   "A line at the ball tells you how to serve, also with the blade.",
+   "The final screen of a match now shows round scores, a few numbers and a tip.",
+   "Game speed and aim help moved into the settings.",
+   "The line under the court names the arrow keys when you play alone.",
+   "The play menu has a table of the levels you have beaten.",
+   "Touch controls for phones were added; they were not tested."
+  ],
+  "points": [
+   {
+    "id": "cool-smash-no-practice",
+    "status": "open",
+    "text": "The first opponent is now the Student, but there is still no practice."
+   },
+   {
+    "id": "cool-smash-serve-out-of-reach",
+    "status": "fixed",
+    "text": "A line at the ball now says to jump and then cut, and doing that served the ball."
+   },
+   {
+    "id": "cool-smash-no-advice-after-loss",
+    "status": "better",
+    "text": "The final screen of a lost match now gives a concrete tip. An easier rematch button could not be checked, as only Student matches were finished."
+   },
+   {
+    "id": "cool-smash-tuning-words",
+    "status": "fixed",
+    "text": "Game speed is in the settings in plain words, and Tuning left the main menu."
+   },
+   {
+    "id": "cool-smash-volume-label",
+    "status": "not_checked",
+    "text": "The word Volume itself was not clicked."
+   },
+   {
+    "id": "cool-smash-no-key-choice",
+    "status": "fixed",
+    "text": "With one player the line under the court now names the arrow keys. Keys still cannot be changed."
+   },
+   {
+    "id": "cool-smash-title-and-court",
+    "status": "open",
+    "text": "Classic, Katana and Archer are still played on the same roof."
+   },
+   {
+    "id": "cool-smash-no-goal-between-matches",
+    "status": "better",
+    "text": "A table of beaten levels was added; it was only seen empty."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "first_session",
+    "from": 6,
+    "to": 7,
+    "why": "The first opponent is now the easiest one and the serve is explained at the ball."
+   }
+  ]
+ }
+}
