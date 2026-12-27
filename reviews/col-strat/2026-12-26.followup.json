@@ -1,0 +1,22 @@
+{
+ "schema": "review-followup-1",
+ "game": "col-strat",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 4",
+ "text": null,
+ "points": [
+  {
+   "id": "col-strat-same-wave-wins",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-lane-tap-ignored",
+   "status": "fixed"
+  },
+  {
+   "id": "col-strat-nothing-new-later",
+   "status": "fixed"
+  }
+ ]
+}
