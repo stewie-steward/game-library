@@ -1,0 +1,30 @@
+{
+ "schema": "review-followup-1",
+ "game": "card-skirmish",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 4",
+ "text": null,
+ "points": [
+  {
+   "id": "card-skirmish-late-land-runs",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-half-hand-hidden",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-fixed-decks",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-dark-units",
+   "status": "fixed"
+  },
+  {
+   "id": "card-skirmish-normal-not-gentle",
+   "status": "fixed"
+  }
+ ]
+}
