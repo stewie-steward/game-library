@@ -1,0 +1,34 @@
+{
+ "schema": "review-followup-1",
+ "game": "clashing-shadows",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "version 0.1",
+ "text": null,
+ "points": [
+  {
+   "id": "clashing-shadows-reload-loses-match",
+   "status": "fixed"
+  },
+  {
+   "id": "clashing-shadows-build-buttons-unnamed",
+   "status": "fixed"
+  },
+  {
+   "id": "clashing-shadows-village-win-progress",
+   "status": "open"
+  },
+  {
+   "id": "clashing-shadows-panel-covers-base",
+   "status": "open"
+  },
+  {
+   "id": "clashing-shadows-placing-mode-stays",
+   "status": "fixed"
+  },
+  {
+   "id": "clashing-shadows-small-screen-text",
+   "status": "fixed"
+  }
+ ]
+}
