@@ -1,0 +1,38 @@
+{
+ "schema": "review-followup-1",
+ "game": "siege-of-hollowmere",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 3",
+ "text": null,
+ "points": [
+  {
+   "id": "siege-of-hollowmere-early-burst",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-no-comeback",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-enemy-buildings-pointless",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-same-foe-same-deck",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-help-line-covered",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-defeat-says-little",
+   "status": "fixed"
+  },
+  {
+   "id": "siege-of-hollowmere-menu-dead-buttons",
+   "status": "fixed"
+  }
+ ]
+}
