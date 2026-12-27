@@ -122,7 +122,7 @@
     "rules": "0.4",
     "overall": 5.5,
     "headline": "A handsome hack and slash that lets you die before it explains much",
-    "followup": false
+    "followup": true
    }
   ],
   "continuous-steel": [
