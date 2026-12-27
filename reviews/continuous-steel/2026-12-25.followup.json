@@ -8,11 +8,11 @@
  "points": [
   {
    "id": "continuous-steel-goal-unexplained",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-mixed-belt-starves",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-slow-front",
@@ -24,7 +24,7 @@
   },
   {
    "id": "continuous-steel-text-size-cuts-bar",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-study-stands-still",
@@ -36,7 +36,7 @@
   },
   {
    "id": "continuous-steel-jumping-panel",
-   "status": "open"
+   "status": "fixed"
   }
  ]
 }
