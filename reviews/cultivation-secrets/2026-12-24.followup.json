@@ -1,0 +1,50 @@
+{
+ "schema": "review-followup-1",
+ "game": "cultivation-secrets",
+ "review": "2026-12-24",
+ "date": "2026-12-27",
+ "rules": "rules 3",
+ "text": null,
+ "points": [
+  {
+   "id": "cultivation-secrets-real-time-start",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-early-contests-too-easy",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-impossible-first-theme",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-idle-second-half",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-dark-default-look",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-theme-line-cut",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-no-sound",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-small-prices",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-result-tapped-away",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-sideways-tiny",
+   "status": "fixed"
+  }
+ ]
+}

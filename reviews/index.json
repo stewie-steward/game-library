@@ -168,7 +168,7 @@
     "rules": "rules 2",
     "overall": 6.5,
     "headline": "A lovely garden puzzle that is solved a little too soon",
-    "followup": false
+    "followup": true
    },
    {
     "id": "2026-12-24-2",
@@ -176,7 +176,7 @@
     "rules": "rules 2",
     "overall": 6.5,
     "headline": "A lovely garden puzzle that is solved a little too soon",
-    "followup": false
+    "followup": true
    },
    {
     "id": "2026-12-24",
@@ -184,7 +184,7 @@
     "rules": "rules 1",
     "overall": 6,
     "headline": "A lovely garden that hides its fast lane",
-    "followup": false
+    "followup": true
    }
   ],
   "siege-of-hollowmere": [

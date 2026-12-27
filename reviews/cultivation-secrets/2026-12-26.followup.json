@@ -1,0 +1,38 @@
+{
+ "schema": "review-followup-1",
+ "game": "cultivation-secrets",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 3",
+ "text": null,
+ "points": [
+  {
+   "id": "cultivation-secrets-one-layout-wins",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-idle-second-half",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-swipe-leaves-game",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-full-bed-rework",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-tool-switches-off",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-build-row-scrolled",
+   "status": "fixed"
+  },
+  {
+   "id": "cultivation-secrets-clearing-price-hidden",
+   "status": "fixed"
+  }
+ ]
+}
