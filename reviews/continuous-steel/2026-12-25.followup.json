@@ -2,21 +2,21 @@
  "schema": "review-followup-1",
  "game": "continuous-steel",
  "review": "2026-12-25",
- "date": "2026-12-25",
- "rules": null,
- "text": "Splitters now share every kind of goods evenly between the passes, the guide says how the war is won and lost, and small faults of the building bar are gone.",
+ "date": "2026-12-27",
+ "rules": "version 0.1",
+ "text": null,
  "points": [
   {
    "id": "continuous-steel-goal-unexplained",
-   "status": "fixed"
+   "status": "open"
   },
   {
    "id": "continuous-steel-mixed-belt-starves",
-   "status": "fixed"
+   "status": "open"
   },
   {
    "id": "continuous-steel-slow-front",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-green-but-useless",
@@ -24,19 +24,19 @@
   },
   {
    "id": "continuous-steel-text-size-cuts-bar",
-   "status": "fixed"
+   "status": "open"
   },
   {
    "id": "continuous-steel-study-stands-still",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-same-valley",
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "continuous-steel-jumping-panel",
-   "status": "fixed"
+   "status": "open"
   }
  ]
 }

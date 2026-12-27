@@ -1,0 +1,22 @@
+{
+ "schema": "review-followup-1",
+ "game": "continuous-steel",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "version 0.1",
+ "text": null,
+ "points": [
+  {
+   "id": "continuous-steel-same-valley",
+   "status": "fixed"
+  },
+  {
+   "id": "continuous-steel-green-but-useless",
+   "status": "fixed"
+  },
+  {
+   "id": "continuous-steel-warnings-behind-bar",
+   "status": "fixed"
+  }
+ ]
+}
