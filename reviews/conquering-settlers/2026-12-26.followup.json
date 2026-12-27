@@ -1,0 +1,50 @@
+{
+ "schema": "review-followup-1",
+ "game": "conquering-settlers",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 11",
+ "text": null,
+ "points": [
+  {
+   "id": "conquering-settlers-empty-producers-silent",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-goods-pile-up",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-attack-is-a-guess",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-squads-leave-towers",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-hidden-in-trees",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-auto-takes-savings",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-refusal-without-reason",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-sideways-tiny",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-clock-mixes-numbers",
+   "status": "fixed"
+  },
+  {
+   "id": "conquering-settlers-build-row-hidden",
+   "status": "fixed"
+  }
+ ]
+}
