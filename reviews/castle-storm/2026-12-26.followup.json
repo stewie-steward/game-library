@@ -1,0 +1,30 @@
+{
+ "schema": "review-followup-1",
+ "game": "castle-storm",
+ "review": "2026-12-26",
+ "date": "2026-12-27",
+ "rules": "rules 8",
+ "text": null,
+ "points": [
+  {
+   "id": "castle-storm-repair-tapping",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-quiet-middle",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-reward-hidden",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-no-reward-unexplained",
+   "status": "fixed"
+  },
+  {
+   "id": "castle-storm-late-crowd-blur",
+   "status": "fixed"
+  }
+ ]
+}
