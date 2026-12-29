@@ -26,3 +26,9 @@ Follow-up file:
 - A published review is not edited. Work on its points goes into the follow-up; the scores change only with a new review, which gets its own file. Older reviews stay readable below the newest one.
 - The files are made by a tool, not by hand; it removes everything that is not public and rebuilds the index.
 - Without `reviews/index.json` the library still works, only without scores.
+
+## Development
+
+This repository is a mirror: the library is developed elsewhere and published here as full source, so changes made directly here are not kept.
+
+No build step: serve the folder and open it (`python3 -m http.server`).
