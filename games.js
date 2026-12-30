@@ -69,6 +69,16 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
   },
   {
+    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, desktop: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
+    genre: 'Hack and slay', tagline: 'They take the colour. Cut it back.',
+    about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
+    how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
+    facts: { Players: 'One', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)', Status: 'Early test version' },
+    screens: [['play-samurai', 'In the game: the samurai'], ['play-archer', 'In the game: the archer'], ['play-void', 'A Void province and its lord'], ['play-snow', 'The snow pass']],
+    shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
+    styles: [['future', 'Future samurai'], ['retro', 'Retro']]
+  },
+  {
     id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, desktop: true, wide: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
     genre: 'Samurai volley', tagline: 'One net, one ball, three arts of war.',
     about: ['Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
@@ -79,18 +89,6 @@ const GAMES = [
     facts: { Players: 'One or two at one screen', Pace: 'Real time, a match takes about six minutes', Controls: 'Keyboard, gamepad or touch (turn the phone sideways)' },
     screens: [['play-katana', 'Katana against the computer'], ['play-archer', 'Archer'], ['play-classic', 'Classic']],
     shots: [['art-future', 'Artwork: a falling cut above the citadel'], ['art-samurai', 'Artwork: Classic in the castle courtyard'], ['fighters', 'Renji, Iwao, Shiori and Kaede']],
-    styles: [['future', 'Future samurai']]
-  },
-  {
-    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, desktop: true, wide: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
-    genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
-    about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
-      'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
-      'The front is always in sight. It uses up what you send and asks for something else tomorrow. After a hard night a letter comes down from the pass and tells you exactly what your last convoy changed.'],
-    how: ['Follow the front at the top of the screen: each pass shows how many minutes its stores will last.', 'Drag to lay a belt; it finds its corners by itself.', 'Listen to the scouts: they tell you five minutes ahead what is coming.', 'Bring home salvage from the battlefield. The heart of every tank is made from it.', 'Win back the castles one by one, until two of the three enemy fortresses have fallen.'],
-    facts: { Players: 'One', Pace: 'Real time, with pause', Controls: 'Keyboard and mouse, no touch yet' },
-    screens: [['play-close', 'Two factories at minute 60'], ['play-far', 'The whole valley'], ['play-letter', 'A letter from the front']],
-    shots: [['valley', 'Concept painting: the valley at dusk'], ['forges', 'Concept painting: forges, belts and a wet stone floor'], ['hall', 'Concept painting: a tank leaves the great hall'], ['pass', 'Concept painting: the convoys of Crane Pass']],
     styles: [['future', 'Future samurai']]
   },
   {
@@ -107,14 +105,16 @@ const GAMES = [
     styles: [['future', 'Future Samurai'], ['comic', 'Comic'], ['retro', 'Retro'], ['medieval', 'Medieval']]
   },
   {
-    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, desktop: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
-    genre: 'Hack and slay', tagline: 'They take the colour. Cut it back.',
-    about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
-    how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
-    facts: { Players: 'One', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)', Status: 'Early test version' },
-    screens: [['play-samurai', 'In the game: the samurai'], ['play-archer', 'In the game: the archer'], ['play-void', 'A Void province and its lord'], ['play-snow', 'The snow pass']],
-    shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
-    styles: [['future', 'Future samurai'], ['retro', 'Retro']]
+    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, desktop: true, wide: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
+    genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
+    about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
+      'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
+      'The front is always in sight. It uses up what you send and asks for something else tomorrow. After a hard night a letter comes down from the pass and tells you exactly what your last convoy changed.'],
+    how: ['Follow the front at the top of the screen: each pass shows how many minutes its stores will last.', 'Drag to lay a belt; it finds its corners by itself.', 'Listen to the scouts: they tell you five minutes ahead what is coming.', 'Bring home salvage from the battlefield. The heart of every tank is made from it.', 'Win back the castles one by one, until two of the three enemy fortresses have fallen.'],
+    facts: { Players: 'One', Pace: 'Real time, with pause', Controls: 'Keyboard and mouse, no touch yet' },
+    screens: [['play-close', 'Two factories at minute 60'], ['play-far', 'The whole valley'], ['play-letter', 'A letter from the front']],
+    shots: [['valley', 'Concept painting: the valley at dusk'], ['forges', 'Concept painting: forges, belts and a wet stone floor'], ['hall', 'Concept painting: a tank leaves the great hall'], ['pass', 'Concept painting: the convoys of Crane Pass']],
+    styles: [['future', 'Future samurai']]
   }
 ];
 for (const g of GAMES) if (!g.soon || g.test) g.url = 'https://stewie-steward.github.io/' + g.id + '/';
