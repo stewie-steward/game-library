@@ -10,7 +10,7 @@ const GAMES = [
       'Spend credits on infantry, tanks, helicopters, rocket troopers, artillery and bombers. Use the left lanes to defend and the right lanes to attack.',
       'Every unit beats some and loses to others: arrows over the enemies and a card for each unit show what to send. Whoever falls in your half of the field pays you credits.'],
     how: ['Tap a unit type, then the lower half of a lane.', 'Press and hold a unit for its card: what it beats and what beats it.', 'Send Infantry to a box for extra credits: one in the far corner, one in the middle from time to time.', 'Play quick matches, the battle of the day or the campaign of ten battles against different commanders.', 'Puddles, wire and dragon teeth shape every course; roll a new field before your first purchase.', 'Fight as plasma-katana samurai at night or as a Sengoku army in the evening sun (Settings, Video).'],
-    facts: { Players: 'One, against the computer', Pace: 'Real time', Extras: 'Sound, leaderboard and replays' },
+    facts: { Players: 'One against the computer, or two online through the Play hub', Pace: 'Real time', Extras: 'Sound, leaderboard and replays' },
     shots: [['early', 'A new course'], ['future', 'Both armies on the move'], ['samurai', 'The same battle in Sengoku Japan']],
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['sprites', 'Sprites'], ['classic', 'Retro']]
   },
