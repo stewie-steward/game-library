@@ -73,16 +73,22 @@
       ...(rows.length > 1 ? [el('h3', null, 'Older reviews'), ...rows.slice(1).map(r => reviewBlock(g, r, false))] : []));
   }
 
-  // `soon: true` in games.js = in the works: own shelf, no Play button, artwork instead of screenshots; on the Visuals page only with `test: true`
-  // `works: true` = a finished page with Play button, score and visuals, but on the shelf "In the works"
-  const ready = GAMES.filter(g => !g.soon), shelved = ready.filter(g => !g.works), soon = GAMES.filter(g => g.soon || g.works);
+  // `soon: true` in games.js = no Play button (or "test version" with `test: true`), artwork instead of screenshots; on the Visuals page only with `test: true`
+  // shelves: `desktop: true` = desktop games; `works: true` (finished page) or `soon` without `desktop` = "In the works"; the rest = mobile games
+  const works = GAMES.filter(g => g.works || (g.soon && !g.desktop));
+  const desktop = GAMES.filter(g => g.desktop && !works.includes(g));
+  const mobile = GAMES.filter(g => !works.includes(g) && !desktop.includes(g));
   const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
     ...[el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, g.test ? 'Test version' : 'In the works') : null, last(g) ? score(last(g).overall) : null,
     el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline))].filter(Boolean))));
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
-      covers(shelved),
-      soon.length ? el('section', null, el('h2', null, 'In the works'), el('p', { class: 'lead' }, 'Games in development, so details may change. Test versions are made for the desktop; some can also be played by touch.'), covers(soon)) : null].filter(Boolean);
+      group('Mobile games', null, mobile),
+      group('Desktop games (+ mobile)', 'Test versions, made for the desktop; some can also be played by touch.', desktop),
+      group('In the works', 'Games in development, so details may change.', works)].filter(Boolean);
+  }
+  function group(title, lead, list) {
+    return list.length ? el('section', null, el('h2', null, title), lead ? el('p', { class: 'lead' }, lead) : null, covers(list)) : null;
   }
 
   // the game's own asset sheet (?demo): every picture it loads, live, so it is never out of date

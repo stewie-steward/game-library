@@ -1,6 +1,7 @@
 /* The games in the library. To add one: an entry here, a cover in img/covers/<id>.webp and screenshots in img/shots/<id>--<name>.webp
    A game that cannot be played yet has `soon: true`; its shots are artwork in 16:9. Remove it when the game is out.
-   `test: true` next to it: a test version can be played; `screens` are real pictures from it, 16:9. */
+   `test: true` next to it: a test version can be played; `screens` are real pictures from it, 16:9.
+   Shelves: `desktop: true` = "Desktop games (+ mobile)"; `works: true`, or `soon` without `desktop`, = "In the works"; all others = "Mobile games". */
 const GAMES = [
   {
     id: 'col-strat', name: 'Col Strat', font: "'Chakra Petch', sans-serif", accent: '#55d6ff',
@@ -46,7 +47,7 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['painted', 'Oil painting'], ['classic', 'Retro']]
   },
   {
-    id: 'cultivation-secrets', name: 'Cultivation Secrets', font: "'DM Serif Display', serif", accent: '#ff9ec4',
+    id: 'cultivation-secrets', name: 'Cultivation Secrets', works: true, font: "'DM Serif Display', serif", accent: '#ff9ec4',
     genre: 'Cozy garden', tagline: 'An old villa, a wild garden and a secret notebook.',
     about: ['You inherit a villa from an unknown uncle. Clear the overgrown garden and place flowers, bushes and trees. His wife was a legend of garden-design contests, and you are still invited.',
       'You choose how time runs: a garden for weeks in real time, where you drop in a few times a day, or a whole month in ten minutes. Snails, drought, storms and a mysterious night visitor are announced ahead, and nothing is ever lost.',
@@ -68,7 +69,7 @@ const GAMES = [
     styles: [['future', 'Future samurai'], ['samurai', 'Samurai'], ['medieval', 'Medieval']]
   },
   {
-    id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, wide: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
+    id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, desktop: true, wide: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
     genre: 'Samurai volley', tagline: 'One net, one ball, three arts of war.',
     about: ['Two samurai face each other across a net and keep a ball the size of a torso in the air. If it falls on your side, the point is lost.',
       'Three arts, one duel. In Classic only your body plays the ball. In Katana one well-timed cut turns a save into a strike. In Archer nobody touches the ball: three arrows must carry it back over the net, and every arrow that sticks makes it heavier.',
@@ -81,7 +82,7 @@ const GAMES = [
     styles: [['future', 'Future samurai']]
   },
   {
-    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, wide: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
+    id: 'continuous-steel', name: 'Continuous Steel', soon: true, test: true, desktop: true, wide: true, font: "'Kaisei Tokumin', serif", accent: '#4fe3c1',
     genre: 'Factory building', tagline: 'You never command a soldier. You decide what they hold in their hands.',
     about: ['You are the master of the forge in a hidden mountain valley. Beyond three passes stands the Iron Dominion, and every three minutes your hover wagons carry steel, arrows and light up to the samurai who hold the line.',
       'Start with iron sand, bamboo and a water wheel. Lay belts, fire the tatara furnaces, wind coils and fold blades, until the first Tetsu-O tank rolls out of the great hall.',
@@ -93,7 +94,7 @@ const GAMES = [
     styles: [['future', 'Future samurai']]
   },
   {
-    id: 'clashing-shadows', name: 'Clashing Shadows', soon: true, test: true, wide: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
+    id: 'clashing-shadows', name: 'Clashing Shadows', soon: true, test: true, desktop: true, wide: true, font: "'Shippori Mincho B1', serif", accent: '#5ff3ff',
     genre: 'Real-time strategy', tagline: 'One valley. Two armies. Five villages between them.',
     about: ['A big real-time strategy game for the desktop: raise a castle town, feed it with rice and lead your squads across a wide valley against a rival commander. Lead the Samurai or the Celestial Dragon Dynasty; the ninjas of the Shadow Shogunate come later.',
       'Your storehouses run dry, so sooner or later you must leave your walls. Five villages lie between the two castles. Whoever holds them has the income, and whoever holds most of them long enough wins without storming the keep.',
@@ -106,7 +107,7 @@ const GAMES = [
     styles: [['future', 'Future Samurai'], ['comic', 'Comic'], ['retro', 'Retro'], ['medieval', 'Medieval']]
   },
   {
-    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
+    id: 'consuming-shadows', name: 'Consuming Shadows', soon: true, test: true, desktop: true, wide: true, font: '\'Yuji Boku\', serif', accent: '#b58cff',
     genre: 'Hack and slay', tagline: 'They take the colour. Cut it back.',
     about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
     how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
