@@ -73,18 +73,18 @@
       ...(rows.length > 1 ? [el('h3', null, 'Older reviews'), ...rows.slice(1).map(r => reviewBlock(g, r, false))] : []));
   }
 
-  // `soon: true` in games.js = no Play button (or "test version" with `test: true`), artwork instead of screenshots; on the Visuals page only with `test: true`
+  // `soon: true` in games.js = no Play button (unless `test: true`: playable), artwork instead of screenshots; on the Visuals page only with `test: true`
   // shelves: `desktop: true` = desktop games; `works: true` (finished page) or `soon` without `desktop` = "In the works"; the rest = mobile games
   const works = GAMES.filter(g => g.works || (g.soon && !g.desktop));
   const desktop = GAMES.filter(g => g.desktop && !works.includes(g));
   const mobile = GAMES.filter(g => !works.includes(g) && !desktop.includes(g));
   const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
-    ...[el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon ? el('span', { class: 'soon' }, g.test ? 'Test version' : 'In the works') : null, last(g) ? score(last(g).overall) : null,
+    ...[el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon && !g.test ? el('span', { class: 'soon' }, 'In the works') : null, last(g) ? score(last(g).overall) : null,
     el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline))].filter(Boolean))));
   function shelf() {
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
       group('Mobile games', null, mobile),
-      group('Desktop games (+ mobile)', 'Test versions, made for the desktop; some can also be played by touch.', desktop),
+      group('Desktop games (+ mobile)', 'Made for the desktop; some can also be played by touch.', desktop),
       group('In the works', 'Games in development, so details may change.', works)].filter(Boolean);
   }
   function group(title, lead, list) {
@@ -133,13 +133,13 @@
           el('div', { class: 'art' }, el('img', { src: cover(g), alt: 'Cover art of ' + g.name, width: '720', height: '977' })),
           el('div', null,
             el('h1', { style: 'font-family:' + g.font }, g.name), el('p', { class: 'tag' }, g.tagline),
-            g.url ? el('a', { class: 'play', href: g.url }, g.soon ? '▶ Play the test version' : '▶ Play') : el('p', { class: 'wait' }, 'In the works. It cannot be played yet.'),
+            g.url ? el('a', { class: 'play', href: g.url }, '▶ Play') : el('p', { class: 'wait' }, 'In the works. It cannot be played yet.'),
             g.works ? el('p', { class: 'note' }, 'In the works: you can play it, but details may still change.') : null,
-            g.test ? el('p', { class: 'note' }, 'An early test version with simple graphics. The first start loads about 10 MB.') : null,
+            g.test ? el('p', { class: 'note' }, 'The first start loads about 10 MB.') : null,
             last(g) ? el('button', { type: 'button', class: 'toreview', onclick: () => document.getElementById('review').scrollIntoView() }, score(last(g).overall), el('span', null, last(g).headline)) : null,
             el('dl', null, ...Object.entries(Object.assign({ Genre: g.genre }, g.facts)).map(([k, v]) => el('div', null, el('dt', null, k), el('dd', null, v)))),
             el('div', { class: 'prose' }, ...g.about.map(t => el('p', null, t)), el('h3', null, g.soon && !g.test ? 'How it will play' : 'How to play'), el('ul', null, ...g.how.map(t => el('li', null, t))))))),
-      g.screens ? el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'From the test version. Tap a picture to enlarge it.'),
+      g.screens ? el('section', null, el('h2', null, 'Screenshots'), el('p', { class: 'lead' }, 'Tap a picture to enlarge it.'),
         el('div', { class: 'strip wide' }, ...g.screens.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))) : null,
       el('section', null, el('h2', null, g.soon ? 'Artwork' : 'Screenshots'), el('p', { class: 'lead' }, g.soon ? 'How it is meant to look one day, not pictures from the game. Tap one to enlarge it.' : 'Tap a picture to enlarge it.'),
         el('div', { class: g.soon ? 'strip wide' : 'strip' }, ...g.shots.map(([n, t]) => el('figure', null, zoom(shot(g, n), g.name + ': ' + t), el('figcaption', null, t))))),

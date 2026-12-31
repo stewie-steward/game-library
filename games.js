@@ -1,6 +1,6 @@
 /* The games in the library. To add one: an entry here, a cover in img/covers/<id>.webp and screenshots in img/shots/<id>--<name>.webp
    A game that cannot be played yet has `soon: true`; its shots are artwork in 16:9. Remove it when the game is out.
-   `test: true` next to it: a test version can be played; `screens` are real pictures from it, 16:9.
+   `test: true` next to it: it can already be played; `screens` are real pictures from it, 16:9.
    Shelves: `desktop: true` = "Desktop games (+ mobile)"; `works: true`, or `soon` without `desktop`, = "In the works"; all others = "Mobile games". */
 const GAMES = [
   {
@@ -73,7 +73,7 @@ const GAMES = [
     genre: 'Hack and slay', tagline: 'They take the colour. Cut it back.',
     about: ['The Unlit have come down on the provinces: creatures of living void without faces, and wherever they walk, the colour and the light drain out of the land. You carry one of the last lanterns.', 'Go out from the last lit village into country that is laid out new every time, rice terraces, bamboo groves, burnt temple grounds. Cut through the packs, gather gold and gear, and relight the great stone lanterns to give the land back its colour.', 'Two ways to fight. The samurai stands in the middle of the swarm with the katana. The archer keeps it at the edge with the long bow, the yumi. Some places never change: the shrines and castles where your quests end, and where something much bigger waits.'],
     how: ['Walk with WASD or click where you want to go.', 'Samurai: chain your cuts, parry at the right moment, dash through a line of enemies.', 'Archer: draw for a piercing shot, step back, bring down a rain of arrows.', 'Compare what drops. A named blade or bow changes the way a skill works.', 'Relight the lantern at the end of the path: it is your way back.'],
-    facts: { Players: 'One, or two to four together online through the Play hub', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)', Status: 'Early test version' },
+    facts: { Players: 'One, or two to four together online through the Play hub', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)' },
     screens: [['play-samurai', 'In the game: the samurai'], ['play-archer', 'In the game: the archer'], ['play-void', 'A Void province and its lord'], ['play-snow', 'The snow pass']],
     shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
     styles: [['future', 'Future samurai'], ['retro', 'Retro']]
