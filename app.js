@@ -1,7 +1,15 @@
-/* Routes: #/ (shelf), #/game/<id>, #/visuals. */
+/* Routes: #/ (shelf), #/game/<id>, #/visuals.
+   The play hub shows these pages as tabs of its own page. It sets window.LIBRARY before this script:
+   { main: element, base: folder of this library, shelfHash, title, hideWorks, has(id), play(g) -> url, actions(g) -> [elements], plain() -> [{id, name, tagline, url}] }
+   and then routes itself: this script only adds LIBRARY.show(view), view = '' (shelf), 'visuals' or 'game/<id>'. Without it the library runs on its own. */
 (function () {
-  const main = document.getElementById('main'), box = document.getElementById('box');
-  const shot = (g, n) => 'img/shots/' + g.id + '--' + n + '.webp', cover = g => 'img/covers/' + g.id + '.webp';
+  const cfg = window.LIBRARY || null, opt = cfg || {}, base = opt.base || '';
+  const main = opt.main || document.getElementById('main'), box = document.getElementById('box');
+  const shot = (g, n) => base + 'img/shots/' + g.id + '--' + n + '.webp', cover = g => base + 'img/covers/' + g.id + '.webp';
+  const inWorks = g => g.works || (g.soon && !g.desktop);
+  // the games shown: all of them on our own, in the hub only those it offers (read on every page, the list arrives after the start)
+  const games = () => GAMES.filter(g => !(opt.hideWorks && inWorks(g)) && (!opt.has || opt.has(g.id)));
+  const playUrl = g => g.url && opt.play ? opt.play(g) : g.url;
   const el = (tag, attrs, ...kids) => {
     const e = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs || {})) if (k.startsWith('on')) e[k] = v; else e.setAttribute(k, v);
@@ -17,7 +25,7 @@
   const CATS = { gameplay: 'Gameplay', balance: 'Balance and pacing', controls: 'Controls and interface', presentation: 'Look and sound', first_session: 'First session', replay: 'Replay value', technical: 'Technical', accessibility: 'Accessibility' };
   const WEIGHT = { major: 'Big problem', minor: 'Smaller problem', polish: 'Detail' };
   let REVIEWS = {};
-  const json = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
+  const json = f => fetch(base + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
   const day = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   const last = g => (REVIEWS[g.id] || [])[0];
   const score = (n, cls) => el('span', { class: 'score ' + (cls || ''), 'aria-label': 'Our score: ' + n + ' out of 10', title: 'Our own score' }, el('b', null, String(n)), el('i', null, '/10'));
@@ -75,24 +83,24 @@
 
   // `soon: true` in games.js = no Play button (unless `test: true`: playable), artwork instead of screenshots; on the Visuals page only with `test: true`
   // shelves: `desktop: true` = desktop games; `works: true` (finished page) or `soon` without `desktop` = "In the works"; the rest = mobile games
-  const works = GAMES.filter(g => g.works || (g.soon && !g.desktop));
-  const desktop = GAMES.filter(g => g.desktop && !works.includes(g));
-  const mobile = GAMES.filter(g => !works.includes(g) && !desktop.includes(g));
-  const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: '#/game/' + g.id, style: accent(g) },
-    ...[el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon && !g.test ? el('span', { class: 'soon' }, 'In the works') : null, last(g) ? score(last(g).overall) : null,
-    el('div', { class: 'txt' }, el('span', { class: 'genre' }, g.genre), el('h2', { style: 'font-family:' + g.font }, g.name), el('p', null, g.tagline))].filter(Boolean))));
+  const covers = list => el('div', { class: 'shelf' }, ...list.map(g => el('a', { class: 'cover', href: g.plain ? g.url : '#/game/' + g.id, style: accent(g) },
+    ...[g.plain ? null : el('img', { src: cover(g), alt: 'Cover art of ' + g.name }), g.soon && !g.test ? el('span', { class: 'soon' }, 'In the works') : null, last(g) ? score(last(g).overall) : null,
+    el('div', { class: 'txt' }, g.genre ? el('span', { class: 'genre' }, g.genre) : null, el('h2', { style: 'font-family:' + (g.font || 'var(--ui)') }, g.name), el('p', null, g.tagline || ''))].filter(Boolean))));
   function shelf() {
+    const list = games(), works = list.filter(inWorks);
+    const desktop = list.filter(g => g.desktop && !works.includes(g)), mobile = list.filter(g => !works.includes(g) && !desktop.includes(g));
     return [el('p', { class: 'lead' }, 'Pick a game. Each one opens with its story, screenshots, themes and our own review. The number is our own score, not that of an independent magazine.'),
       group('Mobile games', null, mobile),
       group('Desktop games (+ mobile)', 'Made for the desktop; some can also be played by touch.', desktop),
-      group('In the works', 'Games in development, so details may change.', works)].filter(Boolean);
+      group('In the works', 'Games in development, so details may change.', works),
+      group('More games', null, opt.plain ? opt.plain().map(g => Object.assign({ plain: true, accent: '#98a0b8' }, g)) : [])].filter(Boolean);
   }
   function group(title, lead, list) {
     return list.length ? el('section', null, el('h2', null, title), lead ? el('p', { class: 'lead' }, lead) : null, covers(list)) : null;
   }
 
   // the game's own asset sheet (?demo): every picture it loads, live, so it is never out of date
-  const sheet = g => el('p', { class: 'assets' }, el('a', { href: g.url + '?demo' }, 'Asset sheet: every picture of ' + g.name), el('span', null, 'Opens in the game. Your browser’s back button brings you here again.'));
+  const sheet = g => el('p', { class: 'assets' }, el('a', { href: playUrl(g) + '?demo' }, 'Asset sheet: every picture of ' + g.name), el('span', null, 'Opens in the game. Your browser’s back button brings you here again.'));
 
   const sub = t => el('h3', { class: 'sub' }, t);
 
@@ -127,13 +135,14 @@
   }
 
   function game(g) {
-    return [el('a', { class: 'back', href: '#/' }, '← All games'),
+    return [el('a', { class: 'back', href: opt.shelfHash || '#/' }, '← All games'),
       el('div', { style: accent(g) },
         el('div', { class: 'hero' },
           el('div', { class: 'art' }, el('img', { src: cover(g), alt: 'Cover art of ' + g.name, width: '720', height: '977' })),
           el('div', null,
             el('h1', { style: 'font-family:' + g.font }, g.name), el('p', { class: 'tag' }, g.tagline),
-            g.url ? el('a', { class: 'play', href: g.url }, '▶ Play') : el('p', { class: 'wait' }, 'In the works. It cannot be played yet.'),
+            g.url ? el('a', { class: 'play', href: playUrl(g) }, '▶ Play') : el('p', { class: 'wait' }, 'In the works. It cannot be played yet.'),
+            ...(opt.actions ? opt.actions(g) : []),
             g.works ? el('p', { class: 'note' }, 'In the works: you can play it, but details may still change.') : null,
             g.test ? el('p', { class: 'note' }, 'The first start loads about 10 MB.') : null,
             last(g) ? el('button', { type: 'button', class: 'toreview', onclick: () => document.getElementById('review').scrollIntoView() }, score(last(g).overall), el('span', null, last(g).headline)) : null,
@@ -149,18 +158,32 @@
 
   function visuals() {
     return [el('p', { class: 'lead' }, 'Compare the themes of every game, each on the same demo scene.'),
-      ...GAMES.filter(g => !g.soon || g.test).map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
+      ...games().filter(g => !g.soon || g.test).map(g => el('section', { style: accent(g) }, el('h2', { style: 'font-family:' + g.font }, el('a', { href: '#/game/' + g.id, style: 'text-decoration:none' }, g.name)), compare(g)))];
   }
 
-  function route(keep) {
-    const h = location.hash.replace(/^#\/?/, ''), g = h.startsWith('game/') ? GAMES.find(x => x.id === h.slice(5)) : null;
+  let view = '';
+  // draws the current view; returns the game of a game page
+  function draw() {
+    const g = view.startsWith('game/') ? games().find(x => x.id === view.slice(5)) : null;
     box.hidden = true;
-    main.replaceChildren(...(g ? game(g) : h === 'visuals' ? visuals() : shelf()));
-    document.title = g ? g.name + ' · Game Library' : h === 'visuals' ? 'Visuals · Game Library' : 'Game Library';
-    for (const [id, on] of [['nGames', h !== 'visuals'], ['nVisuals', h === 'visuals']]) { const n = document.getElementById(id); if (on) n.setAttribute('aria-current', 'page'); else n.removeAttribute('aria-current'); }
+    main.replaceChildren(...(g ? game(g) : view === 'visuals' ? visuals() : shelf()));
+    return g;
+  }
+  const loadReviews = () => json('reviews/index.json').then(x => { REVIEWS = x.games; });      // the shelf also works without reviews
+
+  if (cfg) {      // inside the play hub: it routes and sets the title
+    cfg.show = v => { view = v; const g = draw(); document.title = (g ? g.name : view === 'visuals' ? 'Visuals' : 'Games') + ' · ' + cfg.title; };
+    loadReviews().then(() => { if (!main.hidden) draw(); }).catch(() => { });
+    return;
+  }
+  function route(keep) {
+    view = location.hash.replace(/^#\/?/, '');
+    const g = draw();
+    document.title = g ? g.name + ' · Game Library' : view === 'visuals' ? 'Visuals · Game Library' : 'Game Library';
+    for (const [id, on] of [['nGames', view !== 'visuals'], ['nVisuals', view === 'visuals']]) { const n = document.getElementById(id); if (on) n.setAttribute('aria-current', 'page'); else n.removeAttribute('aria-current'); }
     if (keep !== true) scrollTo(0, 0);
   }
   addEventListener('hashchange', () => route());
   route();
-  json('reviews/index.json').then(x => { REVIEWS = x.games; route(true); }).catch(() => { });      // the shelf also works without reviews
+  loadReviews().then(() => route(true)).catch(() => { });
 })();

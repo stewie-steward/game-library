@@ -4,7 +4,10 @@ All the games on one shelf: cover art, a page per game with screenshots, and the
 
 **Open:** https://stewie-steward.github.io/game-library/
 
-A static page without a build step: `games.js` holds the entries, pictures are in `img/`.
+A static page without a build step: `games.js` holds the entries, pictures are in `img/`, the look is in `library.css`.
+
+## Used by the play hub
+[play-server](https://github.com/stewie-steward/play-server) downloads this folder at start and shows the games and visuals as tabs of its own page, built by the same `app.js`, `games.js` and `library.css`. A change here reaches the hub with its next restart. `window.LIBRARY` (documented at the top of `app.js`) is the interface; keep it compatible.
 
 ## Reviews
 Every game page shows our own review, the shelf shows its overall score. These are **in-house reviews: we rate our own games**. The page says so, and it must stay that way; never present them as the opinion of an independent magazine.
