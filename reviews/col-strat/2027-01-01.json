@@ -1,0 +1,249 @@
+{
+ "schema": "game-review-1",
+ "game": "col-strat",
+ "date": "2027-01-01",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game, and the reviewer also built the changes it looks at. It was played by an AI in a test browser, not by a person on a phone. The clock stood still while the reviewer was thinking.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, keyboard"
+ ],
+ "version": {
+  "rules": "rules 5",
+  "commit": "172a7ba"
+ },
+ "time_played": {
+  "played_min": 40.8,
+  "stepped_min": 0,
+  "runs": 20
+ },
+ "overall": 7.5,
+ "headline": "Burning bases and a new order to time, but normal now bites hard",
+ "verdict": "Worth your break if you like quick lane battles: it looks better and has more to decide than before. Be ready to lose on normal, and for matches to tip over fast at the end.",
+ "summary": "Six units, seven lanes, two bases that now burn and fall in stages. New are air strike, smoke or repair once per match, campaign perks and music. Normal is far harder than before, and late hits count many times over.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Attack or defend, when to call your one air strike, smoke or repair, and which perks to take: there is more to decide than before. It is not higher because hits on a base soon count several times over, so the end often comes before a plan can grow."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "Bases now hold out in three steps and tank and gun no longer rule. But normal is very hard for a slow player, and hits on a base count double from 45 seconds and more later, so leads still melt."
+  },
+  {
+   "id": "controls",
+   "score": 8,
+   "text": "Taps landed, orders ask for a lane, and sideways and on a computer there are lane buttons and keys. Crowded lanes are still hard to read, and the battle list does not scroll to your next battle."
+  },
+  {
+   "id": "presentation",
+   "score": 8,
+   "text": "The bases crack, smoke, burn and collapse before the result, the base volley is a clear gold ring, and two painted worlds hold together. Menus and a few buttons stay blue in the medieval look, and the music could not be heard."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap to the field, a first match I won at once and honest arrows: two arrows mean one unit is enough, one arrow means it needs help. A new player also meets an unexplained order meter."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Campaign stars now open six perks, and every commander has a trick, so there are reasons to try again. I only opened one perk, because the campaign stopped me at its third battle."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It starts at once, kept my match through a reload, works in three screen shapes and opened again without a network. Hiding the page for a long time was not tried."
+  },
+  {
+   "id": "accessibility",
+   "score": 8,
+   "text": "Text read during a match is at least 14 px on a normal phone, and arrows differ by shape too. You can switch effects down and change speed and level. Very narrow phones drop to 11 px."
+  }
+ ],
+ "body": [
+  "Your base is at the bottom left, the enemy base at the top right. You pick one of six units, tap a lane, and it walks straight ahead. Kill enough, and once per match you may call an air strike, lay smoke or repair your base.",
+  "The best change is the end of a match. A base now cracks, smokes and burns, fires once at everything nearby when a third is gone, and collapses before the result. You can see who is in trouble without reading a number.",
+  "Normal is a different story now. I won my first match, then the first two campaign battles on easy. After that I lost twelve normal matches in a row, four of them at the third campaign battle. I often gave a batch of orders and then did not look for ten seconds or more, which a person would not do.",
+  "Speed matters more than it looks. Computer players that give an order every two seconds win most normal matches. One that waits six seconds wins about one in four. A simple computer player that won 99 in 100 normal matches a day earlier now wins about 57.",
+  "Matches also still tip over. Hits on a base count double from 45 seconds, then three and four times. In one careful match my base was almost full at a minute and a half and gone forty seconds later.",
+  "The campaign has ten battles with their own enemy and rules, and stars open perks you take along. Play the medieval look for the picture, move to easy without shame if normal beats you, and expect short, tense matches."
+ ],
+ "good": [
+  {
+   "text": "Bases crack, burn and fall in front of you, so the state of a match is clear at a glance.",
+   "category": "presentation"
+  },
+  {
+   "text": "One air strike, smoke or repair per match gives you a new thing to time.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The arrows over enemies now say whether one unit is enough or it needs help.",
+   "category": "first_session"
+  },
+  {
+   "text": "Campaign stars open perks, and you choose up to two before a battle.",
+   "category": "replay"
+  },
+  {
+   "text": "It opens again without a network, and a match survives a reload.",
+   "category": "technical"
+  }
+ ],
+ "bad": [
+  {
+   "id": "col-strat-sudden-collapse",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Late hits on a base count two, three and four times, so a match can still go from even to over in well under half a minute."
+  },
+  {
+   "id": "col-strat-slow-players-lose",
+   "severity": "major",
+   "category": "balance",
+   "text": "Normal punishes slow play: if you need a few seconds for each order, the campaign stops you early."
+  },
+  {
+   "id": "col-strat-same-wave-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Attacking with only tanks and guns is still as good as a varied plan in some computer tests."
+  },
+  {
+   "id": "col-strat-units-overlap",
+   "severity": "minor",
+   "category": "controls",
+   "text": "In crowded lanes units and their arrows still pile up, and you cannot tell what is coming."
+  },
+  {
+   "id": "col-strat-mixed-menu-look",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "In the medieval look the main menu, settings, hint banners and the sideways lane buttons stay blue."
+  },
+  {
+   "id": "col-strat-thin-walls-text",
+   "severity": "polish",
+   "category": "first_session",
+   "text": "The card of the second campaign battle says both bases have only 1200 points, but they have 800."
+  },
+  {
+   "id": "col-strat-perk-unlock-silent",
+   "severity": "polish",
+   "category": "replay",
+   "text": "When your stars open a perk, the result screen does not say so."
+  },
+  {
+   "id": "col-strat-battle-list-no-scroll",
+   "severity": "polish",
+   "category": "controls",
+   "text": "The battle list opens at the top, so your next battle is hidden further down."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone: feel of the touch, heat, battery, smooth motion",
+   "why": "only a test browser without a graphics chip was available"
+  },
+  {
+   "what": "How the sounds and the new music sound",
+   "why": "the test browser is silent"
+  },
+  {
+   "what": "Time pressure and the pace of a real thumb",
+   "why": "the clock stood still between orders, and orders came in small batches"
+  },
+  {
+   "what": "Two players",
+   "why": "it needs a second person and the play hub"
+  },
+  {
+   "what": "The level Elite",
+   "why": "it opens only after a win on hard, which I did not get"
+  },
+  {
+   "what": "Campaign battles 7 and 9, and battles 4, 5, 6, 8 and 10 reached the normal way",
+   "why": "I could not get past battle 3, so later battles were started with a test shortcut"
+  },
+  {
+   "what": "Five of the six perks, and the game hidden for a long time",
+   "why": "not reached or not tried"
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-31",
+  "changes": [
+   "Bases hold out in three steps, fire once at each step, burn and collapse.",
+   "One air strike, smoke or repair per match, earned by destroying enemies.",
+   "Five commanders have a trick of their own, and campaign stars open six perks.",
+   "Two arrows or one over enemies show whether one unit is enough.",
+   "Music, a switch for fewer effects, larger text, and it works without a network.",
+   "A harder enemy that saves up and attacks in waves."
+  ],
+  "points": [
+   {
+    "id": "col-strat-sudden-collapse",
+    "status": "better",
+    "text": "Less often in computer tests, but late hits count many times over and matches still tip fast."
+   },
+   {
+    "id": "col-strat-same-wave-wins",
+    "status": "better",
+    "text": "Tank and gun no longer beat everything, though one computer player still does better with them than with five kinds."
+   },
+   {
+    "id": "col-strat-normal-too-easy",
+    "status": "fixed",
+    "text": "Normal is no longer easy. It may now be too hard for slow players."
+   },
+   {
+    "id": "col-strat-arrow-one-on-one",
+    "status": "fixed",
+    "text": "Two arrows mean one unit is enough, one arrow means it needs help."
+   },
+   {
+    "id": "col-strat-units-overlap",
+    "status": "better",
+    "text": "Aircraft fly higher and a number shows stacked units, but crowds are still hard to read."
+   },
+   {
+    "id": "col-strat-no-finish",
+    "status": "fixed",
+    "text": "The base shows damage in stages and falls before the result, and there is a music setting."
+   },
+   {
+    "id": "col-strat-stars-open-nothing",
+    "status": "fixed",
+    "text": "Stars open six perks, and you take up to two."
+   },
+   {
+    "id": "col-strat-mixed-menu-look",
+    "status": "better",
+    "text": "Battle list and result follow the samurai looks; menus and some buttons do not."
+   },
+   {
+    "id": "col-strat-small-button-text",
+    "status": "fixed",
+    "text": "Text during a match is at least 14 px on a normal phone, and there is a switch for fewer effects."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "presentation",
+    "from": 7,
+    "to": 8,
+    "why": "The base now shows its damage and its fall, which was the main gap."
+   },
+   {
+    "category": "accessibility",
+    "from": 7,
+    "to": 8,
+    "why": "Text during a match is larger and there is a switch for fewer effects."
+   }
+  ]
+ }
+}

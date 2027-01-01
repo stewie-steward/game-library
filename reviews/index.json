@@ -65,6 +65,14 @@
   ],
   "col-strat": [
    {
+    "id": "2027-01-01",
+    "date": "2027-01-01",
+    "rules": "rules 5",
+    "overall": 7.5,
+    "headline": "Burning bases and a new order to time, but normal now bites hard",
+    "followup": false
+   },
+   {
     "id": "2026-12-31",
     "date": "2026-12-31",
     "rules": "rules 4",
