@@ -1,0 +1,235 @@
+{
+ "schema": "game-review-1",
+ "game": "col-strat",
+ "date": "2026-12-31",
+ "reviewer": "stewie",
+ "disclosure": "This is an in-house review: we rate our own game. It was played by an AI in a test browser, not by a person on a phone. The clock stood still while the reviewer was thinking.",
+ "platforms": [
+  "Chromium, phone size 390x750, touch",
+  "Chromium, phone held sideways 750x390, touch",
+  "Chromium, desktop size 1280x800, keyboard"
+ ],
+ "version": {
+  "rules": "rules 4",
+  "commit": "2834e35"
+ },
+ "time_played": {
+  "played_min": 30.3,
+  "stepped_min": 0,
+  "runs": 14
+ },
+ "overall": 7.0,
+ "headline": "A campaign, real rivals and a hard level that bites, but leads melt in seconds",
+ "verdict": "Good for a short break, and better than before: there is now a campaign, a battle of the day and a tough top level. The weak point is the end of a match, when a healthy base can be gone in fifteen seconds.",
+ "summary": "Six units, seven lanes, two bases, and never enough money for both attack and defence. New are ten campaign battles, six enemy commanders and a daily battle. Normal is still too easy, and long matches end too suddenly.",
+ "categories": [
+  {
+   "id": "gameplay",
+   "score": 7,
+   "text": "Attack or defend, and with what: on hard that is a real question every few seconds, and the money box in the middle adds a third. It is not higher because tanks and guns on the right still answer most of them."
+  },
+  {
+   "id": "balance",
+   "score": 6,
+   "text": "The four levels are far apart and hard is close and exciting. But a simple plan wins nearly always on normal, and late in a match a base can fall from half to nothing in seconds."
+  },
+  {
+   "id": "controls",
+   "score": 8,
+   "text": "A tap anywhere in your half of a lane now places the unit, and every refused order says why. Units that stand on top of each other in one lane are hard to tell apart."
+  },
+  {
+   "id": "presentation",
+   "score": 7,
+   "text": "Two painted worlds, fine little figures and clear arrows. But the base shows no damage and falls out of sight behind the result, and there is no music."
+  },
+  {
+   "id": "first_session",
+   "score": 8,
+   "text": "One tap from the menu to the field, a calm first enemy, and one short hint at the moment it matters. I won my first match with a bomber behind a tank and knew why."
+  },
+  {
+   "id": "replay",
+   "score": 7,
+   "text": "Ten battles with stars, a battle of the day, six commanders and the level Elite give you a next goal every time. The stars open nothing, and the same plan works against most commanders."
+  },
+  {
+   "id": "technical",
+   "score": 8,
+   "text": "It starts at once, showed no error a player could see, and a match went on after a reload in the middle of a bomber attack. It works in three screen shapes."
+  },
+  {
+   "id": "accessibility",
+   "score": 7,
+   "text": "Arrows as well as colours, a pause, four levels and a pace slider. Names and prices on the unit buttons are small, and there is no switch for less motion."
+  }
+ ],
+ "body": [
+  "Your base is at the bottom left, the enemy's at the top right. You pick one of six units, tap a lane, and it walks straight ahead. Left lanes defend, right lanes attack, and a box of money in the middle tempts you to do neither.",
+  "The best moment came on hard. After almost three minutes my base had 453 points left and the enemy's 1766. I stopped saving, sent a tank and a gun down the right, and they stayed at the base while every hit counted double. I won with 209 points left.",
+  "The same thing also spoils matches: once several enemies stand at a base, nothing drives them off. In the last campaign battle I led by 1295 to 828. One bomber came down the left, my two rocketeers fell, and seventeen seconds later it was over. In five of my matches a base went from comfortable to gone in less than half a minute.",
+  "There is much more to do than before. Ten campaign battles have their own enemy and special rules, such as a storm that keeps all aircraft on the ground. A battle of the day waits every morning, and a win on hard opens the level Elite, which beat me in two minutes.",
+  "On normal the game is still gentle. I won the first three campaign battles with all stars at the first try, mostly with tanks and guns on the right. The enemy commanders have names and favourite units, but they seldom made me change my plan.",
+  "The small things are now right: a tap anywhere in your half of a lane counts, and a refused order tells you how much money is missing. Play it in a break, and move to hard as soon as you know the six units."
+ ],
+ "good": [
+  {
+   "text": "Hard matches can turn around at the last moment: I won one with 209 of 2000 points left.",
+   "category": "gameplay"
+  },
+  {
+   "text": "The enemy notices your favourite unit, says so, and prepares for it.",
+   "category": "gameplay"
+  },
+  {
+   "text": "One tap to the field, and each hint appears when you need it.",
+   "category": "first_session"
+  },
+  {
+   "text": "A campaign, a battle of the day and a locked top level always name your next goal.",
+   "category": "replay"
+  },
+  {
+   "text": "After a defeat you read what stood at your base and what beats it.",
+   "category": "balance"
+  }
+ ],
+ "bad": [
+  {
+   "id": "col-strat-sudden-collapse",
+   "severity": "major",
+   "category": "balance",
+   "text": "Once a few enemies stand at a base, it can fall from half its points to nothing in ten to twenty seconds, so a good lead is worth little."
+  },
+  {
+   "id": "col-strat-same-wave-wins",
+   "severity": "minor",
+   "category": "gameplay",
+   "text": "Tanks and guns in the right lanes still win nearly every time on normal, against every enemy commander."
+  },
+  {
+   "id": "col-strat-normal-too-easy",
+   "severity": "minor",
+   "category": "balance",
+   "text": "Normal and the first six campaign battles ask too little, and then the campaign turns steep."
+  },
+  {
+   "id": "col-strat-arrow-one-on-one",
+   "severity": "minor",
+   "category": "first_session",
+   "text": "The arrow says a Rocketeer beats a Tank and a Bomber, but one Rocketeer alone loses to both."
+  },
+  {
+   "id": "col-strat-units-overlap",
+   "severity": "minor",
+   "category": "controls",
+   "text": "Units in the same lane stand on top of each other, and then you cannot see what is coming."
+  },
+  {
+   "id": "col-strat-no-finish",
+   "severity": "minor",
+   "category": "presentation",
+   "text": "The base looks the same with 2000 points and with 50, and the result covers it before you see it fall. There is no music either."
+  },
+  {
+   "id": "col-strat-stars-open-nothing",
+   "severity": "minor",
+   "category": "replay",
+   "text": "The campaign stars open nothing, and every battle starts with the same six units and the same buttons."
+  },
+  {
+   "id": "col-strat-mixed-menu-look",
+   "severity": "polish",
+   "category": "presentation",
+   "text": "The battle list, the help and the result use other colours and shapes than the menu or the chosen look."
+  },
+  {
+   "id": "col-strat-small-button-text",
+   "severity": "polish",
+   "category": "accessibility",
+   "text": "Names and prices on the unit buttons are small, and nothing in the settings calms the motion."
+  }
+ ],
+ "not_tested": [
+  {
+   "what": "A real iPhone: feel of the touch, heat, battery, smooth motion",
+   "why": "only a test browser without a graphics chip was available"
+  },
+  {
+   "what": "How the sounds sound",
+   "why": "the test browser is silent"
+  },
+  {
+   "what": "Time pressure",
+   "why": "the clock stood still between decisions, so the game was easier to follow than for a person"
+  },
+  {
+   "what": "Two players",
+   "why": "it needs a second person and the play hub"
+  },
+  {
+   "what": "Campaign battles 4, 5, 6 and 8 played honestly to the end",
+   "why": "they were started by a script, left early or only run by computer players"
+  }
+ ],
+ "rereview": {
+  "previous": "2026-12-26",
+  "changes": [
+   "A campaign of ten battles with stars, and a battle of the day.",
+   "Six enemy commanders with favourite units, five kinds of fields and special rules.",
+   "The enemy prepares for the unit you send most and shows it.",
+   "A box with money in the middle of the field that only Infantry can take.",
+   "A new top level, Elite, that opens after a win on hard.",
+   "A tap anywhere in your half of a lane places the unit."
+  ],
+  "points": [
+   {
+    "id": "col-strat-same-wave-wins",
+    "status": "open",
+    "text": "The tank and gun push still wins 87 % of the computer test matches on normal, against every commander."
+   },
+   {
+    "id": "col-strat-lane-tap-ignored",
+    "status": "fixed",
+    "text": "A tap anywhere in your half counts, and a tap too high shows where to tap."
+   },
+   {
+    "id": "col-strat-nothing-new-later",
+    "status": "fixed",
+    "text": "A win on hard opens Elite and names it as the next goal, and there is a campaign."
+   }
+  ],
+  "score_changes": [
+   {
+    "category": "gameplay",
+    "from": 6,
+    "to": 7,
+    "why": "The box, the enemy that prepares for you and the special rules give you two good options much more often, above all on hard."
+   },
+   {
+    "category": "balance",
+    "from": 7,
+    "to": 6,
+    "why": "Bombers now hit bases twice as hard, and more long matches showed how suddenly a base falls. Part of this was there before and was missed."
+   },
+   {
+    "category": "controls",
+    "from": 7,
+    "to": 8,
+    "why": "The one real rough spot, the ignored tap, is gone, and every refused order now says why."
+   },
+   {
+    "category": "first_session",
+    "from": 7,
+    "to": 8,
+    "why": "The first match has a calm enemy, the first tap on a lane works, and each hint comes at its moment."
+   },
+   {
+    "category": "replay",
+    "from": 6,
+    "to": 7,
+    "why": "There is now a campaign, a battle of the day and a level to open, so there is always a next goal."
+   }
+  ]
+ }
+}

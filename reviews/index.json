@@ -65,6 +65,14 @@
   ],
   "col-strat": [
    {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "rules": "rules 4",
+    "overall": 7.0,
+    "headline": "A campaign, real rivals and a hard level that bites, but leads melt in seconds",
+    "followup": false
+   },
+   {
     "id": "2026-12-26",
     "date": "2026-12-26",
     "rules": "rules 3",
