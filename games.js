@@ -76,7 +76,7 @@ const GAMES = [
     facts: { Players: 'One, or two to four together online through the Play hub', Pace: 'Real time', Controls: 'Keyboard and mouse, gamepad or touch (turn the phone sideways)' },
     screens: [['play-samurai', 'In the game: the samurai'], ['play-archer', 'In the game: the archer'], ['play-void', 'A Void province and its lord'], ['play-snow', 'The snow pass']],
     shots: [['swarm', 'Concept painting: the samurai in the swarm'], ['archer', 'Concept painting: the archer in the bamboo grove'], ['eclipse', 'Concept painting: something bigger at the shrine']],
-    styles: [['future', 'Future samurai'], ['retro', 'Retro']]
+    styles: [['future', 'Future samurai'], ['retro', 'Retro'], ['retro2', 'Retro 2']]
   },
   {
     id: 'cool-smash', name: 'Cool Smash', soon: true, test: true, desktop: true, wide: true, font: "'Yuji Boku', serif", accent: '#ffc04d',
